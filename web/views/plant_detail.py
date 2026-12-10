@@ -145,7 +145,7 @@ def render_plant_detail(selected_plant_id: str):
                 future_style = "border: 1px dashed #38bdf8; background: #f0f9ff;"
                 f_title_color = "#0284c7"
                 f_title = f"🔮 HARI +{day_off}"
-                f_sub = f"{proj_dap} HST (LSTM)"
+                f_sub = f"{proj_dap} HST (Forecaster)"
                 
             with t_cols[col_idx]:
                 st.html(f"""
@@ -166,7 +166,7 @@ def render_plant_detail(selected_plant_id: str):
     st.markdown("<br/>", unsafe_allow_html=True)
     
     # --- 4. GRAFIK PERTUMBUHAN AKTUAL VS PROYEKSI PREDIKSI ---
-    st.markdown("<h3 style='color: #065f46;'>📈 Kurva Pertumbuhan Historis vs Proyeksi Model LSTM</h3>", unsafe_allow_html=True)
+    st.markdown("<h3 style='color: #065f46;'>📈 Kurva Pertumbuhan Historis vs Proyeksi Time-Series</h3>", unsafe_allow_html=True)
     
     hist_days = history_df['day'].tolist()
     hist_mat = history_df['maturity_level'].tolist()
@@ -240,9 +240,9 @@ def render_plant_detail(selected_plant_id: str):
             </h4>
             <div style="font-size: 0.9rem; line-height: 1.7; color: #334155;">
                 <p>• <strong>Batas Panen (40 HST):</strong> {harvest_target_rec}</p>
-                <p>• <strong>Pengaturan Irigasi:</strong> Pertahankan kelembaban tanah di kisaran ideal <strong>50% - 60%</strong>.</p>
+                <p>• <strong>Pengaturan Penyiraman:</strong> Pertahankan kelembaban media di kisaran ideal <strong>50% - 60%</strong>.</p>
                 <p>• <strong>Sirkulasi & Ventilasi:</strong> Pastikan aerasi optimal saat suhu siang mendekati batas atas 28-29°C.</p>
-                <p>• <strong>Inspeksi Visual:</strong> Ambil foto berkala untuk verifikasi kanopi daun pada modul CNN.</p>
+                <p>• <strong>Inspeksi Visual:</strong> Ambil foto berkala untuk verifikasi kanopi daun pada modul klasifikasi citra.</p>
             </div>
         </div>
         """)

@@ -71,7 +71,7 @@ def render_reports(selected_plant_id: str):
         </div>
         
         <div style="background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 12px; padding: 16px;">
-            <h4 style="color: #0369a1; margin: 0 0 8px 0;">2. Proyeksi Pertumbuhan 4 Hari (Multivariate LSTM)</h4>
+            <h4 style="color: #0369a1; margin: 0 0 8px 0;">2. Proyeksi Pertumbuhan 4 Hari (Time-Series Forecaster)</h4>
             <p style="font-size: 0.9rem; color: #334155; margin: 0;">
                 Berdasarkan model time-series, tingkat kematangan diproyeksikan mencapai 
                 <strong style="color: #0284c7;">{forecast_data['daily_summary_df']['Prediksi Kematangan (%)'].iloc[-1] if forecast_data else 'Optimal'}</strong> 
@@ -101,7 +101,7 @@ Varietas: {plant['variety'] if plant else '-'}
 2. ANALISIS AI:
 Tanaman berada dalam kondisi prima dengan parameter lingkungan terkendali.
 
-3. PREDIKSI 4 HARI KE DEPAN (LSTM):
+3. PREDIKSI 4 HARI KE DEPAN (TIME-SERIES FORECASTER):
 Target Kematangan Hari +4: {forecast_data['daily_summary_df']['Prediksi Kematangan (%)'].iloc[-1] if forecast_data else 'N/A'}
 ======================================================
 """

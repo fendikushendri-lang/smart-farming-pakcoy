@@ -1,67 +1,67 @@
 import streamlit as st
 import os
+import glob
+import base64
 import pandas as pd
 import plotly.graph_objects as go
 from datetime import datetime
-from services.lstm_service import predict_growth_4days
-from services.data_service import get_all_plants, get_latest_observation, get_growth_history, add_activity_log
+from services.lstm_service import predict_growth_4days, format_cycle_stage
+from services.data_service import get_latest_observation, get_growth_history, add_activity_log
 
-try:
-    from data.forecast_b64 import get_forecast_image_for_dap
-except Exception:
-    try:
-        from forecast_b64 import get_forecast_image_for_dap
-    except Exception:
-        def get_forecast_image_for_dap(dap_val: int, step_idx: int) -> str:
-            return ""
 
-def get_plant_phase_key(dap_val: int) -> str:
-    if dap_val <= 14:
-        return "semai"
-    elif dap_val <= 29:
-        return "vegetatif"
-    elif dap_val <= 35:
-        return "pra_panen"
+def _pick_sample_image_b64(day_val: int, idx_offset: int = 0, reload_seed: int = 0) -> str:
+    base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    if day_val <= 22:
+        cat_name = "Masa_Pertumbuhan"
+    elif day_val <= 31:
+        cat_name = "Mendekati_Panen"
     else:
-        return "siap_panen"
+        cat_name = "Siap_Panen"
+    found = sorted(glob.glob(os.path.join(base_dir, "data", "images", cat_name, "*.jpg")))
+    if not found:
+        found = sorted(glob.glob(os.path.join(base_dir, "data", "images_1600", cat_name, "*.jpg")))
+    if found:
+        pick = found[(idx_offset * 3 + reload_seed) % len(found)]
+        with open(pick, "rb") as f_img:
+            return f"data:image/jpeg;base64,{base64.b64encode(f_img.read()).decode('utf-8')}"
+    return ""
+
 
 def render_prediction(selected_plant_id: str):
     latest_obs = get_latest_observation(selected_plant_id)
     history_df = get_growth_history(selected_plant_id, limit=5000)
     forecast_result = predict_growth_4days(selected_plant_id)
-    
+
     st.html(f"""
     <div class="hero-container" style="background: linear-gradient(135deg, #064e3b 0%, #0284c7 50%, #0ea5e9 100%);">
-        <div class="hero-badge">📈 Multivariate LSTM Forecaster</div>
-        <h1 class="hero-title">Peramalan Pertumbuhan 4 Hari: {selected_plant_id}</h1>
+        <div class="hero-badge">📈 Multivariate LSTM Forecaster • Horizon 4 Hari ke Depan</div>
+        <h1 class="hero-title">Peramalan Pertumbuhan &amp; Penyiraman Media Tanah: {selected_plant_id}</h1>
         <p class="hero-subtitle">
-            Model deret waktu memproyeksikan dinamika pertumbuhan 4 hari ke depan 
-            untuk parameter Kematangan (%), Kelembaban Tanah (%), dan Suhu Lingkungan (°C).
+            Model Multivariate LSTM 2-Lapis memproyeksikan <strong>4 hari ke depan</strong> (12 langkah)
+            untuk Kelembapan Tanah (%), Suhu Udara (°C), pH Tanah, Lebar Daun (cm), dan Tingkat Kematangan (%)
+            pada siklus 10 hari semai + 28 hari masa budidaya.
         </p>
     </div>
     """)
-    
+
     if not forecast_result:
-        st.warning("Data observasi tanaman ini memerlukan minimal 12 rekaman data untuk menghasilkan peramalan LSTM 4 hari.")
+        st.warning("Data observasi tanaman ini memerlukan minimal 12 rekaman data untuk menghasilkan peramalan 4 hari.")
         return
-        
+
     daily_sum = forecast_result["daily_summary_df"]
     det_df = forecast_result["detailed_forecast_df"]
-    
-    # Log activity LSTM
+
     if f"logged_lstm_{selected_plant_id}" not in st.session_state:
         try:
-            from services.data_service import add_activity_log
             add_activity_log(
                 "LSTM",
-                "LSTM 4-Day Forecast",
+                f"Peramalan Multivariat LSTM 4 Hari ({selected_plant_id})",
                 "Berhasil",
                 {
                     "batch": selected_plant_id,
-                    "horizon": "4 Hari (12 Timestep)",
-                    "model": "Bi-LSTM Multivariat",
-                    "status": "Pertumbuhan Monotonik Stabil",
-                    "hst_awal": int(latest_obs.get('dap', 10)) if latest_obs else 10
+                    "horizon": "4 Hari ke Depan (12 Langkah)",
+                    "model": "Multivariate LSTM 2-Lapis",
+                    "hari_awal": int(latest_obs.get("day", 1)) if latest_obs else 1
                 }
             )
             st.session_state[f"logged_lstm_{selected_plant_id}"] = True
@@ -69,13 +69,9 @@ def render_prediction(selected_plant_id: str):
             pass
 
     st.session_state["latest_lstm_result"] = (
-        f"Proyeksi 4 Hari ({selected_plant_id}): Model Bi-LSTM memproyeksikan tren kelembapan tanah stabil pada rentang optimal dan kenaikan kematangan monotonik."
+        f"Proyeksi 4 Hari ({selected_plant_id}): Multivariate LSTM memproyeksikan kelembapan tanah, suhu, pH tanah, lebar daun (cm), dan kematangan selama 4 hari ke depan."
     )
-    
-    BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    local_img_dir = os.path.join(BASE_DIR, "data", "forecast_images")
 
-    # --- 1. HEADER SECTION MATCHING USER SCREENSHOT ---
     c_head1, c_head2 = st.columns([3.5, 1])
     with c_head1:
         st.html("""
@@ -85,14 +81,15 @@ def render_prediction(selected_plant_id: str):
             </div>
             <div>
                 <h3 style="color: #0f172a; font-size: 1.28rem; font-weight: 800; margin: 0 0 2px 0;">
-                    Prediksi Pertumbuhan 4 Hari ke Depan
+                    Prediksi Multivariat LSTM 4 Hari ke Depan (12 Langkah)
                 </h3>
                 <p style="color: #64748b; font-size: 0.88rem; margin: 0;">
-                    Hasil analisis model LSTM berdasarkan data sensor telemetri deret waktu.
+                    Inferensi langsung model LSTM 2-Lapis berbasis 1.600 observasi telemetri media tanah (10 hari semai + 28 hari tanam).
                 </p>
             </div>
         </div>
         """)
+
     reload_key = f"last_reload_{selected_plant_id}"
     last_reload_time = st.session_state.get(reload_key, "")
     reload_seed = st.session_state.get(f"lstm_seed_{selected_plant_id}", 0)
@@ -100,225 +97,130 @@ def render_prediction(selected_plant_id: str):
     with c_head2:
         st.markdown("<div style='height: 6px;'></div>", unsafe_allow_html=True)
         if st.button("🔄 Muat Ulang", key="btn_reload_pred", use_container_width=True):
-            # 1. Reset in-memory model & scaler di LSTM service
             try:
                 import services.lstm_service as ls
-                ls._model = None
-                ls._scaler = None
+                ls._lstm_model = None
+                ls._lstm_scaler = None
             except Exception:
                 pass
-            
-            # 2. Update seed rotasi gambar sampel dan waktu pembaruan
-            new_seed = reload_seed + 1
-            st.session_state[f"lstm_seed_{selected_plant_id}"] = new_seed
-            now_str = datetime.now().strftime("%H:%M:%S WIB")
-            st.session_state[reload_key] = now_str
-            
-            # 3. Log aktivitas ke Histori (Kategori LSTM)
-            try:
-                add_activity_log(
-                    "LSTM",
-                    f"Muat Ulang Prediksi {selected_plant_id}",
-                    "Berhasil",
-                    {
-                        "batch": selected_plant_id,
-                        "waktu": now_str,
-                        "aksi": "Pembaruan Telemetri & Refresh Model Bi-LSTM",
-                        "siklus": new_seed
-                    }
-                )
-            except Exception:
-                pass
-                
-            # 4. Tandai flag notifikasi berhasil
+            st.session_state[f"lstm_seed_{selected_plant_id}"] = reload_seed + 1
+            st.session_state[reload_key] = datetime.now().strftime("%H:%M:%S WIB")
             st.session_state[f"reloaded_notice_{selected_plant_id}"] = True
             st.rerun()
-
         if last_reload_time:
             st.markdown(f"<div style='text-align: right; font-size: 0.74rem; color: #64748b; margin-top: 3px;'>🕒 Diperbarui: <strong>{last_reload_time}</strong></div>", unsafe_allow_html=True)
 
     if st.session_state.pop(f"reloaded_notice_{selected_plant_id}", False):
-        st.toast(f"✅ Data telemetri dan prediksi LSTM untuk {selected_plant_id} berhasil dimuat ulang ({last_reload_time})!", icon="🔄")
-        st.success(f"🔄 **Data Berhasil Dimuat Ulang!** Model Bi-LSTM telah memperbarui proyeksi 4 hari ke depan berdasarkan telemetri sensorik terkini ({last_reload_time}).")
+        st.success(f"🔄 **Data Berhasil Dimuat Ulang!** Model Multivariate LSTM telah memperbarui prediksi 4 hari ke depan ({last_reload_time}).")
 
-    # --- 2. 4-DAY FORECAST CARDS WITH REAL PLANT PHOTOS ---
+    # --- 4-DAY FORECAST CARDS ---
+    base_day = int(forecast_result["base_day"])
     f_cols = st.columns(4)
-    
     for i in range(4):
         row = daily_sum.iloc[i]
-        target_hst_str = str(row.get('Proyeksi HST', ''))
-        target_dap = int(''.join(filter(str.isdigit, target_hst_str)) or (latest_obs.get('dap', 30) + i + 1))
-        day_label = f"HARI KE-{target_dap}"
-        
-        mat_str = str(row['Prediksi Kematangan (%)'])
+        target_day = base_day + i + 1
+        hst_lbl, phase_text = format_cycle_stage(target_day)
+        mat_str = str(row["Prediksi Kematangan (%)"])
+        lw_str = str(row["Prediksi Lebar Daun (cm)"])
         try:
-            mat_num = float(mat_str.replace('%', '').strip())
+            mat_num = float(mat_str.replace("%", "").strip())
         except Exception:
-            mat_num = 25.0
-            
+            mat_num = 50.0
         progress_val = min(max(mat_num, 5.0), 100.0)
-        
-        # Dynamic phase badge based on actual plant day (HST)
-        if target_dap <= 4:
-            phase_text = "Fase Semai"
-            badge_bg = "#f3e8ff"
-            badge_color = "#7e22ce"
-            badge_border = "#d8b4fe"
-        elif target_dap <= 14:
-            phase_text = "Pembibitan"
-            badge_bg = "#eff6ff"
-            badge_color = "#2563eb"
-            badge_border = "#bfdbfe"
-        elif target_dap < 30:
-            phase_text = "Masa Pertumbuhan"
-            badge_bg = "#ecfdf5"
-            badge_color = "#047857"
-            badge_border = "#a7f3d0"
-        elif target_dap < 36:
-            phase_text = "Mendekati Panen"
-            badge_bg = "#fef3c7"
-            badge_color = "#b45309"
-            badge_border = "#fde68a"
-        else:
-            phase_text = "Siap Panen"
-            badge_bg = "#dcfce7"
-            badge_color = "#15803d"
-            badge_border = "#86efac"
 
-        # Determine dynamic plant image matching the specific HST phase and reload seed
-        phase_key = get_plant_phase_key(target_dap)
-        img_src = get_forecast_image_for_dap(target_dap, (i + reload_seed) % 4)
-        
-        # Robust fallback: check local forecast_images or raw dataset folders on Cloud
-        if not img_src:
-            img_candidate = os.path.join(local_img_dir, f"{phase_key}_{((i + reload_seed) % 4) + 1}.jpg")
-            if os.path.exists(img_candidate):
-                import base64
-                with open(img_candidate, "rb") as f_img:
-                    img_src = f"data:image/jpeg;base64,{base64.b64encode(f_img.read()).decode('utf-8')}"
-            else:
-                cat_map = {
-                    "semai": "Masa_Pertumbuhan",
-                    "vegetatif": "Masa_Pertumbuhan",
-                    "pra_panen": "Mendekati_Panen",
-                    "siap_panen": "Siap_Panen"
-                }
-                cat_name = cat_map.get(phase_key, "Siap_Panen")
-                import glob
-                found = glob.glob(os.path.join(BASE_DIR, cat_name, "*.jpg")) or glob.glob(os.path.join(BASE_DIR, "data", "images", cat_name, "*.jpg"))
-                if found:
-                    idx_pick = (i * 3 + reload_seed) % len(found)
-                    import base64
-                    with open(found[idx_pick], "rb") as f_img:
-                        img_src = f"data:image/jpeg;base64,{base64.b64encode(f_img.read()).decode('utf-8')}"
-                else:
-                    img_src = ""
+        if target_day <= 10:
+            badge_bg, badge_color, badge_border = "#eff6ff", "#1d4ed8", "#bfdbfe"
+        elif target_day <= 22:
+            badge_bg, badge_color, badge_border = "#ecfdf5", "#047857", "#a7f3d0"
+        elif target_day <= 31:
+            badge_bg, badge_color, badge_border = "#fef3c7", "#b45309", "#fde68a"
+        else:
+            badge_bg, badge_color, badge_border = "#dcfce7", "#15803d", "#86efac"
+
+        img_src = _pick_sample_image_b64(target_day, i, reload_seed=reload_seed)
+        img_html = (
+            f"""<img src="{img_src}" alt="Visualisasi Fase" style="width: 100%; height: 130px; object-fit: cover; border-radius: 10px; border: 1px solid #e2e8f0; display: block;" />"""
+            if img_src else
+            """<div style="width: 100%; height: 130px; background: #f1f5f9; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.8rem;">🌱 Sampel Fase</div>"""
+        )
 
         with f_cols[i]:
-            img_html = f"""<img src="{img_src}" alt="Visualisasi Kondisi" style="width: 100%; height: 135px; object-fit: cover; border-radius: 10px; border: 1px solid #e2e8f0; display: block;" />""" if img_src else """<div style="width: 100%; height: 135px; background: #f1f5f9; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.8rem;">🌱 Foto Sampel</div>"""
-            
             st.html(f"""
             <div style="background: #ffffff; border: 1.5px solid #d1fae5; border-radius: 16px; padding: 16px 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); margin-bottom: 16px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-                    <span style="font-size: 0.78rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em;">
-                        {day_label}
-                    </span>
-                    <span style="background: {badge_bg}; color: {badge_color}; font-size: 0.72rem; font-weight: 800; padding: 3px 10px; border-radius: 9999px; border: 1px solid {badge_border};">
-                        {phase_text}
-                    </span>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; gap: 4px;">
+                    <span style="font-size: 0.76rem; font-weight: 800; color: #64748b; text-transform: uppercase;">HARI +{i+1} ({hst_lbl})</span>
+                    <span style="background: {badge_bg}; color: {badge_color}; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 9999px; border: 1px solid {badge_border};">{phase_text}</span>
                 </div>
-                
-                <div style="font-size: 2.1rem; font-weight: 800; color: #059669; margin: 4px 0 6px 0; line-height: 1.1;">
-                    {mat_str}
-                </div>
-                
-                <div style="background: #dcfce7; border-radius: 9999px; height: 6px; overflow: hidden; margin-bottom: 12px;">
+                <div style="font-size: 1.9rem; font-weight: 800; color: #059669; margin: 4px 0 2px 0; line-height: 1.1;">{mat_str}</div>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #0284c7; margin-bottom: 8px;">🍃 Lebar Daun: {lw_str}</div>
+                <div style="background: #dcfce7; border-radius: 9999px; height: 6px; overflow: hidden; margin-bottom: 10px;">
                     <div style="background: #10b981; width: {progress_val}%; height: 100%; border-radius: 9999px;"></div>
                 </div>
-                
-                <div style="font-size: 0.76rem; font-weight: 600; color: #64748b; margin-bottom: 6px;">
-                    Visualisasi Kondisi:
-                </div>
-                
                 {img_html}
             </div>
             """)
-            
-    st.markdown("<br/>", unsafe_allow_html=True)
-    
-    # --- 3. SUMMARY TABLE ---
-    st.markdown("<h3 style='color: #065f46;'>📋 Rincian Matriks Harian (Standar Panen Maksimal 40 HST)</h3>", unsafe_allow_html=True)
+
+    st.markdown("<h3 style='color: #065f46;'>📋 Rincian Prediksi Harian (4 Hari ke Depan • Siklus 10 Semai + 28 Tanam)</h3>", unsafe_allow_html=True)
     st.dataframe(daily_sum, use_container_width=True, hide_index=True)
-    
-    st.markdown("<br/>", unsafe_allow_html=True)
-    
-    # --- 4. INTERACTIVE CONNECTED CHART ---
-    st.markdown("<h3 style='color: #065f46;'>📊 Visualisasi Kurva Proyeksi 12 Timestep</h3>", unsafe_allow_html=True)
-    
-    tab_p1, tab_p2 = st.tabs(["🌱 Kurva Kematangan (%)", "📑 Tabel Observasi Per Sesi Waktu (08:00, 12:00, 16:00)"])
-    
+
+    st.markdown("<h3 style='color: #065f46; margin-top: 20px;'>📊 Kurva Prediksi Multivariat LSTM 4 Hari ke Depan</h3>", unsafe_allow_html=True)
+    tab_p1, tab_p2, tab_p3 = st.tabs([
+        "🌱 Kematangan (%) & Lebar Daun (cm)",
+        "💧 Kelembapan Tanah & pH Tanah",
+        "📑 Tabel Rinci 12 Langkah"
+    ])
+
+    forecast_x = [f"{r['day_label']} {r['time']}" for _, r in det_df.iterrows()]
+
     with tab_p1:
-        # Connected History + Forecast Plot
-        fig_pred = go.Figure()
-        
-        # Historical actual trace
+        c1, c2 = st.columns(2)
         recent_hist = history_df.tail(15)
-        fig_pred.add_trace(go.Scatter(
-            x=[f"H{r['day']} {r['time']}" for _, r in recent_hist.iterrows()],
-            y=recent_hist['maturity_level'],
-            mode="lines+markers",
-            name="Historis Sensorik Aktual",
-            line=dict(color="#047857", width=2.5),
-            marker=dict(size=6, color="#065f46")
-        ))
-        
-        # Forecast trace
-        forecast_x = [f"{r.get('day_label', 'Hari +' + str(r.get('step', '')))} {r.get('time', '')}" for _, r in det_df.iterrows()]
-        mat_series = det_df['maturity_level'] if 'maturity_level' in det_df.columns else (det_df['predicted_maturity'] if 'predicted_maturity' in det_df.columns else [35.0] * len(det_df))
-        fig_pred.add_trace(go.Scatter(
-            x=forecast_x,
-            y=mat_series,
-            mode="lines+markers",
-            name="Proyeksi Model LSTM (4 Hari)",
-            line=dict(color="#0284c7", width=3, dash="dash"),
-            marker=dict(size=7, color="#0369a1", symbol="diamond")
-        ))
-        
-        # Maximum 40-day harvest threshold reference line
-        fig_pred.add_hline(
-            y=37.0,
-            line_dash="dot",
-            line_color="#10b981",
-            line_width=2,
-            annotation_text="Ambang Batas Kematangan Panen Prima (37%)",
-            annotation_position="top left"
-        )
-        
-        fig_pred.update_layout(
-            title=f"Koneksi Kurva Historis vs Proyeksi Model LSTM: {selected_plant_id}",
-            xaxis_title="Kronologi Waktu (Historis → 4 Hari ke Depan)",
-            yaxis_title="Kematangan (%)",
-            hovermode="x unified",
-            template="plotly_white",
-            plot_bgcolor="rgba(248, 250, 252, 0.8)",
-            paper_bgcolor="rgba(0,0,0,0)",
-            height=380,
-            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
-        )
-        st.plotly_chart(fig_pred, use_container_width=True)
-        
+        hist_x = [f"H{r['day']} {r['time']}" for _, r in recent_hist.iterrows()]
+
+        with c1:
+            fig_m = go.Figure()
+            fig_m.add_trace(go.Scatter(x=hist_x, y=recent_hist["maturity_level"], mode="lines+markers", name="Historis Aktual", line=dict(color="#047857", width=2.5)))
+            fig_m.add_trace(go.Scatter(x=forecast_x, y=det_df["maturity_level"], mode="lines+markers", name="Prediksi LSTM (4 Hari)", line=dict(color="#0284c7", width=3, dash="dash")))
+            fig_m.update_layout(title="Proyeksi Kematangan Pakcoy (%)", xaxis_title="Historis → 4 Hari ke Depan", yaxis_title="Kematangan (%)", template="plotly_white", height=350)
+            st.plotly_chart(fig_m, use_container_width=True)
+
+        with c2:
+            fig_lw = go.Figure()
+            fig_lw.add_trace(go.Scatter(x=hist_x, y=recent_hist["leaf_width"], mode="lines+markers", name="Lebar Daun Aktual", line=dict(color="#15803d", width=2.5)))
+            fig_lw.add_trace(go.Scatter(x=forecast_x, y=det_df["leaf_width"], mode="lines+markers", name="Prediksi Lebar Daun (LSTM)", line=dict(color="#f59e0b", width=3, dash="dash")))
+            fig_lw.add_hline(y=9.6, line_dash="dot", line_color="#dc2626", annotation_text="Siap Panen (≥ 9,6 cm)")
+            fig_lw.update_layout(title="Proyeksi Lebar Daun (cm)", xaxis_title="Historis → 4 Hari ke Depan", yaxis_title="Lebar Daun (cm)", template="plotly_white", height=350)
+            st.plotly_chart(fig_lw, use_container_width=True)
+
     with tab_p2:
-        renamed_det = {
-            "step": "Timestep",
-            "day_label": "Proyeksi Hari",
-            "day": "Hari Ke-",
-            "dap": "HST",
+        c3, c4 = st.columns(2)
+        with c3:
+            fig_sm = go.Figure()
+            fig_sm.add_trace(go.Scatter(x=forecast_x, y=det_df["soil_moisture"], mode="lines+markers", name="Kelembapan Tanah (%)", line=dict(color="#0284c7", width=3)))
+            fig_sm.add_hrect(y0=50.0, y1=65.0, line_width=0, fillcolor="#10b981", opacity=0.14)
+            fig_sm.update_layout(title="Prediksi Kelembapan Tanah 4 Hari ke Depan", yaxis_title="Kelembapan (%)", template="plotly_white", height=330)
+            st.plotly_chart(fig_sm, use_container_width=True)
+        with c4:
+            fig_ph = go.Figure()
+            fig_ph.add_trace(go.Scatter(x=forecast_x, y=det_df["ph_level"], mode="lines+markers", name="pH Tanah", line=dict(color="#7c3aed", width=3)))
+            fig_ph.add_hrect(y0=5.8, y1=6.5, line_width=0, fillcolor="#10b981", opacity=0.14)
+            fig_ph.update_layout(title="Prediksi pH Media Tanah 4 Hari ke Depan", yaxis_title="pH Tanah", template="plotly_white", height=330)
+            st.plotly_chart(fig_ph, use_container_width=True)
+
+    with tab_p3:
+        renamed = {
+            "step": "Langkah",
+            "day_label": "Hari Ke Depan",
+            "day": "Hari Siklus",
+            "hst_label": "Fase / HST",
             "time": "Waktu",
-            "soil_moisture": "Kelembaban (%)",
+            "soil_moisture": "Kelembapan Tanah (%)",
             "temperature": "Suhu (°C)",
-            "maturity_level": "Prediksi Kematangan (%)",
+            "ph_level": "pH Tanah",
+            "leaf_width": "Lebar Daun (cm)",
+            "maturity_level": "Kematangan (%)",
             "maturity_delta": "Perubahan (%)",
-            "status": "Kondisi Lingkungan",
-            "harvest_status": "Status Panen"
+            "status": "Status Penyiraman",
+            "harvest_status": "Status Siklus"
         }
-        st.dataframe(det_df.rename(columns=renamed_det), use_container_width=True, hide_index=True)
+        st.dataframe(det_df.rename(columns=renamed), use_container_width=True, hide_index=True)

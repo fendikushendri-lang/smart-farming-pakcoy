@@ -96,7 +96,7 @@ def render_history():
     # Dua tab: Log Aktivitas Sistem (sesuai screenshot) & Database Telemetri
     tab_activity, tab_telemetry = st.tabs([
         "📋 Riwayat Aktivitas & Prediksi AI",
-        "📊 Database Telemetri Sensor (40 Hari)"
+        "📊 Database Telemetri Media Tanah (38 Hari • 1.600 Observasi)"
     ])
     
     # =========================================================================
@@ -127,7 +127,7 @@ def render_history():
         """)
         
         # Streamlit Pills Filter
-        filter_options = ["Semua", "LSTM", "CNN", "Pengaturan", "Sistem"]
+        filter_options = ["Semua", "Forecaster", "Vision AI", "Pengaturan", "Sistem"]
         sel_filter = st.pills(
             "Filter Aktivitas:",
             filter_options,
@@ -208,8 +208,8 @@ def render_history():
             <div class="hero-badge">📜 Database Telemetri & Log Observasi</div>
             <h2 class="hero-title" style="font-size: 1.6rem;">Histori Observasi Pertumbuhan Pakcoy</h2>
             <p class="hero-subtitle">
-                Akses riwayat lengkap telemetri sensorik 40 hari siklus budidaya dengan minimal 1.600 rekaman data, 
-                mencakup kelembaban media tanam, suhu lingkungan mikro, status aktivasi pompa air, dan pertambahan lebar daun.
+                Akses riwayat lengkap telemetri media tanah selama siklus 38 hari (10 hari semai + 28 hari tanam) sebanyak 1.600 observasi,
+                mencakup kelembapan tanah, suhu lingkungan, pH tanah, status pompa penyiraman, lebar daun (cm), dan warna daun.
             </p>
         </div>
         """)
@@ -222,8 +222,8 @@ def render_history():
             st.warning("Data histori observasi belum tersedia.")
             return
 
-        # 1. RINGKASAN STATISTIK DATASET 1.600+ DATA
-        st.markdown("<h4 style='color: #065f46; margin-bottom: 12px;'>📊 Ringkasan Dataset Telemetri 40 Hari</h4>", unsafe_allow_html=True)
+        # 1. RINGKASAN STATISTIK DATASET 1.600 DATA
+        st.markdown("<h4 style='color: #065f46; margin-bottom: 12px;'>📊 Ringkasan Dataset Telemetri Media Tanah (38 Hari)</h4>", unsafe_allow_html=True)
         
         col_s1, col_s2, col_s3, col_s4, col_s5 = st.columns(5)
         
@@ -232,7 +232,7 @@ def render_history():
             <div style="background: #ffffff; border: 1.5px solid #a7f3d0; border-radius: 12px; padding: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
                 <div style="font-size: 0.72rem; font-weight: 800; color: #047857; text-transform: uppercase;">TOTAL REKAMAN DATA</div>
                 <div style="font-size: 1.4rem; font-weight: 800; color: #065f46; margin-top: 4px;">{total_records:,}</div>
-                <div style="font-size: 0.72rem; color: #059669; font-weight: 600; margin-top: 2px;">≥ 1.600 Baris Data</div>
+                <div style="font-size: 0.72rem; color: #059669; font-weight: 600; margin-top: 2px;">1.600 Observasi Simetris</div>
             </div>
             """)
             
@@ -242,7 +242,7 @@ def render_history():
             <div style="background: #ffffff; border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
                 <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase;">RENTANG BUDIDAYA</div>
                 <div style="font-size: 1.4rem; font-weight: 800; color: #0369a1; margin-top: 4px;">{max_day} Hari</div>
-                <div style="font-size: 0.72rem; color: #0284c7; font-weight: 600; margin-top: 2px;">Siklus Penuh 40 HST</div>
+                <div style="font-size: 0.72rem; color: #0284c7; font-weight: 600; margin-top: 2px;">10 Semai + 28 Tanam</div>
             </div>
             """)
             
@@ -272,7 +272,7 @@ def render_history():
             <div style="background: #ffffff; border: 1.5px solid #fed7aa; border-radius: 12px; padding: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
                 <div style="font-size: 0.72rem; font-weight: 800; color: #c2410c; text-transform: uppercase;">AKTIVASI POMPA AIR</div>
                 <div style="font-size: 1.4rem; font-weight: 800; color: #ea580c; margin-top: 4px;">{pump_on_count:,}x</div>
-                <div style="font-size: 0.72rem; color: #c2410c; font-weight: 600; margin-top: 2px;">Irigasi Otomatis IoT</div>
+                <div style="font-size: 0.72rem; color: #c2410c; font-weight: 600; margin-top: 2px;">Penyiraman Otomatis IoT</div>
             </div>
             """)
 

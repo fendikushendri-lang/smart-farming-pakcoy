@@ -249,13 +249,13 @@ KONTEKS TAMBAHAN BATCH YANG DITANYAKAN PENGGUNA ({target_q_bid}):
 
 KONTEKS SENSOR BATCH FOKUS AKTIF ({batch_id}):
 - ID Batch / Tanaman: {batch_id} ({plant_name})
-- Umur Tanaman: {dap} HST (Hari Setelah Tanam) [Siklus budidaya: 1–40 HST, masa panen prima: 35–38 HST, batas maksimal: 40 HST]
+- Umur Tanaman: {dap} HST [Siklus budidaya media tanah: 10 hari masa semai sebelum pindah tanam + 28 hari utuh masa budidaya = 38 hari total]
 - Kelembapan Tanah: {moisture:.1f}% (Kondisi: {condition}, rentang ideal: 50% - 65%)
-- Suhu Lingkungan: {temp:.1f}°C (Rentang ideal: 22°C - 28°C)
-- Status Pompa Irigasi: {pump} (Otomatis ON menyiram jika kelembapan < 50%, OFF standby jika >= 50%)
+- Suhu Lingkungan: {temp:.1f}°C (Rentang ideal: 22°C - 28,5°C)
+- Status Pompa Penyiraman: {pump} (Otomatis ON menyiram jika kelembapan tanah < 50%, OFF standby jika >= 50%)
 - Lebar Daun Terkini: {leaf_w:.1f} cm | Tingkat Kematangan: {maturity_lvl:.1f}%
-- Hasil Analisis Visual (CNN): {cnn_info}
-- Proyeksi Pertumbuhan (LSTM): {lstm_info}
+- Hasil Analisis Visual (CNN Lebar & Warna Daun + Grad-CAM): {cnn_info}
+- Proyeksi Pertumbuhan (Multivariate LSTM 4 Hari ke Depan): {lstm_info}
 {queried_batch_info}
 
 PANDUAN PERILAKU & ATURAN MENJAWAB:
@@ -346,45 +346,33 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
                 f"- **Fase & Umur:** **{b_stage}** — **{b_dap} HST**\n"
                 f"- **Kelembapan Tanah:** **{b_moist:.1f}%** ({b_cond}, ideal: 50%–65%)\n"
                 f"- **Suhu Lingkungan:** **{b_temp:.1f}°C** (ideal: 22°C–28°C)\n"
-                f"- **Status Pompa Irigasi:** {pump_desc}\n"
+                f"- **Status Pompa Penyiraman:** {pump_desc}\n"
                 f"- **Morfologi Daun:** Lebar daun **{b_leaf:.1f} cm** | Tingkat Kematangan **{b_mat:.1f}%**\n\n"
                 f"{harvest_note}"
             )
 
     # =========================================================================
-    # 2. PERTANYAAN INVENTARIS SELURUH BATCH (PCK-001 s.d. PCK-040)
+    # 2. PERTANYAAN INVENTARIS SELURUH BATCH (PCK-001 s.d. PCK-038 + PCK-FULL38)
     # =========================================================================
-    if any(k in msg_lower for k in ["semua batch", "daftar batch", "ada berapa batch", "total batch", "pck-001 sampai pck-040", "pck-001 s.d. pck-040", "semua tanaman", "ringkasan 40 batch", "ringkasan batch", "kondisi 40 batch"]):
+    if any(k in msg_lower for k in ["semua batch", "daftar batch", "ada berapa batch", "total batch", "pck-001", "semua tanaman", "ringkasan batch"]):
         return (
-            "Sistem **Smart Farming Pakcoy** saat ini mengelola tepat **40 Batch Tanaman Aktif** (**PCK-001** s.d. **PCK-040**) dengan rincian tahapan budidaya sebagai berikut:\n\n"
-            "1. **Fase Semai (1–4 HST):** Batch **PCK-001** s.d. **PCK-004** (Kecambah & kotiledon muncul).\n"
-            "2. **Fase Pembibitan (5–14 HST):** Batch **PCK-005** s.d. **PCK-014** (Daun sejati 2–4 helai, irigasi presisi).\n"
-            "3. **Fase Vegetatif Aktif (15–29 HST):** Batch **PCK-015** s.d. **PCK-029** (Pertumbuhan roset dan lebar daun pesat).\n"
-            "4. **Fase Pra-Panen (30–34 HST):** Batch **PCK-030** s.d. **PCK-034** (Tajuk rimbun, mendekati jendela panen).\n"
-            "5. **Fase Siap Panen Prima (35–39 HST):** Batch **PCK-035** s.d. **PCK-039** (Lebar daun >= 10 cm, kematangan >= 89%, sangat prima untuk dipetik).\n"
-            "6. **Batas Panen Maksimal (40 HST):** Batch **PCK-040** (Batas akhir siklus panen komersial agar serat daun tidak mengeras).\n\n"
-            "Anda dapat memilih batch mana saja pada menu dropdown di sidebar untuk memantau grafik sensor dan analisis AI-nya secara mendetail!"
+            "Sistem **Smart Pakcoy AI** mengelola **38 Batch Media Tanah** (**PCK-001** s.d. **PCK-038**) serta **PCK-FULL38** sesuai siklus **10 hari semai + 28 hari tanam**:\n\n"
+            "1. **Masa Semai (Hari 1–10):** Batch **PCK-001** s.d. **PCK-010** (Minimal 10 hari semai sebelum pindah tanam).\n"
+            "2. **Masa Pertumbuhan (1–12 HST / Hari 11–22):** Batch **PCK-011** s.d. **PCK-022** (Penyiraman tanah otomatis, lebar daun < 5,6 cm).\n"
+            "3. **Mendekati Panen (13–21 HST / Hari 23–31):** Batch **PCK-023** s.d. **PCK-031** (Lebar daun 5,6–9,5 cm, hijau segar merata).\n"
+            "4. **Siap Panen (22–28 HST / Hari 32–38):** Batch **PCK-032** s.d. **PCK-038** (Lebar daun >= 9,6 cm, warna hijau tua pekat siap panen)."
         )
 
     # Pertanyaan: Batch mana yang siap panen?
     if any(k in msg_lower for k in ["mana yang siap panen", "mana yang bisa dipanen", "siap panen", "siap dipanen", "harvest ready"]):
         return (
-            "Berdasarkan standar umur dan biometrik lebar daun (>= 10 cm serta kematangan >= 89%), batch yang saat ini **Siap Dipanen** adalah:\n\n"
-            "- **PCK-035** (35 HST): Lebar daun ~10.1 cm (Mulai masuk jendela panen komersial prima)\n"
-            "- **PCK-036** (36 HST): Lebar daun ~10.5 cm (Kualitas panen prima)\n"
-            "- **PCK-037** (37 HST): Lebar daun ~10.8 cm (Kualitas panen prima)\n"
-            "- **PCK-038** (38 HST): Lebar daun ~11.0 cm (Puncak bobot panen prima)\n"
-            "- **PCK-039** (39 HST): Lebar daun ~11.1 cm (Sangat disarankan panen hari ini)\n"
-            "- **PCK-040** (40 HST): Lebar daun ~11.2 cm (**Batas Maksimal Panen** — Wajib segera dipanen agar pelepah tidak alot).\n\n"
-            "Total ada **6 batch** yang siap dipanen saat ini!"
+            "Berdasarkan siklus 10 hari semai + 28 hari tanam serta lebar daun (>= 9,6 cm) dan warna hijau tua pekat, batch yang **Siap Panen** adalah **PCK-032** s.d. **PCK-038** (22–28 HST / Hari ke-32 s.d. ke-38)."
         )
 
     # Pertanyaan: Batch mana yang masih semai atau bibit?
     if any(k in msg_lower for k in ["mana yang semai", "batch semai", "batch bibit", "persemaian"]):
         return (
-            "Batch yang saat ini berada dalam tahap pembibitan dan persemaian adalah:\n\n"
-            "- **Fase Semai (1–4 HST):** **PCK-001** s.d. **PCK-004** (Benih baru berkecambah, membutuhkan media lembap dan sinar matahari pagi).\n"
-            "- **Fase Pembibitan / Seedling (5–14 HST):** **PCK-005** s.d. **PCK-014** (Sudah memiliki 2–4 helai daun sejati, bersiap masuk fase vegetatif)."
+            "Batch yang berada pada **Masa Semai (Minimal 10 Hari sebelum pindah tanam)** adalah **PCK-001** s.d. **PCK-010** (Hari ke-1 s.d. ke-10)."
         )
 
     # =========================================================================
@@ -414,7 +402,7 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
         return (
             "**Pakcoy** (*Brassica rapa* subsp. *chinensis*) atau yang sering disebut **sawi sendok** adalah jenis sayuran daun hijau dari keluarga kubis-kubisan (*Brassicaceae*). "
             "Tanaman ini memiliki pelepah daun yang tebal, putih atau kehijauan berbentuk sendok, serta helaian daun yang renyah dan kaya nutrisi seperti vitamin A, C, K, asam folat, serta kalsium. "
-            "Pakcoy sangat digemari karena siklus tanamnya yang singkat (**30–40 hari** setelah tanam) dan mudah dibudidayakan di polybag maupun hidroponik."
+            "Pakcoy sangat digemari karena siklus tanamnya singkat (**10 hari masa semai + 28 hari masa budidaya = 38 hari**) dan sangat cocok dibudidayakan pada media tanah (polybag maupun bedengan)."
         )
 
     # Mengapa daun menguning?
@@ -450,20 +438,17 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
     # Kapan panen / Berapa lama panen?
     if any(k in msg_lower for k in ["kapan panen", "berapa lama panen", "umur panen", "masa panen", "waktu panen"]):
         return (
-            "Tanaman pakcoy umumnya siap dipanen pada umur **30 hingga 40 HST** (Hari Setelah Tanam):\n\n"
-            "- **Jendela Panen Prima (35–38 HST):** Pada fase ini bobot tanaman optimal, daun hijau segar lebar (>= 10 cm), pelepah renyah manis, dan kematangan mencapai >= 89%.\n"
-            "- **Batas Maksimal (40 HST):** Tanaman wajib dipanen paling lambat pada 40 HST untuk mencegah daun mengeras berserat dan munculnya bunga (*bolting*)."
+            "Tanaman pakcoy media tanah membutuhkan **minimal 10 hari masa semai** sebelum pindah tanam, diikuti **28 hari utuh masa budidaya** (total **38 hari**):\n\n"
+            "- **Jendela Panen Prima (22–28 HST / Hari ke-32 s.d. ke-38):** Lebar daun mencapai **>= 9,6 cm**, warna daun hijau tua pekat berklorofil tinggi, dan pelepah renyah.\n"
+            "- **Puncak Panen (28 HST / Hari ke-38):** Lakukan pemanenan agar pelepah tidak berserat keras."
         )
 
-    # Pupuk & Nutrisi
-    if any(k in msg_lower for k in ["pupuk", "nutrisi", "npk", "ab mix", "ppm", "dosis pupuk"]):
+    # Pupuk & Nutrisi Media Tanah
+    if any(k in msg_lower for k in ["pupuk", "nutrisi", "npk", "dosis pupuk"]):
         return (
-            "Rekomendasi pemupukan dan nutrisi untuk pakcoy:\n\n"
-            "1. **Media Tanah / Polybag:** Gunakan pupuk dasar kompos/kandang matang, dilanjutkan pemupukan susulan **NPK 16-16-16** seminggu sekali (dosis 2–3 gram per liter air).\n"
-            "2. **Sistem Hidroponik:** Gunakan larutan **AB Mix Sayuran Daun** dengan kepekatan bertahap:\n"
-            "   - Semai (1–10 HST): 400–600 PPM\n"
-            "   - Vegetatif (11–25 HST): 800–1000 PPM\n"
-            "   - Pra-Panen (26–40 HST): 1050–1400 PPM (EC 1.5–2.0, pH 6.0–6.8)."
+            "Rekomendasi pemupukan budidaya pakcoy pada **media tanah / polybag**:\n\n"
+            "1. **Pupuk Dasar:** Campuran tanah gembur, kompos/pupuk kandang matang, dan sekam bakar (2 : 1 : 1).\n"
+            "2. **Pupuk Susulan:** Berikan pupuk organik cair atau **NPK 16-16-16** (2–3 gram/liter air) seminggu sekali pada fase vegetatif sambil menjaga pH tanah di rentang **5,8–6,5**."
         )
 
     # Etiolasi / Kutilang
@@ -539,48 +524,34 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
             "Sistem ini memberikan aerasi akar yang maksimal sehingga tanaman tumbuh lebih cepat dibanding metode konvensional."
         )
 
-    if any(k in msg_lower for k in ["ph air", "ph tanah", "derajat keasaman"]):
+    if any(k in msg_lower for k in ["ph tanah", "derajat keasaman"]):
         return (
-            "**pH (Derajat Keasaman):**\n"
-            "- Untuk budidaya pakcoy, pH ideal berada pada kisaran netral sedikit asam, yaitu **6.0 hingga 6.8**.\n"
-            "- Jika pH terlalu asam (< 5.5) atau terlalu basa (> 7.5), unsur hara penting seperti Fosfor (P) dan Besi (Fe) akan terikat sehingga akar tidak dapat menyerapnya."
-        )
-
-    if any(k in msg_lower for k in ["ppm", "ec", "kepekatan nutrisi"]):
-        return (
-            "**PPM (Parts Per Million) / EC (Electrical Conductivity):**\n"
-            "- Mengukur kepekatan larutan garam mineral/pupuk dalam air.\n"
-            "- Untuk pakcoy hidroponik: fase semai membutuhkan **400–600 PPM**, fase vegetatif **800–1000 PPM**, dan fase pra-panen hingga **1050–1400 PPM** (EC 1.5–2.0)."
-        )
-
-    if "hidroponik" in msg_lower:
-        return (
-            "**Hidroponik** adalah metode budidaya menanam tanaman tanpa menggunakan media tanah, melainkan memanfaatkan air yang telah dicampur larutan nutrisi hara mineral esensial (seperti AB Mix). "
-            "Contoh sistem hidroponik yang populer untuk pakcoy meliputi NFT (*Nutrient Film Technique*), DFT (*Deep Flow Technique*), dan sistem Wick (sumbu)."
+            "**pH Tanah (Derajat Keasaman Media Tanah):**\n"
+            "- Untuk budidaya pakcoy media tanah, pH ideal berada pada rentang **5,8 hingga 6,5**.\n"
+            "- Jika pH terlalu asam (< 5,5) atau terlalu basa (> 6,5), penyerapan unsur hara oleh akar menjadi kurang optimal."
         )
 
     if any(k in msg_lower for k in ["apa itu iot", "internet of things"]):
         return (
-            "**Internet of Things (IoT)** adalah konsep teknologi di mana berbagai perangkat fisik (seperti sensor kelembaban tanah, sensor suhu, modul ESP32/Arduino, dan relay pompa) terhubung ke jaringan internet. "
-            "Pada sistem **Smart Farming Pakcoy**, IoT memungkinkan penyiraman otomatis berjalan sendiri tanpa harus ditunggui petani secara manual."
+            "**Internet of Things (IoT)** adalah konsep teknologi di mana perangkat sensor kelembapan tanah, sensor suhu, pH tanah, dan relay pompa penyiraman terhubung ke jaringan. "
+            "Pada sistem **Smart Pakcoy AI**, penyiraman otomatis bekerja berbasis ambang kelembapan tanah (< 50,0%)."
         )
 
-    if "lstm" in msg_lower:
+    if any(k in msg_lower for k in ["lstm", "forecaster", "peramalan"]):
         return (
-            "**LSTM** (*Long Short-Term Memory*) adalah arsitektur kecerdasan buatan (Deep Learning) tipe Recurrent Neural Network (RNN) yang sangat andal dalam memproses data deret waktu (*time-series*). "
-            "Dalam sistem ini, LSTM digunakan untuk memproyeksikan tren kelembapan tanah, suhu, dan pertumbuhan pakcoy 4 hari (12 timestep) ke depan."
+            "Pada sistem ini, modul peramalan menggunakan **Multivariate LSTM (Long Short-Term Memory)** 2-lapis "
+            "untuk memproyeksikan kelembapan tanah, suhu, pH tanah, lebar daun (cm), dan tingkat kematangan selama **4 hari ke depan**."
         )
 
-    if "cnn" in msg_lower:
+    if any(k in msg_lower for k in ["cnn", "vision", "klasifikasi citra", "grad-cam"]):
         return (
-            "**CNN** (*Convolutional Neural Network*) adalah arsitektur kecerdasan buatan Deep Learning untuk visi komputer (*computer vision*). "
-            "Dalam aplikasi ini, CNN bertugas memverifikasi spesies daun (Pakcoy vs Selada vs Bayam), mendeteksi tahap kematangan, dan mengukur estimasi lebar daun secara otomatis dari foto kamera."
+            "Pada sistem ini, modul visi komputer menggunakan **CNN (Convolutional Neural Network)** 4-blok "
+            "yang mendeteksi dan memprediksi kematangan pakcoy berdasarkan **lebar daun (cm)** dan **warna daun**, dilengkapi peta aktivasi **Grad-CAM**."
         )
 
     if any(k in msg_lower for k in ["hst", "dap", "apa itu hst", "arti hst"]):
         return (
-            "**HST** adalah singkatan dari **Hari Setelah Tanam** (dalam istilah internasional dikenal sebagai **DAP** atau *Days After Planting*). "
-            "HST adalah satuan hitungan umur tanaman yang dihitung sejak bibit pakcoy dipindahkan dari wadah persemaian ke media tanam utama hingga waktu panen tiba (0 hingga 40 HST)."
+            "**HST** adalah singkatan dari **Hari Setelah Tanam** (dihitung setelah bibit melewati minimal **10 hari masa semai** dan dipindah tanam ke media tanah selama **28 hari masa budidaya**, total 38 hari)."
         )
 
     if "presiden indonesia" in msg_lower:
@@ -602,7 +573,7 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
             f"- **Umur Tanaman:** **{dap} HST**\n"
             f"- **Kelembapan Tanah:** **{moisture:.1f}%** ({condition}, rentang ideal: 50%–65%)\n"
             f"- **Suhu Greenhouse:** **{temp:.1f}°C** (rentang ideal: 22°C–28°C)\n"
-            f"- **Status Pompa Irigasi:** Otomatis {pump_desc}.\n"
+            f"- **Status Pompa Penyiraman:** Otomatis {pump_desc}.\n"
             f"- **Lebar Daun:** **{leaf_w:.1f} cm** | **Kematangan:** **{mat_val:.1f}%**.\n\n"
             f"Ada pertanyaan lain seputar batch ini atau 40 batch lainnya di kebun?"
         )
@@ -622,7 +593,7 @@ def generate_offline_fallback(messages: list, sensor_context: dict = None, curre
         return (
             "Saya adalah asisten virtual pintar untuk sistem **Smart Farming Pakcoy**. "
             "Tugas saya adalah membantu Anda memantau seluruh **40 batch tanaman** (**PCK-001** s.d. **PCK-040**), "
-            "memberikan analisis telemetri sensorik *real-time* (kelembaban tanah, suhu, pompa otomatis), hasil AI (CNN & LSTM), "
+            "memberikan analisis telemetri sensorik *real-time* (kelembaban tanah, suhu, pompa otomatis), hasil AI (Feature Classifier & Time-Series Forecaster), "
             "serta menjawab segala pertanyaan seputar budidaya pakcoy maupun pengetahuan umum dengan ramah dan jelas!"
         )
 
@@ -736,9 +707,14 @@ def run_gemini_chat_query(
             except ClientError as ce:
                 err_text = ce.message if hasattr(ce, "message") else str(ce)
                 if "API_KEY_INVALID" in err_text or "API key not valid" in err_text:
+                    ans = generate_offline_fallback(messages, sensor_context, current_plant_id)
                     return {
                         "role": "assistant",
-                        "content": "⚠️ **Kunci API Google Gemini Tidak Valid**: Kunci API yang dimasukkan tidak diterima oleh Google AI Studio. Silakan periksa atau masukkan kembali API Key yang benar pada panel konfigurasi di atas.",
+                        "content": (
+                            f"{ans}\n\n---\n"
+                            "⚠️ *(Info Kunci API: Kunci API Google Gemini yang terpasang tidak valid atau ditolak oleh server Google AI Studio. "
+                            "Jawaban di atas tetap disajikan lengkap oleh Engine Analisis Internal. Silakan masukkan API Key resmi berawalan `AIzaSy...` di menu Pengaturan atau Streamlit Secrets)*"
+                        ),
                         "tool_calls": []
                     }
                 continue

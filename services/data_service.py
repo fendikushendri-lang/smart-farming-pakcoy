@@ -95,6 +95,12 @@ def get_activity_logs(filter_type: str = "Semua"):
     if filter_type == "Semua" or not filter_type:
         query = "SELECT * FROM activity_logs ORDER BY id DESC"
         df = pd.read_sql_query(query, conn)
+    elif filter_type == "Forecaster":
+        query = "SELECT * FROM activity_logs WHERE jenis IN ('Forecaster', 'LSTM') ORDER BY id DESC"
+        df = pd.read_sql_query(query, conn)
+    elif filter_type == "Vision AI":
+        query = "SELECT * FROM activity_logs WHERE jenis IN ('Vision AI', 'CNN') ORDER BY id DESC"
+        df = pd.read_sql_query(query, conn)
     else:
         query = "SELECT * FROM activity_logs WHERE jenis = ? ORDER BY id DESC"
         df = pd.read_sql_query(query, conn, params=(filter_type,))

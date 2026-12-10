@@ -175,7 +175,7 @@ Pedoman Penting:
                 reply += f"### Deteksi Anomali untuk {plant_id}\n"
                 for a in anomalies[:3]:
                     reply += f"* **{a['title']}** (Tingkat: {a['severity']}): {a['description']}\n"
-                reply += f"\n**Rekomendasi:** Periksa sistem irigasi dan jadwal penyiraman untuk menjaga kelembaban di 50-65%."
+                reply += f"\n**Rekomendasi:** Periksa sistem penyiraman otomatis dan jadwal pompa untuk menjaga kelembapan di 50-65%."
             else:
                 reply += f"Tidak terdeteksi anomali kritis pada {plant_id}. Semua parameter lingkungan berada dalam rentang optimal."
         else:

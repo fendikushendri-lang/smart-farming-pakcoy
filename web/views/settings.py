@@ -93,7 +93,7 @@ def render_settings():
             st.html("""
             <div style="background: #ecfdf5; border: 1.5px solid #a7f3d0; border-radius: 12px; padding: 14px 18px; margin-top: 14px; color: #065f46; font-size: 0.88rem;">
                 💡 <strong>Mode Asisten Cerdas Offline Aktif:</strong> Belum ada API key Google AI Studio yang disimpan. 
-                Sistem tetap berfungsi penuh menjawab pertanyaan perkembangan tanaman, analisis kelembaban, suhu, dan deteksi anomali menggunakan engine internal berbasis data aktual 40 hari.
+                Sistem tetap berfungsi penuh menjawab pertanyaan perkembangan tanaman, analisis kelembapan tanah, suhu, pH tanah, dan deteksi anomali menggunakan engine internal berbasis data 38 hari (10 hari semai + 28 hari tanam).
             </div>
             """)
             

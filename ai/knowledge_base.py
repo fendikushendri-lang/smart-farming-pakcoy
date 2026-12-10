@@ -1,98 +1,100 @@
 """
-Knowledge Base khusus Tanaman Pakcoy (Brassica rapa subsp. chinensis)
-Menyediakan referensi agronomis, parameter ideal, fase fisiologis, dan panduan budidaya.
-Aturan Mutlak Budidaya: Masa panen pakcoy maksimal adalah 40 hari (HST / DAP).
+Knowledge Base khusus Budidaya Pakcoy Media Tanah (Brassica rapa subsp. chinensis)
+Siklus Budidaya: Minimal 10 Hari Masa Semai + 28 Hari Masa Budidaya (Total 38 Hari).
 """
 
 PACOY_KNOWLEDGE = {
     "nama_ilmiah": "Brassica rapa subsp. chinensis",
     "nama_lokal": ["Pakcoy", "Bok Choy", "Sawi Sendok", "Pokcoy"],
+    "media_tanam": "Media tanah gembur kaya bahan organik (polybag / bedengan)",
     "aturan_masa_panen": {
-        "batas_maksimal_hst": 40,
-        "jendela_panen_optimal": "30 - 38 HST",
-        "batas_kritis_panen": "40 HST (Batas mutlak panen, > 40 HST memicu serat alot dan bolting)",
-        "deskripsi": "Pakcoy adalah komoditas berumur genjah dengan siklus hidup panen maksimal 40 hari setelah tanam (HST)."
+        "masa_semai_hari": 10,
+        "masa_budidaya_hst": 28,
+        "total_siklus_hari": 38,
+        "jendela_panen_optimal": "22 - 28 HST (Hari ke-32 s.d. ke-38 sejak semai)",
+        "batas_kritis_panen": "28 HST / Hari ke-38 (Puncak panen optimal; menunda panen memicu serat alot)",
+        "deskripsi": "Pakcoy dibudidayakan pada media tanah dengan siklus minimal 10 hari masa semai sebelum pindah tanam, diikuti 28 hari utuh masa budidaya (total 38 hari)."
     },
     "fase_pertumbuhan": {
-        "Initial Stage (Semai / Bibit)": {
-            "rentang_hst": "1 - 10 HST (DAP)",
-            "karakteristik": "Kotiledon muncul, 2-4 helai daun sejati kecil, perakaran muda mulai berkembang.",
-            "kebutuhan_air": "Kelembaban media cukup tinggi (65-75%), drainase lancar, jangan tergenang.",
-            "kebutuhan_suhu": "25 - 30°C optimal untuk perkecambahan dan translokasi fotosintat awal.",
-            "tindakan_petani": "Pastikan pencahayaan cukup agar bibit tidak etiolasi (kutilang), jaga kelembaban tanah.",
-            "sisa_ke_panen_maksimal": "30 - 39 hari lagi menuju batas maksimal 40 HST."
+        "Masa Semai (Pra-Tanam)": {
+            "rentang_hari": "Hari ke-1 s.d. ke-10 (Minimal 10 Hari Semai)",
+            "lebar_daun_cm": "1,5 - 3,8 cm",
+            "warna_daun": "Hijau muda cerah (kotiledon hingga 2-3 daun sejati)",
+            "kebutuhan_air": "Kelembapan tanah stabil 55% - 65%, drainase baik, hindari genangan.",
+            "kebutuhan_suhu": "24 - 29°C optimal untuk perkecambahan dan penguatan akar bibit.",
+            "tindakan_petani": "Pastikan sinar matahari cukup agar bibit tidak etiolasi sebelum pindah tanam pada Hari ke-10."
         },
-        "Vegetative Stage (Masa Pertumbuhan Cepat)": {
-            "rentang_hst": "11 - 25 HST (DAP)",
-            "karakteristik": "Pembentukan roset daun aktif, daun melebar hijau segar, tangkai daun (petiole) mulai menebal.",
-            "kebutuhan_air": "Kelembaban media optimal (55-65%), kebutuhan air meningkat seiring pertambahan biomassa.",
-            "kebutuhan_suhu": "22 - 28°C untuk fotosintesis optimal, toleransi hingga 30°C.",
-            "tindakan_petani": "Pemupukan unsur nitrogen (N) dan kalium (K), pantau kelembaban dan sirkulasi udara.",
-            "sisa_ke_panen_maksimal": "15 - 29 hari lagi menuju batas maksimal 40 HST."
+        "Masa Pertumbuhan (Vegetatif)": {
+            "rentang_hari": "1 - 12 HST (Hari ke-11 s.d. ke-22)",
+            "lebar_daun_cm": "3,9 - 5,5 cm",
+            "warna_daun": "Hijau muda segar",
+            "kebutuhan_air": "Kelembapan tanah 50% - 65% melalui penyiraman otomatis (<50% pompa ON).",
+            "kebutuhan_suhu": "22 - 28°C untuk fotosintesis optimal.",
+            "tindakan_petani": "Jaga kestabilan penyiraman tanah, pH tanah 5,8 - 6,5, dan pemupukan organik/NPK media tanah."
         },
-        "Pre-Harvest Stage (Mendekati Panen)": {
-            "rentang_hst": "26 - 34 HST (DAP)",
-            "karakteristik": "Kanopi daun memadat, daun lebih kaku dan renyah, pertumbuhan vertikal melambat, akumulasi berat segar.",
-            "kebutuhan_air": "Kelembaban terkontrol (50-55%), hindari over-watering agar tidak memicu busuk basah.",
-            "kebutuhan_suhu": "24 - 28°C.",
-            "tindakan_petani": "Kurangi intensitas penyiraman menjelang panen, periksa tanda-tanda kematangan panen.",
-            "sisa_ke_panen_maksimal": "6 - 14 hari lagi menuju batas maksimal 40 HST."
+        "Mendekati Panen (Pra-Panen)": {
+            "rentang_hari": "13 - 21 HST (Hari ke-23 s.d. ke-31)",
+            "lebar_daun_cm": "5,6 - 9,5 cm",
+            "warna_daun": "Hijau segar merata",
+            "kebutuhan_air": "Kelembapan tanah terjaga 50% - 62%, hindari tanah jenuh basah.",
+            "kebutuhan_suhu": "22 - 28°C.",
+            "tindakan_petani": "Pantau pelebaran helai daun (cm) dan kedalaman warna hijau melalui modul CNN."
         },
-        "Harvest Ready (Siap Panen - Maksimal 40 Hari)": {
-            "rentang_hst": "35 - 40 HST (DAP) [MAKSIMAL 40 HARI]",
-            "karakteristik": "Roset tanaman sempurna, daun lebar mangkok seragam, pelepah tebal renyah, bobot optimal 150-250 gram. Harus dipanen maksimal pada 40 HST.",
-            "kebutuhan_air": "Kelembaban stabil ~50%.",
-            "kebutuhan_suhu": "Suhu ruang sejuk 22-26°C.",
-            "tindakan_petani": "Segera panen pagi (sebelum pukul 09.00) atau sore. JANGAN tunda melewati 40 HST untuk mencegah penurunan mutu dan bolting.",
-            "sisa_ke_panen_maksimal": "0 - 5 hari lagi (Batas akhir panen 40 HST)!"
+        "Siap Panen (22 - 28 HST)": {
+            "rentang_hari": "22 - 28 HST (Hari ke-32 s.d. ke-38)",
+            "lebar_daun_cm": ">= 9,6 cm (9,6 - 12,2 cm)",
+            "warna_daun": "Hijau tua pekat berklorofil tinggi",
+            "kebutuhan_air": "Kelembapan tanah stabil ~52% - 58%.",
+            "kebutuhan_suhu": "22 - 26°C.",
+            "tindakan_petani": "Panen pada pagi hari (sebelum pukul 09.00) atau sore hari pada rentang 22 - 28 HST."
         }
     },
     "parameter_lingkungan_ideal": {
-        "suhu_optimal": "22°C - 28°C (Toleransi 20°C - 32°C)",
-        "kelembaban_tanah_optimal": "50% - 65% (Kategori: Optimal)",
-        "anomali_kelembaban_tinggi": "> 75% berisiko membusukkan akar / busuk lunak (Wet condition)",
-        "anomali_kelembaban_rendah": "< 50% menyebabkan tanaman layu dan stomata menutup (Dry condition)",
-        "ph_tanah_optimal": "6.0 - 6.8",
+        "suhu_optimal": "22°C - 28,5°C",
+        "kelembapan_tanah_optimal": "50% - 65% (Optimal)",
+        "anomali_kelembapan_tinggi": "> 65% berisiko memicu akar kurang oksigen (Basah)",
+        "anomali_kelembapan_rendah": "< 50% memicu penyiraman otomatis agar tanaman tidak layu (Kering)",
+        "ph_tanah_optimal": "5,8 - 6,5",
         "kebutuhan_cahaya": "6 - 8 jam sinar matahari penuh per hari"
     },
     "rekomendasi_tindakan": {
-        "wet_soil": "Kurangi debit irigasi/penyiraman, periksa saluran aerasi dan drainase polybag/tray agar media tidak anaerob.",
-        "dry_soil": "Lakukan penyiraman teratur pada pagi hari (08:00 WIB) atau sore (16:00 WIB) untuk mengembalikan kelembaban ke kisaran 50-60%.",
-        "stagnant_growth": "Periksa kecukupan nutrisi (EC/PPM jika hidroponik atau pupuk NPK), pastikan aerasi akar tidak terhambat.",
-        "harvest_urgent": "🚨 PERINGATAN PANEN: Umur tanaman telah mencapai/melebihi batas maksimal panen 40 HST. Segera panen hari ini!",
-        "harvest_ready": "🥬 JENDELA PANEN OPTIMAL: Tanaman siap dipanen (umur 35-40 HST). Jadwalkan pemanenan sebelum melewati batas 40 HST.",
-        "optimal": "Pertahankan parameter saat ini. Tanaman berada dalam kondisi fisiologis prima dalam siklus panen maksimal 40 HST."
+        "wet_soil": "Hentikan penyiraman sementara dan pastikan drainase media tanah (polybag/bedengan) lancar.",
+        "dry_soil": "Aktifkan pompa penyiraman otomatis hingga kelembapan media tanah kembali ke kisaran 50% - 65%.",
+        "stagnant_growth": "Periksa kesuburan media tanah, pH tanah (5,8 - 6,5), dan kecukupan sinar matahari.",
+        "harvest_urgent": "🚨 PUNCAK PANEN (28 HST / Hari ke-38): Siklus 10 hari semai + 28 hari tanam telah selesai. Segera panen hari ini!",
+        "harvest_ready": "🥬 JENDELA PANEN OPTIMAL (22 - 28 HST): Lebar daun >= 9,6 cm dan warna hijau tua pekat siap panen.",
+        "optimal": "Pertahankan parameter media tanah saat ini (kelembapan 50% - 65%, pH tanah 5,8 - 6,5)."
     }
 }
 
+
 def get_growth_stage_info(stage_name: str) -> dict:
-    """Mengembalikan data agronomi untuk fase pertumbuhan tertentu."""
     for k, v in PACOY_KNOWLEDGE["fase_pertumbuhan"].items():
         if stage_name.lower() in k.lower():
             return v
-    return PACOY_KNOWLEDGE["fase_pertumbuhan"]["Vegetative Stage (Masa Pertumbuhan Cepat)"]
+    return PACOY_KNOWLEDGE["fase_pertumbuhan"]["Masa Pertumbuhan (Vegetatif)"]
+
 
 def get_agronomic_recommendation(soil_moisture: float, temperature: float, dap: int = None) -> list:
-    """Mengembalikan daftar rekomendasi agronomi berbasis kelembaban, suhu, dan batas panen 40 HST."""
     recs = []
-    
-    # Check Harvest Deadline (Maksimal 40 Hari)
     if dap is not None:
-        if dap >= 40:
-            recs.append("🚨 <strong>BATAS PANEN MAKSIMAL (40 HST):</strong> Tanaman telah mencapai umur maksimal 40 hari. Segera panen hari ini untuk mencegah serat mengeras dan risiko berbunga (bolting).")
-        elif dap >= 35:
-            recs.append(f"🥬 <strong>JENDELA PANEN OPTIMAL ({dap}/40 HST):</strong> Tanaman telah siap panen. Sisa {40 - dap} hari menuju batas maksimal 40 HST.")
-            
-    if soil_moisture > 70.0:
+        if dap >= 28:
+            recs.append("🚨 <strong>PUNCAK PANEN (28 HST / Hari ke-38):</strong> Siklus 10 hari semai + 28 hari tanam telah selesai. Segera panen untuk mutu terbaik.")
+        elif dap >= 22:
+            recs.append(f"🥬 <strong>JENDELA PANEN OPTIMAL ({dap}/28 HST):</strong> Tanaman siap panen (sisa {28 - dap} hari menuju puncak 28 HST).")
+        elif dap == 0:
+            recs.append("🌱 <strong>MASA SEMAI (1–10 Hari):</strong> Jaga kelembapan media semai sebelum pindah tanam ke media tanah.")
+
+    if soil_moisture > 65.0:
         recs.append(PACOY_KNOWLEDGE["rekomendasi_tindakan"]["wet_soil"])
     elif soil_moisture < 50.0:
         recs.append(PACOY_KNOWLEDGE["rekomendasi_tindakan"]["dry_soil"])
     else:
         recs.append(PACOY_KNOWLEDGE["rekomendasi_tindakan"]["optimal"])
-    
+
     if temperature > 29.0:
-        recs.append("Tingkatkan sirkulasi udara atau pasang ventilasi teduh untuk mencegah transpirasi daun berlebih.")
+        recs.append("Tingkatkan sirkulasi udara atau pasang naungan ringan untuk menekan penguapan daun.")
     elif temperature < 20.0:
-        recs.append("Pertahankan suhu mikro di atas 20°C untuk menjaga laju metabolisme fotosintesis optimal.")
-        
+        recs.append("Pertahankan suhu lingkungan di atas 20°C untuk menjaga laju fotosintesis optimal.")
+
     return recs

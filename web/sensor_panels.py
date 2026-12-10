@@ -183,7 +183,7 @@ def render_soil_moisture_sensor_panel(history_df, sim_index: int):
             "color": "#d97706",
             "bg": "#fffbeb",
             "border": "#fde68a",
-            "label": "DRY (Kering - Perlu Irigasi)",
+            "label": "DRY (Kering - Perlu Penyiraman)",
             "bar_color": "#f59e0b",
             "delta_badge": "kpi-delta-warn",
             "glow": "rgba(245, 158, 11, 0.25)"

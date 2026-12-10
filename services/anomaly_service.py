@@ -26,7 +26,7 @@ def detect_anomalies_for_plant(plant_id: str):
         severity = "High" if row['soil_condition'] == 'Dry' else "Medium"
         desc = (
             f"Kondisi tanah '{row['soil_condition']}' tercatat pada Hari ke-{row['day']} (DAP {row['dap']}) pukul {row['time']}. "
-            f"Kelembaban: {row['soil_moisture']}%. Perlu intervensi pengaturan irigasi."
+            f"Kelembaban: {row['soil_moisture']}%. Perlu intervensi pengaturan penyiraman."
         )
         anomalies.append({
             "plant_id": plant_id,
