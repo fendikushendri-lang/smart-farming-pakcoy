@@ -1,12 +1,11 @@
 {
-  "model_type": "Ensemble Deep Spectral Vision Classifier (RF + ExtraTrees)",
+  "model_type": "Convolutional Neural Network (PakcoyCNN 4-Blok + Grad-CAM)",
   "classes": [
     "Masa_Pertumbuhan",
     "Mendekati_Panen",
     "Siap_Panen"
   ],
-  "cv_accuracy": 0.893,
-  "cv_std": 0.0666,
+  "total_samples": 1600,
   "train_accuracy": 1.0,
-  "total_samples": 121
+  "leaf_width_mae_cm": 0.2068
 }

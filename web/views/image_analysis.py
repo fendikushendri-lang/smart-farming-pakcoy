@@ -42,6 +42,9 @@ def render_image_analysis(selected_plant_id: str = "PCK-FULL38"):
         "🌱 Pakcoy: Masa Pertumbuhan (< 5,6 cm)": os.path.join(sample_dir, "Masa_Pertumbuhan"),
         "🍃 Pakcoy: Mendekati Panen (5,6 – 9,5 cm)": os.path.join(sample_dir, "Mendekati_Panen"),
         "🥗 Pakcoy: Siap Panen (≥ 9,6 cm)": os.path.join(sample_dir, "Siap_Panen"),
+        "🚫 Seledri (Bukan Pakcoy)": os.path.join(sample_dir, "non_pakcoy", "Seledri"),
+        "🚫 Bayam (Bukan Pakcoy)": os.path.join(sample_dir, "non_pakcoy", "Bayam"),
+        "🚫 Selada (Bukan Pakcoy)": os.path.join(sample_dir, "non_pakcoy", "Bibit_Selada"),
     }
 
     # Pilih sampel default sesuai fase batch
@@ -107,7 +110,38 @@ def render_image_analysis(selected_plant_id: str = "PCK-FULL38"):
             pass
 
     if not res["is_pakcoy"]:
-        st.warning("⚠️ Citra yang diunggah tidak terdeteksi dominan sebagai daun hijau pakcoy. Pastikan foto menyorot helai daun pakcoy secara jelas.")
+        st.error(f"🚫 **BUKAN TANAMAN PAKCOY!** Model CNN mendeteksi citra ini sebagai **{res['species_name']}** (Keyakinan: **{res['confidence']:.1f}%**).")
+
+        col_nv1, col_nv2 = st.columns(2, gap="large")
+        with col_nv1:
+            st.markdown("#### 📷 Citra Masukan")
+            st.image(res["original_image"], use_container_width=True)
+        with col_nv2:
+            st.markdown("#### 🔥 Grad-CAM Verifikasi Spesies CNN")
+            st.image(res["gradcam_image"], use_container_width=True)
+
+        vf = res["visual_features"]
+        st.html(f"""
+        <div style="background: #fef2f2; border: 1.5px solid #fca5a5; border-radius: 14px; padding: 18px 20px; margin-top: 12px;">
+            <h4 style="margin: 0 0 8px 0; color: #991b1b;">⚠️ Penolakan Spesies Non-Pakcoy oleh CNN</h4>
+            <p style="font-size: 0.92rem; color: #7f1d1d; margin-bottom: 6px;"><strong>Hasil Deteksi:</strong> {res['species_name']} ({res['confidence']:.1f}%)</p>
+            <p style="font-size: 0.9rem; color: #7f1d1d; margin-bottom: 6px;"><strong>Ciri Morfologi:</strong> {vf['kondisi_daun']}</p>
+            <p style="font-size: 0.88rem; color: #991b1b; margin: 0;"><strong>Tindakan:</strong> {vf['rekomendasi_visual']}</p>
+        </div>
+        """)
+
+        probs_df = pd.DataFrame([{"Spesies": k, "Probabilitas (%)": round(v * 100.0, 2)} for k, v in res["probabilities"].items()])
+        fig_sp = go.Figure(go.Bar(
+            x=probs_df["Probabilitas (%)"],
+            y=probs_df["Spesies"],
+            orientation="h",
+            marker_color=["#dc2626" if k != "Pakcoy" else "#10b981" for k in probs_df["Spesies"]],
+            text=[f"{v:.1f}%" for v in probs_df["Probabilitas (%)"]],
+            textposition="outside"
+        ))
+        fig_sp.update_layout(title="Distribusi Probabilitas Verifikasi Spesies CNN", xaxis_range=[0, 112], height=240, template="plotly_white", margin=dict(l=10, r=20, t=35, b=10))
+        st.plotly_chart(fig_sp, use_container_width=True)
+        return
 
     # --- HASIL VISUAL: FOTO ASLI vs GRAD-CAM ---
     col_v1, col_v2 = st.columns(2, gap="large")

@@ -2,7 +2,7 @@ import os
 import numpy as np
 from PIL import Image
 import matplotlib.cm as cm
-from scipy.ndimage import gaussian_filter, label, binary_opening
+from scipy.ndimage import gaussian_filter
 import torch
 
 from ml.cnn.model import PakcoyCNN
@@ -11,6 +11,27 @@ from prepare_symmetric_images import measure_leaf_width_and_color
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODELS_DIR = os.path.join(BASE_DIR, "models")
 CNN_MODEL_PATH = os.path.join(MODELS_DIR, "cnn_pakcoy_pytorch.pt")
+SPECIES_CNN_PATH = os.path.join(MODELS_DIR, "cnn_species_pakcoy.pt")
+
+SPECIES_CLASSES = ["Pakcoy", "Seledri", "Bayam", "Non_Pakcoy_Lainnya"]
+SPECIES_INFO = {
+    "Pakcoy": {
+        "name": "Pakcoy / Sawi Sendok (Brassica rapa subsp. chinensis)",
+        "reason": "Helai daun tunggal berbentuk sendok licin dengan pelepah pangkal tebal."
+    },
+    "Seledri": {
+        "name": "Seledri / Daun Sup (Apium graveolens) — BUKAN PAKCOY",
+        "reason": "Terdeteksi daun majemuk menyirip bertoreh/bergerigi dengan tangkai ramping panjang khas seledri, bukan daun sendok tunggal pakcoy."
+    },
+    "Bayam": {
+        "name": "Bayam (Amaranthus sp.) — BUKAN PAKCOY",
+        "reason": "Terdeteksi struktur daun menyirip tipis bertangkai ramping tanpa pelepah sendok putih tebal khas pakcoy."
+    },
+    "Non_Pakcoy_Lainnya": {
+        "name": "Selada / Tanaman Non-Pakcoy Lainnya — BUKAN PAKCOY",
+        "reason": "Tepi daun bergelombang/keriting atau morfologi daun tidak sesuai dengan karakteristik tanaman pakcoy."
+    },
+}
 
 CLASS_NAMES = ["Masa_Pertumbuhan", "Mendekati_Panen", "Siap_Panen"]
 CLASS_LABELS = {
@@ -38,10 +59,11 @@ DESCRIPTIONS = {
 }
 
 _cnn_model = None
+_species_cnn_model = None
 
 
 def get_cnn_model():
-    """Memuat model CNN 4-Blok (PakcoyCNN) + kait Grad-CAM."""
+    """Memuat model CNN 4-Blok (PakcoyCNN) untuk kematangan, lebar daun (cm), & warna daun."""
     global _cnn_model
     if _cnn_model is None and os.path.exists(CNN_MODEL_PATH):
         try:
@@ -52,6 +74,20 @@ def get_cnn_model():
         except Exception:
             _cnn_model = None
     return _cnn_model
+
+
+def get_species_cnn_model():
+    """Memuat model CNN 4-Blok Verifikasi Spesies (Pakcoy vs Seledri vs Bayam vs Non-Pakcoy)."""
+    global _species_cnn_model
+    if _species_cnn_model is None and os.path.exists(SPECIES_CNN_PATH):
+        try:
+            m = PakcoyCNN(num_classes=len(SPECIES_CLASSES))
+            m.load_state_dict(torch.load(SPECIES_CNN_PATH, map_location="cpu"))
+            m.eval()
+            _species_cnn_model = m
+        except Exception:
+            _species_cnn_model = None
+    return _species_cnn_model
 
 
 def generate_gradcam_overlay(img_orig: Image.Image, cnn_model=None, pred_idx: int = 0):
@@ -97,25 +133,12 @@ def generate_gradcam_overlay(img_orig: Image.Image, cnn_model=None, pred_idx: in
     return Image.fromarray((overlay * 255).astype(np.uint8)), is_true_gradcam
 
 
-def _check_if_green_foliage(img_orig: Image.Image):
-    """Verifikasi sederhana apakah citra memuat daun hijau tanaman."""
-    im = img_orig.convert("RGB").resize((128, 128))
-    arr = np.array(im, dtype=np.float32) / 255.0
-    exg = 2.0 * arr[:, :, 1] - arr[:, :, 0] - arr[:, :, 2]
-    green_cov = float(np.mean(exg > 0.03))
-    red_dom = float(np.mean((arr[:, :, 0] > 0.42) & (arr[:, :, 0] > arr[:, :, 1] * 1.12)))
-    if green_cov < 0.05 or red_dom > 0.35:
-        return False, green_cov
-    return True, green_cov
-
-
 def analyze_image_with_gradcam(img_input):
     """
-    Analisis citra daun pakcoy menggunakan model utama CNN (PakcoyCNN 4-Blok):
-    1. Klasifikasi 3 fase kematangan (Masa Pertumbuhan, Mendekati Panen, Siap Panen).
-    2. Prediksi ukuran lebar daun (cm) dari cabang regresi CNN & pengukuran kontur.
-    3. Analisis warna daun (label warna, indeks kehijauan ExG, RGB, HSV).
-    4. Visualisasi peta fokus daun Grad-CAM (lapisan conv4).
+    Analisis citra daun menggunakan arsitektur CNN 4-Blok:
+    1. Verifikasi spesies CNN: Pakcoy vs Seledri vs Bayam vs Tanaman Non-Pakcoy Lainnya.
+    2. Jika Pakcoy: klasifikasi 3 fase kematangan + prediksi lebar daun (cm) + analisis warna daun + Grad-CAM.
+    3. Jika Seledri / Bayam / Non-Pakcoy: tolak sebagai Bukan Pakcoy dengan penjelasan morfologi + Grad-CAM.
     """
     if isinstance(img_input, str):
         img_orig = Image.open(img_input).convert("RGB")
@@ -124,10 +147,79 @@ def analyze_image_with_gradcam(img_input):
     else:
         img_orig = Image.open(img_input).convert("RGB")
 
-    cnn_model = get_cnn_model()
-    is_green, green_cov = _check_if_green_foliage(img_orig)
+    arr96 = np.array(img_orig.convert("RGB").resize((96, 96)), dtype=np.float32) / 255.0
+    arr96_norm = (arr96 - 0.5) / 0.5
+    inp_t = torch.from_numpy(np.transpose(arr96_norm, (2, 0, 1))).unsqueeze(0)
+
+    # Tahap 1: Verifikasi Spesies dengan CNN 4-Blok
+    species_cnn = get_species_cnn_model()
+    species_code = "Pakcoy"
+    species_conf = 99.0
+    species_probs_dict = {}
+    species_idx = 0
+
+    if species_cnn is not None:
+        with torch.no_grad():
+            sp_logits = species_cnn(inp_t)
+            sp_probs = torch.softmax(sp_logits, dim=1).squeeze(0).numpy()
+        species_idx = int(np.argmax(sp_probs))
+        species_code = SPECIES_CLASSES[species_idx]
+        species_conf = float(sp_probs[species_idx] * 100.0)
+        species_probs_dict = {
+            SPECIES_INFO[c]["name"].split(" — ")[0]: round(float(sp_probs[i]), 4)
+            for i, c in enumerate(SPECIES_CLASSES)
+        }
+
+    is_pakcoy = (species_code == "Pakcoy")
     color_stats = measure_leaf_width_and_color(img_orig, class_name=None)
 
+    # Jika terdeteksi Seledri / Bayam / Non-Pakcoy Lainnya
+    if not is_pakcoy:
+        gradcam_img, is_true_gradcam = generate_gradcam_overlay(img_orig, cnn_model=species_cnn, pred_idx=species_idx)
+        sp_meta = SPECIES_INFO[species_code]
+        biometrics = {
+            "leaf_width_cm": 0.0,
+            "leaf_color_label": color_stats["leaf_color_label"],
+            "leaf_color_status": "Bukan Pakcoy",
+            "leaf_color_exg": color_stats["leaf_color_exg"],
+            "mean_rgb": (color_stats["mean_r"], color_stats["mean_g"], color_stats["mean_b"]),
+            "mean_hsv": (color_stats["mean_h"], color_stats["mean_s"], color_stats["mean_v"]),
+            "canopy_coverage_pct": round(color_stats["canopy_ratio"] * 100.0, 1),
+            "estimated_cycle_range": "Tidak berlaku (Bukan Pakcoy)",
+            "days_to_harvest": "-",
+        }
+        return {
+            "is_pakcoy": False,
+            "model_architecture": "Convolutional Neural Network (CNN Verifikasi Spesies) + Grad-CAM",
+            "is_true_gradcam": is_true_gradcam,
+            "species_code": species_code,
+            "species_name": sp_meta["name"],
+            "species_confidence": round(species_conf, 1),
+            "species_probabilities": species_probs_dict,
+            "predicted_class": species_code,
+            "predicted_label": sp_meta["name"],
+            "confidence": round(species_conf, 1),
+            "probabilities": species_probs_dict,
+            "visual_features": {
+                "kondisi_daun": sp_meta["reason"],
+                "bentuk_kanopi": "Morfologi tanaman teridentifikasi sebagai non-pakcoy oleh CNN.",
+                "rekomendasi_visual": "Silakan unggah foto daun tanaman Pakcoy (Brassica rapa subsp. chinensis) untuk analisis lebar daun (cm) dan kematangan."
+            },
+            "biometrics": biometrics,
+            "leaf_width_cm": 0.0,
+            "leaf_color": {
+                "label": color_stats["leaf_color_label"],
+                "status": "Bukan Pakcoy",
+                "exg": color_stats["leaf_color_exg"],
+                "rgb": biometrics["mean_rgb"],
+                "hsv": biometrics["mean_hsv"],
+            },
+            "gradcam_image": gradcam_img,
+            "original_image": img_orig,
+        }
+
+    # Tahap 2: Jika Pakcoy -> Klasifikasi Kematangan + Lebar Daun (cm) + Warna Daun
+    cnn_model = get_cnn_model()
     pred_idx = 0
     pred_class = "Masa_Pertumbuhan"
     confidence = 0.0
@@ -136,9 +228,6 @@ def analyze_image_with_gradcam(img_input):
     cnn_color_exg = color_stats["leaf_color_exg"]
 
     if cnn_model is not None:
-        arr96 = np.array(img_orig.convert("RGB").resize((96, 96)), dtype=np.float32) / 255.0
-        arr96 = (arr96 - 0.5) / 0.5
-        inp_t = torch.from_numpy(np.transpose(arr96, (2, 0, 1))).unsqueeze(0)
         with torch.no_grad():
             logits, pred_w, pred_exg = cnn_model.forward_with_traits(inp_t)
             probs = torch.softmax(logits, dim=1).squeeze(0).numpy()
@@ -148,10 +237,8 @@ def analyze_image_with_gradcam(img_input):
         pred_class = CLASS_NAMES[pred_idx]
         confidence = float(probs[pred_idx] * 100.0)
 
-    # Gabungkan prediksi lebar daun CNN dengan rasio kontur agar akurat & konsisten
     final_leaf_width_cm = round(float(np.clip(0.75 * cnn_leaf_width_cm + 0.25 * color_stats["leaf_width_cm"], 1.8, 12.5)), 2)
 
-    # Label warna daun komprehensif
     exg_val = round(float(0.5 * cnn_color_exg + 0.5 * color_stats["leaf_color_exg"]), 3)
     if exg_val < 0.14:
         warna_label = "Hijau Kekuningan (Indikasi Klorosis)"
@@ -166,7 +253,6 @@ def analyze_image_with_gradcam(img_input):
         warna_label = "Hijau Tua Pekat (Klorofil Tinggi / Siap Panen)"
         warna_status = "Optimal Panen"
 
-    # Estimasi hari & HST berdasarkan lebar daun (siklus 10 hari semai + 28 hari tanam)
     if pred_class == "Masa_Pertumbuhan":
         est_phase_days = "Hari ke-1 s.d. ke-22 (10 Hari Semai + 1–12 HST)"
         days_to_harvest = "16 – 28 hari lagi"
@@ -193,12 +279,13 @@ def analyze_image_with_gradcam(img_input):
     }
 
     return {
-        "is_pakcoy": is_green,
+        "is_pakcoy": True,
         "model_architecture": "Convolutional Neural Network (PakcoyCNN 4-Blok) + Grad-CAM",
         "is_true_gradcam": is_true_gradcam,
-        "species_code": "Pakcoy" if is_green else "Non_Pakcoy",
-        "species_name": "Pakcoy / Sawi Sendok (Brassica rapa subsp. chinensis)" if is_green else "Objek Non-Pakcoy / Non-Daun Hijau",
-        "species_confidence": round(confidence if is_green else (1.0 - green_cov) * 100.0, 1),
+        "species_code": "Pakcoy",
+        "species_name": SPECIES_INFO["Pakcoy"]["name"],
+        "species_confidence": round(species_conf, 1),
+        "species_probabilities": species_probs_dict,
         "predicted_class": pred_class,
         "predicted_label": CLASS_LABELS[pred_class],
         "confidence": round(confidence, 1),
