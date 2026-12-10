@@ -1,0 +1,1601 @@
+day,dap,phase,time,soil_moisture,temperature,ph_level,soil_condition,pump_status,ph_pump_status,leaf_width,leaf_color_index,maturity_level,criteria,growth_stage,timestep
+1,0,Masa Semai (Hari 1/10),00:00,58.3,23.0,6.06,Optimal,OFF,OFF,1.94,0.178,8.7,Masa Pertumbuhan,Masa Pertumbuhan,1
+1,0,Masa Semai (Hari 1/10),00:34,58.1,23.1,6.07,Optimal,OFF,OFF,1.86,0.176,8.7,Masa Pertumbuhan,Masa Pertumbuhan,2
+1,0,Masa Semai (Hari 1/10),01:08,57.9,22.6,6.08,Optimal,OFF,OFF,1.77,0.172,8.8,Masa Pertumbuhan,Masa Pertumbuhan,3
+1,0,Masa Semai (Hari 1/10),01:43,57.7,22.3,6.09,Optimal,OFF,OFF,1.8,0.18,8.6,Masa Pertumbuhan,Masa Pertumbuhan,4
+1,0,Masa Semai (Hari 1/10),02:17,57.5,22.4,6.1,Optimal,OFF,OFF,1.85,0.175,8.7,Masa Pertumbuhan,Masa Pertumbuhan,5
+1,0,Masa Semai (Hari 1/10),02:51,57.3,22.4,6.11,Optimal,OFF,OFF,1.74,0.186,8.6,Masa Pertumbuhan,Masa Pertumbuhan,6
+1,0,Masa Semai (Hari 1/10),03:25,57.1,22.8,6.12,Optimal,OFF,OFF,1.84,0.186,8.8,Masa Pertumbuhan,Masa Pertumbuhan,7
+1,0,Masa Semai (Hari 1/10),03:59,56.9,22.9,6.13,Optimal,OFF,OFF,1.77,0.176,8.9,Masa Pertumbuhan,Masa Pertumbuhan,8
+1,0,Masa Semai (Hari 1/10),04:34,56.7,23.2,6.14,Optimal,OFF,OFF,1.8,0.175,8.9,Masa Pertumbuhan,Masa Pertumbuhan,9
+1,0,Masa Semai (Hari 1/10),05:08,56.5,23.7,6.15,Optimal,OFF,OFF,1.8,0.183,9.0,Masa Pertumbuhan,Masa Pertumbuhan,10
+1,0,Masa Semai (Hari 1/10),05:42,56.3,23.7,6.16,Optimal,OFF,OFF,1.74,0.187,9.0,Masa Pertumbuhan,Masa Pertumbuhan,11
+1,0,Masa Semai (Hari 1/10),06:16,56.1,24.2,6.17,Optimal,OFF,OFF,1.78,0.183,9.1,Masa Pertumbuhan,Masa Pertumbuhan,12
+1,0,Masa Semai (Hari 1/10),06:50,55.9,24.7,6.18,Optimal,OFF,OFF,1.9,0.181,8.8,Masa Pertumbuhan,Masa Pertumbuhan,13
+1,0,Masa Semai (Hari 1/10),07:25,55.7,25.1,6.19,Optimal,OFF,OFF,1.86,0.192,8.8,Masa Pertumbuhan,Masa Pertumbuhan,14
+1,0,Masa Semai (Hari 1/10),07:59,55.5,25.4,6.2,Optimal,OFF,OFF,1.86,0.176,9.0,Masa Pertumbuhan,Masa Pertumbuhan,15
+1,0,Masa Semai (Hari 1/10),08:33,55.3,26.1,6.21,Optimal,OFF,OFF,1.81,0.177,8.7,Masa Pertumbuhan,Masa Pertumbuhan,16
+1,0,Masa Semai (Hari 1/10),09:07,55.1,26.6,6.22,Optimal,OFF,OFF,1.82,0.169,8.9,Masa Pertumbuhan,Masa Pertumbuhan,17
+1,0,Masa Semai (Hari 1/10),09:41,54.9,26.9,6.23,Optimal,OFF,OFF,1.87,0.196,9.0,Masa Pertumbuhan,Masa Pertumbuhan,18
+1,0,Masa Semai (Hari 1/10),10:16,54.5,27.4,6.25,Optimal,OFF,OFF,1.84,0.181,9.3,Masa Pertumbuhan,Masa Pertumbuhan,19
+1,0,Masa Semai (Hari 1/10),10:50,54.1,27.7,6.27,Optimal,OFF,OFF,1.75,0.19,9.1,Masa Pertumbuhan,Masa Pertumbuhan,20
+1,0,Masa Semai (Hari 1/10),11:24,53.7,28.2,6.29,Optimal,OFF,OFF,1.73,0.186,9.3,Masa Pertumbuhan,Masa Pertumbuhan,21
+1,0,Masa Semai (Hari 1/10),11:58,53.3,28.1,6.31,Optimal,OFF,OFF,1.81,0.169,9.0,Masa Pertumbuhan,Masa Pertumbuhan,22
+1,0,Masa Semai (Hari 1/10),12:32,52.9,28.2,6.33,Optimal,OFF,OFF,1.97,0.175,9.0,Masa Pertumbuhan,Masa Pertumbuhan,23
+1,0,Masa Semai (Hari 1/10),13:07,52.5,28.8,6.35,Optimal,OFF,OFF,1.96,0.168,9.1,Masa Pertumbuhan,Masa Pertumbuhan,24
+1,0,Masa Semai (Hari 1/10),13:41,52.1,28.7,6.37,Optimal,OFF,OFF,1.75,0.185,9.1,Masa Pertumbuhan,Masa Pertumbuhan,25
+1,0,Masa Semai (Hari 1/10),14:15,51.7,28.7,6.39,Optimal,OFF,OFF,1.87,0.184,9.0,Masa Pertumbuhan,Masa Pertumbuhan,26
+1,0,Masa Semai (Hari 1/10),14:49,51.3,29.0,6.41,Optimal,OFF,OFF,1.91,0.173,9.2,Masa Pertumbuhan,Masa Pertumbuhan,27
+1,0,Masa Semai (Hari 1/10),15:23,50.9,28.8,6.43,Optimal,OFF,OFF,1.89,0.188,9.3,Masa Pertumbuhan,Masa Pertumbuhan,28
+1,0,Masa Semai (Hari 1/10),15:58,50.5,28.2,6.45,Optimal,OFF,OFF,1.79,0.181,9.1,Masa Pertumbuhan,Masa Pertumbuhan,29
+1,0,Masa Semai (Hari 1/10),16:32,50.3,28.1,6.46,Optimal,OFF,OFF,1.98,0.179,9.4,Masa Pertumbuhan,Masa Pertumbuhan,30
+1,0,Masa Semai (Hari 1/10),17:06,50.1,27.9,6.47,Optimal,OFF,OFF,1.9,0.18,9.2,Masa Pertumbuhan,Masa Pertumbuhan,31
+1,0,Masa Semai (Hari 1/10),17:40,55.1,27.5,6.48,Optimal,ON,OFF,1.83,0.188,9.2,Masa Pertumbuhan,Masa Pertumbuhan,32
+1,0,Masa Semai (Hari 1/10),18:14,60.4,26.7,6.49,Optimal,ON,OFF,1.88,0.182,9.0,Masa Pertumbuhan,Masa Pertumbuhan,33
+1,0,Masa Semai (Hari 1/10),18:49,60.2,26.6,6.21,Optimal,OFF,ON,1.76,0.174,9.2,Masa Pertumbuhan,Masa Pertumbuhan,34
+1,0,Masa Semai (Hari 1/10),19:23,60.0,26.2,5.94,Optimal,OFF,ON,1.96,0.189,9.3,Masa Pertumbuhan,Masa Pertumbuhan,35
+1,0,Masa Semai (Hari 1/10),19:57,59.8,25.6,5.95,Optimal,OFF,OFF,1.85,0.178,9.2,Masa Pertumbuhan,Masa Pertumbuhan,36
+1,0,Masa Semai (Hari 1/10),20:31,59.6,25.7,5.96,Optimal,OFF,OFF,1.74,0.178,9.4,Masa Pertumbuhan,Masa Pertumbuhan,37
+1,0,Masa Semai (Hari 1/10),21:05,59.4,24.7,5.97,Optimal,OFF,OFF,1.93,0.176,9.3,Masa Pertumbuhan,Masa Pertumbuhan,38
+1,0,Masa Semai (Hari 1/10),21:40,59.2,24.3,5.99,Optimal,OFF,OFF,1.93,0.166,9.3,Masa Pertumbuhan,Masa Pertumbuhan,39
+1,0,Masa Semai (Hari 1/10),22:14,59.0,23.7,6.0,Optimal,OFF,OFF,1.87,0.186,9.4,Masa Pertumbuhan,Masa Pertumbuhan,40
+1,0,Masa Semai (Hari 1/10),22:48,58.8,23.3,6.01,Optimal,OFF,OFF,1.83,0.196,9.3,Masa Pertumbuhan,Masa Pertumbuhan,41
+1,0,Masa Semai (Hari 1/10),23:22,58.6,22.9,6.03,Optimal,OFF,OFF,1.96,0.17,9.2,Masa Pertumbuhan,Masa Pertumbuhan,42
+1,0,Masa Semai (Hari 1/10),23:56,58.4,23.2,6.04,Optimal,OFF,OFF,1.94,0.175,9.3,Masa Pertumbuhan,Masa Pertumbuhan,43
+2,0,Masa Semai (Hari 2/10),00:31,58.2,22.0,6.05,Optimal,OFF,OFF,1.78,0.195,9.2,Masa Pertumbuhan,Masa Pertumbuhan,44
+2,0,Masa Semai (Hari 2/10),01:05,58.0,22.5,6.06,Optimal,OFF,OFF,1.77,0.192,9.3,Masa Pertumbuhan,Masa Pertumbuhan,45
+2,0,Masa Semai (Hari 2/10),01:39,57.8,22.3,6.07,Optimal,OFF,OFF,1.84,0.183,9.3,Masa Pertumbuhan,Masa Pertumbuhan,46
+2,0,Masa Semai (Hari 2/10),02:13,57.6,22.5,6.08,Optimal,OFF,OFF,1.79,0.2,9.1,Masa Pertumbuhan,Masa Pertumbuhan,47
+2,0,Masa Semai (Hari 2/10),02:47,57.4,22.5,6.09,Optimal,OFF,OFF,1.84,0.181,9.3,Masa Pertumbuhan,Masa Pertumbuhan,48
+2,0,Masa Semai (Hari 2/10),03:22,57.2,22.6,6.1,Optimal,OFF,OFF,1.84,0.19,9.4,Masa Pertumbuhan,Masa Pertumbuhan,49
+2,0,Masa Semai (Hari 2/10),03:56,57.0,23.1,6.11,Optimal,OFF,OFF,1.85,0.189,9.5,Masa Pertumbuhan,Masa Pertumbuhan,50
+2,0,Masa Semai (Hari 2/10),04:30,56.8,23.1,6.12,Optimal,OFF,OFF,1.85,0.187,9.4,Masa Pertumbuhan,Masa Pertumbuhan,51
+2,0,Masa Semai (Hari 2/10),05:04,56.6,23.4,6.13,Optimal,OFF,OFF,1.96,0.193,9.5,Masa Pertumbuhan,Masa Pertumbuhan,52
+2,0,Masa Semai (Hari 2/10),05:38,56.4,24.0,6.14,Optimal,OFF,OFF,1.89,0.184,9.5,Masa Pertumbuhan,Masa Pertumbuhan,53
+2,0,Masa Semai (Hari 2/10),06:13,56.2,24.0,6.15,Optimal,OFF,OFF,1.8,0.192,9.6,Masa Pertumbuhan,Masa Pertumbuhan,54
+2,0,Masa Semai (Hari 2/10),06:47,56.0,24.8,6.16,Optimal,OFF,OFF,1.83,0.184,9.4,Masa Pertumbuhan,Masa Pertumbuhan,55
+2,0,Masa Semai (Hari 2/10),07:21,55.8,25.3,6.17,Optimal,OFF,OFF,1.88,0.187,9.4,Masa Pertumbuhan,Masa Pertumbuhan,56
+2,0,Masa Semai (Hari 2/10),07:55,55.6,25.4,6.18,Optimal,OFF,OFF,1.87,0.18,9.6,Masa Pertumbuhan,Masa Pertumbuhan,57
+2,0,Masa Semai (Hari 2/10),08:29,55.4,25.7,6.19,Optimal,OFF,OFF,1.89,0.186,9.7,Masa Pertumbuhan,Masa Pertumbuhan,58
+2,0,Masa Semai (Hari 2/10),09:04,55.2,26.6,6.2,Optimal,OFF,OFF,1.83,0.183,9.5,Masa Pertumbuhan,Masa Pertumbuhan,59
+2,0,Masa Semai (Hari 2/10),09:38,55.0,27.0,6.21,Optimal,OFF,OFF,2.03,0.183,9.6,Masa Pertumbuhan,Masa Pertumbuhan,60
+2,0,Masa Semai (Hari 2/10),10:12,54.6,27.4,6.23,Optimal,OFF,OFF,1.92,0.184,9.5,Masa Pertumbuhan,Masa Pertumbuhan,61
+2,0,Masa Semai (Hari 2/10),10:46,54.2,27.7,6.25,Optimal,OFF,OFF,1.99,0.201,9.5,Masa Pertumbuhan,Masa Pertumbuhan,62
+2,0,Masa Semai (Hari 2/10),11:20,53.8,28.2,6.27,Optimal,OFF,OFF,1.85,0.177,9.6,Masa Pertumbuhan,Masa Pertumbuhan,63
+2,0,Masa Semai (Hari 2/10),11:55,53.4,27.8,6.29,Optimal,OFF,OFF,1.93,0.187,9.9,Masa Pertumbuhan,Masa Pertumbuhan,64
+2,0,Masa Semai (Hari 2/10),12:29,53.0,28.7,6.31,Optimal,OFF,OFF,1.96,0.173,9.9,Masa Pertumbuhan,Masa Pertumbuhan,65
+2,0,Masa Semai (Hari 2/10),13:03,52.6,28.9,6.33,Optimal,OFF,OFF,2.03,0.183,9.8,Masa Pertumbuhan,Masa Pertumbuhan,66
+2,0,Masa Semai (Hari 2/10),13:37,52.2,28.3,6.35,Optimal,OFF,OFF,1.93,0.18,9.8,Masa Pertumbuhan,Masa Pertumbuhan,67
+2,0,Masa Semai (Hari 2/10),14:11,51.8,28.5,6.37,Optimal,OFF,OFF,1.97,0.19,9.6,Masa Pertumbuhan,Masa Pertumbuhan,68
+2,0,Masa Semai (Hari 2/10),14:46,51.4,28.3,6.39,Optimal,OFF,OFF,1.87,0.197,9.7,Masa Pertumbuhan,Masa Pertumbuhan,69
+2,0,Masa Semai (Hari 2/10),15:20,51.0,28.8,6.41,Optimal,OFF,OFF,2.07,0.182,9.9,Masa Pertumbuhan,Masa Pertumbuhan,70
+2,0,Masa Semai (Hari 2/10),15:54,50.6,28.5,6.43,Optimal,OFF,OFF,1.99,0.193,9.5,Masa Pertumbuhan,Masa Pertumbuhan,71
+2,0,Masa Semai (Hari 2/10),16:28,50.4,27.8,6.44,Optimal,OFF,OFF,1.99,0.196,9.8,Masa Pertumbuhan,Masa Pertumbuhan,72
+2,0,Masa Semai (Hari 2/10),17:02,50.2,28.1,6.45,Optimal,OFF,OFF,1.93,0.188,9.8,Masa Pertumbuhan,Masa Pertumbuhan,73
+2,0,Masa Semai (Hari 2/10),17:37,55.2,27.0,6.46,Optimal,ON,OFF,1.97,0.177,9.7,Masa Pertumbuhan,Masa Pertumbuhan,74
+2,0,Masa Semai (Hari 2/10),18:11,60.6,26.8,6.47,Optimal,ON,OFF,1.98,0.18,9.7,Masa Pertumbuhan,Masa Pertumbuhan,75
+2,0,Masa Semai (Hari 2/10),18:45,60.4,26.6,6.48,Optimal,OFF,OFF,1.85,0.2,9.8,Masa Pertumbuhan,Masa Pertumbuhan,76
+2,0,Masa Semai (Hari 2/10),19:19,60.2,26.0,6.49,Optimal,OFF,OFF,1.93,0.19,10.0,Masa Pertumbuhan,Masa Pertumbuhan,77
+2,0,Masa Semai (Hari 2/10),19:53,60.0,25.6,6.26,Optimal,OFF,ON,1.82,0.196,10.1,Masa Pertumbuhan,Masa Pertumbuhan,78
+2,0,Masa Semai (Hari 2/10),20:28,59.8,25.2,5.95,Optimal,OFF,ON,2.04,0.184,9.8,Masa Pertumbuhan,Masa Pertumbuhan,79
+2,0,Masa Semai (Hari 2/10),21:02,59.6,24.4,5.96,Optimal,OFF,OFF,1.84,0.18,9.8,Masa Pertumbuhan,Masa Pertumbuhan,80
+2,0,Masa Semai (Hari 2/10),21:36,59.4,24.7,5.97,Optimal,OFF,OFF,2.07,0.186,9.8,Masa Pertumbuhan,Masa Pertumbuhan,81
+2,0,Masa Semai (Hari 2/10),22:10,59.2,24.3,5.98,Optimal,OFF,OFF,1.94,0.178,9.8,Masa Pertumbuhan,Masa Pertumbuhan,82
+2,0,Masa Semai (Hari 2/10),22:44,59.0,23.8,5.99,Optimal,OFF,OFF,2.0,0.18,9.9,Masa Pertumbuhan,Masa Pertumbuhan,83
+2,0,Masa Semai (Hari 2/10),23:19,58.8,23.1,6.0,Optimal,OFF,OFF,1.89,0.187,10.0,Masa Pertumbuhan,Masa Pertumbuhan,84
+2,0,Masa Semai (Hari 2/10),23:53,58.6,22.9,6.01,Optimal,OFF,OFF,2.02,0.189,9.9,Masa Pertumbuhan,Masa Pertumbuhan,85
+3,0,Masa Semai (Hari 3/10),00:27,58.4,22.8,6.02,Optimal,OFF,OFF,2.0,0.18,10.1,Masa Pertumbuhan,Masa Pertumbuhan,86
+3,0,Masa Semai (Hari 3/10),01:01,58.2,22.4,6.03,Optimal,OFF,OFF,1.97,0.188,9.9,Masa Pertumbuhan,Masa Pertumbuhan,87
+3,0,Masa Semai (Hari 3/10),01:35,58.0,22.7,6.04,Optimal,OFF,OFF,1.87,0.18,10.1,Masa Pertumbuhan,Masa Pertumbuhan,88
+3,0,Masa Semai (Hari 3/10),02:10,57.8,22.3,6.05,Optimal,OFF,OFF,1.92,0.192,9.9,Masa Pertumbuhan,Masa Pertumbuhan,89
+3,0,Masa Semai (Hari 3/10),02:44,57.6,22.7,6.06,Optimal,OFF,OFF,1.91,0.19,10.1,Masa Pertumbuhan,Masa Pertumbuhan,90
+3,0,Masa Semai (Hari 3/10),03:18,57.4,22.8,6.07,Optimal,OFF,OFF,1.96,0.195,10.1,Masa Pertumbuhan,Masa Pertumbuhan,91
+3,0,Masa Semai (Hari 3/10),03:52,57.2,22.9,6.08,Optimal,OFF,OFF,1.94,0.189,10.1,Masa Pertumbuhan,Masa Pertumbuhan,92
+3,0,Masa Semai (Hari 3/10),04:26,57.0,23.2,6.09,Optimal,OFF,OFF,1.95,0.196,10.1,Masa Pertumbuhan,Masa Pertumbuhan,93
+3,0,Masa Semai (Hari 3/10),05:01,56.8,23.0,6.1,Optimal,OFF,OFF,1.95,0.186,10.4,Masa Pertumbuhan,Masa Pertumbuhan,94
+3,0,Masa Semai (Hari 3/10),05:35,56.6,23.8,6.11,Optimal,OFF,OFF,1.8,0.188,10.3,Masa Pertumbuhan,Masa Pertumbuhan,95
+3,0,Masa Semai (Hari 3/10),06:09,56.4,23.8,6.12,Optimal,OFF,OFF,1.95,0.191,10.5,Masa Pertumbuhan,Masa Pertumbuhan,96
+3,0,Masa Semai (Hari 3/10),06:43,56.2,24.6,6.13,Optimal,OFF,OFF,1.91,0.193,10.1,Masa Pertumbuhan,Masa Pertumbuhan,97
+3,0,Masa Semai (Hari 3/10),07:17,56.0,25.0,6.14,Optimal,OFF,OFF,2.01,0.195,10.2,Masa Pertumbuhan,Masa Pertumbuhan,98
+3,0,Masa Semai (Hari 3/10),07:52,55.8,25.4,6.15,Optimal,OFF,OFF,2.02,0.193,10.1,Masa Pertumbuhan,Masa Pertumbuhan,99
+3,0,Masa Semai (Hari 3/10),08:26,55.6,26.1,6.16,Optimal,OFF,OFF,2.14,0.18,10.1,Masa Pertumbuhan,Masa Pertumbuhan,100
+3,0,Masa Semai (Hari 3/10),08:59,55.4,26.0,6.17,Optimal,OFF,OFF,1.99,0.189,10.1,Masa Pertumbuhan,Masa Pertumbuhan,101
+3,0,Masa Semai (Hari 3/10),09:34,55.2,27.4,6.18,Optimal,OFF,OFF,2.05,0.191,10.3,Masa Pertumbuhan,Masa Pertumbuhan,102
+3,0,Masa Semai (Hari 3/10),10:08,54.8,27.1,6.2,Optimal,OFF,OFF,2.1,0.2,10.3,Masa Pertumbuhan,Masa Pertumbuhan,103
+3,0,Masa Semai (Hari 3/10),10:43,54.4,27.4,6.22,Optimal,OFF,OFF,2.08,0.173,10.5,Masa Pertumbuhan,Masa Pertumbuhan,104
+3,0,Masa Semai (Hari 3/10),11:17,54.0,27.9,6.24,Optimal,OFF,OFF,1.87,0.194,10.4,Masa Pertumbuhan,Masa Pertumbuhan,105
+3,0,Masa Semai (Hari 3/10),11:51,53.6,27.9,6.26,Optimal,OFF,OFF,2.13,0.185,10.2,Masa Pertumbuhan,Masa Pertumbuhan,106
+3,0,Masa Semai (Hari 3/10),12:25,53.2,28.4,6.28,Optimal,OFF,OFF,2.0,0.185,10.5,Masa Pertumbuhan,Masa Pertumbuhan,107
+3,0,Masa Semai (Hari 3/10),12:59,52.8,29.0,6.3,Optimal,OFF,OFF,1.92,0.208,10.4,Masa Pertumbuhan,Masa Pertumbuhan,108
+3,0,Masa Semai (Hari 3/10),13:34,52.4,28.7,6.32,Optimal,OFF,OFF,2.0,0.183,10.4,Masa Pertumbuhan,Masa Pertumbuhan,109
+3,0,Masa Semai (Hari 3/10),14:08,52.0,28.7,6.34,Optimal,OFF,OFF,2.02,0.185,10.6,Masa Pertumbuhan,Masa Pertumbuhan,110
+3,0,Masa Semai (Hari 3/10),14:42,51.6,28.1,6.36,Optimal,OFF,OFF,1.85,0.185,10.4,Masa Pertumbuhan,Masa Pertumbuhan,111
+3,0,Masa Semai (Hari 3/10),15:16,51.2,28.2,6.38,Optimal,OFF,OFF,2.15,0.195,10.6,Masa Pertumbuhan,Masa Pertumbuhan,112
+3,0,Masa Semai (Hari 3/10),15:50,50.8,28.5,6.4,Optimal,OFF,OFF,2.06,0.178,10.6,Masa Pertumbuhan,Masa Pertumbuhan,113
+3,0,Masa Semai (Hari 3/10),16:25,50.6,28.1,6.41,Optimal,OFF,OFF,2.05,0.185,10.7,Masa Pertumbuhan,Masa Pertumbuhan,114
+3,0,Masa Semai (Hari 3/10),16:59,50.4,27.6,6.42,Optimal,OFF,OFF,2.0,0.19,10.4,Masa Pertumbuhan,Masa Pertumbuhan,115
+3,0,Masa Semai (Hari 3/10),17:33,50.2,27.7,6.43,Optimal,OFF,OFF,2.11,0.182,10.4,Masa Pertumbuhan,Masa Pertumbuhan,116
+3,0,Masa Semai (Hari 3/10),18:07,55.2,26.7,6.44,Optimal,ON,OFF,1.86,0.202,10.6,Masa Pertumbuhan,Masa Pertumbuhan,117
+3,0,Masa Semai (Hari 3/10),18:41,60.5,26.6,6.45,Optimal,ON,OFF,2.12,0.189,10.6,Masa Pertumbuhan,Masa Pertumbuhan,118
+3,0,Masa Semai (Hari 3/10),19:16,60.3,26.1,6.46,Optimal,OFF,OFF,1.89,0.177,10.7,Masa Pertumbuhan,Masa Pertumbuhan,119
+3,0,Masa Semai (Hari 3/10),19:50,60.1,25.8,6.47,Optimal,OFF,OFF,2.06,0.184,10.6,Masa Pertumbuhan,Masa Pertumbuhan,120
+3,0,Masa Semai (Hari 3/10),20:24,59.9,25.3,6.48,Optimal,OFF,OFF,1.9,0.197,10.7,Masa Pertumbuhan,Masa Pertumbuhan,121
+3,0,Masa Semai (Hari 3/10),20:58,59.7,24.9,6.49,Optimal,OFF,OFF,2.12,0.174,10.5,Masa Pertumbuhan,Masa Pertumbuhan,122
+3,0,Masa Semai (Hari 3/10),21:32,59.5,24.2,6.23,Optimal,OFF,ON,2.05,0.182,10.6,Masa Pertumbuhan,Masa Pertumbuhan,123
+3,0,Masa Semai (Hari 3/10),22:07,59.3,23.7,5.98,Optimal,OFF,ON,2.12,0.181,11.0,Masa Pertumbuhan,Masa Pertumbuhan,124
+3,0,Masa Semai (Hari 3/10),22:41,59.1,23.7,5.99,Optimal,OFF,OFF,2.1,0.184,10.8,Masa Pertumbuhan,Masa Pertumbuhan,125
+3,0,Masa Semai (Hari 3/10),23:15,58.9,23.8,6.0,Optimal,OFF,OFF,1.99,0.188,11.0,Masa Pertumbuhan,Masa Pertumbuhan,126
+3,0,Masa Semai (Hari 3/10),23:49,58.7,22.9,6.01,Optimal,OFF,OFF,2.0,0.194,10.9,Masa Pertumbuhan,Masa Pertumbuhan,127
+4,0,Masa Semai (Hari 4/10),00:23,58.5,22.9,6.02,Optimal,OFF,OFF,2.03,0.188,10.9,Masa Pertumbuhan,Masa Pertumbuhan,128
+4,0,Masa Semai (Hari 4/10),00:58,58.3,22.7,6.03,Optimal,OFF,OFF,2.1,0.193,11.0,Masa Pertumbuhan,Masa Pertumbuhan,129
+4,0,Masa Semai (Hari 4/10),01:32,58.1,22.7,6.04,Optimal,OFF,OFF,1.92,0.193,10.9,Masa Pertumbuhan,Masa Pertumbuhan,130
+4,0,Masa Semai (Hari 4/10),02:06,57.9,22.6,6.05,Optimal,OFF,OFF,2.14,0.189,10.9,Masa Pertumbuhan,Masa Pertumbuhan,131
+4,0,Masa Semai (Hari 4/10),02:40,57.7,22.6,6.06,Optimal,OFF,OFF,2.02,0.19,10.8,Masa Pertumbuhan,Masa Pertumbuhan,132
+4,0,Masa Semai (Hari 4/10),03:14,57.5,22.6,6.07,Optimal,OFF,OFF,2.02,0.199,10.8,Masa Pertumbuhan,Masa Pertumbuhan,133
+4,0,Masa Semai (Hari 4/10),03:49,57.3,22.8,6.08,Optimal,OFF,OFF,2.08,0.198,10.7,Masa Pertumbuhan,Masa Pertumbuhan,134
+4,0,Masa Semai (Hari 4/10),04:23,57.1,23.1,6.09,Optimal,OFF,OFF,2.15,0.185,11.1,Masa Pertumbuhan,Masa Pertumbuhan,135
+4,0,Masa Semai (Hari 4/10),04:57,56.9,23.9,6.1,Optimal,OFF,OFF,2.18,0.202,10.9,Masa Pertumbuhan,Masa Pertumbuhan,136
+4,0,Masa Semai (Hari 4/10),05:31,56.7,23.6,6.11,Optimal,OFF,OFF,2.0,0.182,10.9,Masa Pertumbuhan,Masa Pertumbuhan,137
+4,0,Masa Semai (Hari 4/10),06:05,56.5,24.1,6.12,Optimal,OFF,OFF,1.99,0.198,11.0,Masa Pertumbuhan,Masa Pertumbuhan,138
+4,0,Masa Semai (Hari 4/10),06:40,56.3,24.5,6.13,Optimal,OFF,OFF,2.1,0.191,11.1,Masa Pertumbuhan,Masa Pertumbuhan,139
+4,0,Masa Semai (Hari 4/10),07:14,56.1,25.0,6.14,Optimal,OFF,OFF,2.03,0.185,11.0,Masa Pertumbuhan,Masa Pertumbuhan,140
+4,0,Masa Semai (Hari 4/10),07:48,55.9,25.3,6.15,Optimal,OFF,OFF,2.03,0.183,11.1,Masa Pertumbuhan,Masa Pertumbuhan,141
+4,0,Masa Semai (Hari 4/10),08:22,55.7,25.8,6.16,Optimal,OFF,OFF,1.96,0.203,11.3,Masa Pertumbuhan,Masa Pertumbuhan,142
+4,0,Masa Semai (Hari 4/10),08:56,55.5,26.2,6.17,Optimal,OFF,OFF,2.11,0.196,11.4,Masa Pertumbuhan,Masa Pertumbuhan,143
+4,0,Masa Semai (Hari 4/10),09:31,55.3,26.8,6.18,Optimal,OFF,OFF,2.03,0.19,11.3,Masa Pertumbuhan,Masa Pertumbuhan,144
+4,0,Masa Semai (Hari 4/10),10:05,54.9,27.1,6.2,Optimal,OFF,OFF,2.18,0.211,11.1,Masa Pertumbuhan,Masa Pertumbuhan,145
+4,0,Masa Semai (Hari 4/10),10:39,54.5,27.5,6.22,Optimal,OFF,OFF,2.24,0.195,11.1,Masa Pertumbuhan,Masa Pertumbuhan,146
+4,0,Masa Semai (Hari 4/10),11:13,54.1,28.0,6.24,Optimal,OFF,OFF,2.13,0.199,11.3,Masa Pertumbuhan,Masa Pertumbuhan,147
+4,0,Masa Semai (Hari 4/10),11:47,53.7,28.5,6.26,Optimal,OFF,OFF,2.11,0.2,11.1,Masa Pertumbuhan,Masa Pertumbuhan,148
+4,0,Masa Semai (Hari 4/10),12:22,53.3,28.5,6.28,Optimal,OFF,OFF,2.2,0.192,11.2,Masa Pertumbuhan,Masa Pertumbuhan,149
+4,0,Masa Semai (Hari 4/10),12:56,52.9,28.3,6.3,Optimal,OFF,OFF,2.27,0.188,11.3,Masa Pertumbuhan,Masa Pertumbuhan,150
+4,0,Masa Semai (Hari 4/10),13:30,52.5,28.7,6.32,Optimal,OFF,OFF,2.12,0.196,11.3,Masa Pertumbuhan,Masa Pertumbuhan,151
+4,0,Masa Semai (Hari 4/10),14:04,52.1,28.6,6.34,Optimal,OFF,OFF,2.02,0.192,11.2,Masa Pertumbuhan,Masa Pertumbuhan,152
+4,0,Masa Semai (Hari 4/10),14:38,51.7,28.9,6.36,Optimal,OFF,OFF,2.14,0.204,11.3,Masa Pertumbuhan,Masa Pertumbuhan,153
+4,0,Masa Semai (Hari 4/10),15:13,51.3,28.4,6.38,Optimal,OFF,OFF,1.93,0.195,11.3,Masa Pertumbuhan,Masa Pertumbuhan,154
+4,0,Masa Semai (Hari 4/10),15:47,50.9,28.1,6.4,Optimal,OFF,OFF,2.07,0.181,11.5,Masa Pertumbuhan,Masa Pertumbuhan,155
+4,0,Masa Semai (Hari 4/10),16:21,50.7,28.3,6.41,Optimal,OFF,OFF,2.03,0.179,11.3,Masa Pertumbuhan,Masa Pertumbuhan,156
+4,0,Masa Semai (Hari 4/10),16:55,50.5,27.8,6.42,Optimal,OFF,OFF,2.15,0.182,11.6,Masa Pertumbuhan,Masa Pertumbuhan,157
+4,0,Masa Semai (Hari 4/10),17:29,50.3,27.5,6.43,Optimal,OFF,OFF,2.16,0.196,11.5,Masa Pertumbuhan,Masa Pertumbuhan,158
+4,0,Masa Semai (Hari 4/10),18:04,50.1,27.2,6.44,Optimal,OFF,OFF,2.18,0.191,11.6,Masa Pertumbuhan,Masa Pertumbuhan,159
+4,0,Masa Semai (Hari 4/10),18:38,55.3,26.5,6.45,Optimal,ON,OFF,2.13,0.186,11.6,Masa Pertumbuhan,Masa Pertumbuhan,160
+4,0,Masa Semai (Hari 4/10),19:12,60.2,26.1,6.46,Optimal,ON,OFF,1.93,0.179,11.6,Masa Pertumbuhan,Masa Pertumbuhan,161
+4,0,Masa Semai (Hari 4/10),19:46,60.0,26.0,6.47,Optimal,OFF,OFF,2.13,0.192,11.4,Masa Pertumbuhan,Masa Pertumbuhan,162
+4,0,Masa Semai (Hari 4/10),20:20,59.8,25.7,6.48,Optimal,OFF,OFF,2.13,0.194,11.3,Masa Pertumbuhan,Masa Pertumbuhan,163
+4,0,Masa Semai (Hari 4/10),20:55,59.6,24.8,6.49,Optimal,OFF,OFF,2.11,0.207,11.6,Masa Pertumbuhan,Masa Pertumbuhan,164
+4,0,Masa Semai (Hari 4/10),21:29,59.4,24.3,6.21,Optimal,OFF,ON,2.14,0.187,11.7,Masa Pertumbuhan,Masa Pertumbuhan,165
+4,0,Masa Semai (Hari 4/10),22:03,59.2,24.1,5.93,Optimal,OFF,ON,2.1,0.203,11.6,Masa Pertumbuhan,Masa Pertumbuhan,166
+4,0,Masa Semai (Hari 4/10),22:37,59.0,24.1,5.94,Optimal,OFF,OFF,2.16,0.187,11.6,Masa Pertumbuhan,Masa Pertumbuhan,167
+4,0,Masa Semai (Hari 4/10),23:11,58.8,23.2,5.95,Optimal,OFF,OFF,2.1,0.192,11.9,Masa Pertumbuhan,Masa Pertumbuhan,168
+4,0,Masa Semai (Hari 4/10),23:46,58.6,23.4,5.96,Optimal,OFF,OFF,2.16,0.198,11.6,Masa Pertumbuhan,Masa Pertumbuhan,169
+5,0,Masa Semai (Hari 5/10),00:20,58.4,22.7,5.97,Optimal,OFF,OFF,2.2,0.189,11.9,Masa Pertumbuhan,Masa Pertumbuhan,170
+5,0,Masa Semai (Hari 5/10),00:54,58.2,22.4,5.98,Optimal,OFF,OFF,2.24,0.206,11.7,Masa Pertumbuhan,Masa Pertumbuhan,171
+5,0,Masa Semai (Hari 5/10),01:28,58.0,22.8,5.99,Optimal,OFF,OFF,2.23,0.198,11.6,Masa Pertumbuhan,Masa Pertumbuhan,172
+5,0,Masa Semai (Hari 5/10),02:02,57.8,22.8,6.0,Optimal,OFF,OFF,2.19,0.197,11.8,Masa Pertumbuhan,Masa Pertumbuhan,173
+5,0,Masa Semai (Hari 5/10),02:37,57.6,22.4,6.01,Optimal,OFF,OFF,2.25,0.198,11.7,Masa Pertumbuhan,Masa Pertumbuhan,174
+5,0,Masa Semai (Hari 5/10),03:11,57.4,22.8,6.02,Optimal,OFF,OFF,2.02,0.19,11.7,Masa Pertumbuhan,Masa Pertumbuhan,175
+5,0,Masa Semai (Hari 5/10),03:45,57.2,22.5,6.03,Optimal,OFF,OFF,2.19,0.193,11.9,Masa Pertumbuhan,Masa Pertumbuhan,176
+5,0,Masa Semai (Hari 5/10),04:19,57.0,23.1,6.04,Optimal,OFF,OFF,2.13,0.181,11.8,Masa Pertumbuhan,Masa Pertumbuhan,177
+5,0,Masa Semai (Hari 5/10),04:53,56.8,23.7,6.05,Optimal,OFF,OFF,2.14,0.191,12.1,Masa Pertumbuhan,Masa Pertumbuhan,178
+5,0,Masa Semai (Hari 5/10),05:28,56.6,23.8,6.06,Optimal,OFF,OFF,2.19,0.192,11.9,Masa Pertumbuhan,Masa Pertumbuhan,179
+5,0,Masa Semai (Hari 5/10),06:02,56.4,24.1,6.07,Optimal,OFF,OFF,2.18,0.2,11.9,Masa Pertumbuhan,Masa Pertumbuhan,180
+5,0,Masa Semai (Hari 5/10),06:36,56.2,24.5,6.08,Optimal,OFF,OFF,2.21,0.202,11.6,Masa Pertumbuhan,Masa Pertumbuhan,181
+5,0,Masa Semai (Hari 5/10),07:10,56.0,25.4,6.09,Optimal,OFF,OFF,2.1,0.199,11.9,Masa Pertumbuhan,Masa Pertumbuhan,182
+5,0,Masa Semai (Hari 5/10),07:44,55.8,25.3,6.1,Optimal,OFF,OFF,2.2,0.201,12.1,Masa Pertumbuhan,Masa Pertumbuhan,183
+5,0,Masa Semai (Hari 5/10),08:19,55.6,25.9,6.12,Optimal,OFF,OFF,2.18,0.196,12.2,Masa Pertumbuhan,Masa Pertumbuhan,184
+5,0,Masa Semai (Hari 5/10),08:53,55.4,26.6,6.13,Optimal,OFF,OFF,2.1,0.207,11.9,Masa Pertumbuhan,Masa Pertumbuhan,185
+5,0,Masa Semai (Hari 5/10),09:27,55.2,26.8,6.14,Optimal,OFF,OFF,2.22,0.197,12.1,Masa Pertumbuhan,Masa Pertumbuhan,186
+5,0,Masa Semai (Hari 5/10),10:01,54.8,27.5,6.16,Optimal,OFF,OFF,2.27,0.204,12.0,Masa Pertumbuhan,Masa Pertumbuhan,187
+5,0,Masa Semai (Hari 5/10),10:35,54.4,27.7,6.18,Optimal,OFF,OFF,2.31,0.193,12.1,Masa Pertumbuhan,Masa Pertumbuhan,188
+5,0,Masa Semai (Hari 5/10),11:10,54.0,27.8,6.2,Optimal,OFF,OFF,2.08,0.207,12.0,Masa Pertumbuhan,Masa Pertumbuhan,189
+5,0,Masa Semai (Hari 5/10),11:44,53.6,28.0,6.22,Optimal,OFF,OFF,2.1,0.208,12.3,Masa Pertumbuhan,Masa Pertumbuhan,190
+5,0,Masa Semai (Hari 5/10),12:18,53.2,28.2,6.24,Optimal,OFF,OFF,2.18,0.175,12.5,Masa Pertumbuhan,Masa Pertumbuhan,191
+5,0,Masa Semai (Hari 5/10),12:52,52.8,28.3,6.26,Optimal,OFF,OFF,2.4,0.206,12.3,Masa Pertumbuhan,Masa Pertumbuhan,192
+5,0,Masa Semai (Hari 5/10),13:26,52.4,28.8,6.28,Optimal,OFF,OFF,2.23,0.196,12.2,Masa Pertumbuhan,Masa Pertumbuhan,193
+5,0,Masa Semai (Hari 5/10),14:01,52.0,28.5,6.3,Optimal,OFF,OFF,2.21,0.187,12.1,Masa Pertumbuhan,Masa Pertumbuhan,194
+5,0,Masa Semai (Hari 5/10),14:35,51.6,28.7,6.32,Optimal,OFF,OFF,2.09,0.187,12.4,Masa Pertumbuhan,Masa Pertumbuhan,195
+5,0,Masa Semai (Hari 5/10),15:09,51.2,28.3,6.34,Optimal,OFF,OFF,2.14,0.196,12.2,Masa Pertumbuhan,Masa Pertumbuhan,196
+5,0,Masa Semai (Hari 5/10),15:43,50.8,28.3,6.36,Optimal,OFF,OFF,2.26,0.195,12.4,Masa Pertumbuhan,Masa Pertumbuhan,197
+5,0,Masa Semai (Hari 5/10),16:17,50.6,28.2,6.37,Optimal,OFF,OFF,2.19,0.197,12.4,Masa Pertumbuhan,Masa Pertumbuhan,198
+5,0,Masa Semai (Hari 5/10),16:52,50.4,27.9,6.38,Optimal,OFF,OFF,2.17,0.184,12.6,Masa Pertumbuhan,Masa Pertumbuhan,199
+5,0,Masa Semai (Hari 5/10),17:26,50.2,27.3,6.39,Optimal,OFF,OFF,2.3,0.193,12.6,Masa Pertumbuhan,Masa Pertumbuhan,200
+5,0,Masa Semai (Hari 5/10),17:59,55.2,27.0,6.41,Optimal,ON,OFF,2.14,0.198,12.5,Masa Pertumbuhan,Masa Pertumbuhan,201
+5,0,Masa Semai (Hari 5/10),18:34,60.4,26.8,6.42,Optimal,ON,OFF,2.22,0.204,12.7,Masa Pertumbuhan,Masa Pertumbuhan,202
+5,0,Masa Semai (Hari 5/10),19:08,60.2,26.2,6.43,Optimal,OFF,OFF,2.44,0.19,12.7,Masa Pertumbuhan,Masa Pertumbuhan,203
+5,0,Masa Semai (Hari 5/10),19:43,60.0,26.2,6.44,Optimal,OFF,OFF,2.37,0.193,12.5,Masa Pertumbuhan,Masa Pertumbuhan,204
+5,0,Masa Semai (Hari 5/10),20:17,59.8,25.2,6.45,Optimal,OFF,OFF,2.15,0.197,12.5,Masa Pertumbuhan,Masa Pertumbuhan,205
+5,0,Masa Semai (Hari 5/10),20:51,59.6,25.0,6.46,Optimal,OFF,OFF,2.31,0.18,12.6,Masa Pertumbuhan,Masa Pertumbuhan,206
+5,0,Masa Semai (Hari 5/10),21:25,59.4,24.7,6.47,Optimal,OFF,OFF,2.28,0.191,12.6,Masa Pertumbuhan,Masa Pertumbuhan,207
+5,0,Masa Semai (Hari 5/10),21:59,59.2,24.2,6.48,Optimal,OFF,OFF,2.18,0.198,12.5,Masa Pertumbuhan,Masa Pertumbuhan,208
+5,0,Masa Semai (Hari 5/10),22:34,59.0,23.6,6.49,Optimal,OFF,OFF,2.35,0.205,12.7,Masa Pertumbuhan,Masa Pertumbuhan,209
+5,0,Masa Semai (Hari 5/10),23:08,58.8,23.1,6.22,Optimal,OFF,ON,2.44,0.2,12.7,Masa Pertumbuhan,Masa Pertumbuhan,210
+5,0,Masa Semai (Hari 5/10),23:42,58.6,23.0,5.94,Optimal,OFF,ON,2.34,0.191,12.5,Masa Pertumbuhan,Masa Pertumbuhan,211
+6,0,Masa Semai (Hari 6/10),00:16,58.4,22.4,5.95,Optimal,OFF,OFF,2.09,0.2,13.0,Masa Pertumbuhan,Masa Pertumbuhan,212
+6,0,Masa Semai (Hari 6/10),00:50,58.2,22.6,5.96,Optimal,OFF,OFF,2.26,0.205,12.7,Masa Pertumbuhan,Masa Pertumbuhan,213
+6,0,Masa Semai (Hari 6/10),01:25,58.0,22.6,5.97,Optimal,OFF,OFF,2.35,0.196,12.7,Masa Pertumbuhan,Masa Pertumbuhan,214
+6,0,Masa Semai (Hari 6/10),01:59,57.8,22.6,5.98,Optimal,OFF,OFF,2.27,0.206,12.9,Masa Pertumbuhan,Masa Pertumbuhan,215
+6,0,Masa Semai (Hari 6/10),02:33,57.6,22.5,5.99,Optimal,OFF,OFF,2.32,0.198,12.7,Masa Pertumbuhan,Masa Pertumbuhan,216
+6,0,Masa Semai (Hari 6/10),03:07,57.4,22.4,6.0,Optimal,OFF,OFF,2.26,0.198,12.9,Masa Pertumbuhan,Masa Pertumbuhan,217
+6,0,Masa Semai (Hari 6/10),03:41,57.2,22.8,6.01,Optimal,OFF,OFF,2.12,0.19,12.9,Masa Pertumbuhan,Masa Pertumbuhan,218
+6,0,Masa Semai (Hari 6/10),04:16,57.0,22.8,6.02,Optimal,OFF,OFF,2.38,0.196,13.1,Masa Pertumbuhan,Masa Pertumbuhan,219
+6,0,Masa Semai (Hari 6/10),04:50,56.8,23.3,6.03,Optimal,OFF,OFF,2.26,0.195,13.0,Masa Pertumbuhan,Masa Pertumbuhan,220
+6,0,Masa Semai (Hari 6/10),05:24,56.6,23.7,6.04,Optimal,OFF,OFF,2.39,0.206,12.8,Masa Pertumbuhan,Masa Pertumbuhan,221
+6,0,Masa Semai (Hari 6/10),05:58,56.4,23.5,6.05,Optimal,OFF,OFF,2.28,0.189,12.8,Masa Pertumbuhan,Masa Pertumbuhan,222
+6,0,Masa Semai (Hari 6/10),06:32,56.2,24.6,6.06,Optimal,OFF,OFF,2.09,0.194,13.1,Masa Pertumbuhan,Masa Pertumbuhan,223
+6,0,Masa Semai (Hari 6/10),07:07,56.0,24.6,6.07,Optimal,OFF,OFF,2.35,0.199,12.9,Masa Pertumbuhan,Masa Pertumbuhan,224
+6,0,Masa Semai (Hari 6/10),07:41,55.8,25.6,6.08,Optimal,OFF,OFF,2.23,0.195,13.0,Masa Pertumbuhan,Masa Pertumbuhan,225
+6,0,Masa Semai (Hari 6/10),08:15,55.6,25.8,6.09,Optimal,OFF,OFF,2.18,0.21,13.1,Masa Pertumbuhan,Masa Pertumbuhan,226
+6,0,Masa Semai (Hari 6/10),08:49,55.4,26.1,6.1,Optimal,OFF,OFF,2.46,0.204,13.1,Masa Pertumbuhan,Masa Pertumbuhan,227
+6,0,Masa Semai (Hari 6/10),09:23,55.2,27.2,6.11,Optimal,OFF,OFF,2.34,0.209,13.3,Masa Pertumbuhan,Masa Pertumbuhan,228
+6,0,Masa Semai (Hari 6/10),09:58,55.0,27.1,6.12,Optimal,OFF,OFF,2.26,0.215,13.2,Masa Pertumbuhan,Masa Pertumbuhan,229
+6,0,Masa Semai (Hari 6/10),10:32,54.6,27.4,6.14,Optimal,OFF,OFF,2.24,0.209,13.1,Masa Pertumbuhan,Masa Pertumbuhan,230
+6,0,Masa Semai (Hari 6/10),11:06,54.2,27.6,6.16,Optimal,OFF,OFF,2.38,0.207,13.1,Masa Pertumbuhan,Masa Pertumbuhan,231
+6,0,Masa Semai (Hari 6/10),11:40,53.8,27.8,6.18,Optimal,OFF,OFF,2.3,0.21,13.3,Masa Pertumbuhan,Masa Pertumbuhan,232
+6,0,Masa Semai (Hari 6/10),12:14,53.4,28.5,6.2,Optimal,OFF,OFF,2.4,0.2,13.3,Masa Pertumbuhan,Masa Pertumbuhan,233
+6,0,Masa Semai (Hari 6/10),12:49,53.0,28.9,6.22,Optimal,OFF,OFF,2.42,0.197,13.2,Masa Pertumbuhan,Masa Pertumbuhan,234
+6,0,Masa Semai (Hari 6/10),13:23,52.6,28.4,6.24,Optimal,OFF,OFF,2.25,0.198,13.3,Masa Pertumbuhan,Masa Pertumbuhan,235
+6,0,Masa Semai (Hari 6/10),13:57,52.2,28.8,6.26,Optimal,OFF,OFF,2.29,0.198,13.4,Masa Pertumbuhan,Masa Pertumbuhan,236
+6,0,Masa Semai (Hari 6/10),14:31,51.8,28.6,6.28,Optimal,OFF,OFF,2.4,0.205,13.5,Masa Pertumbuhan,Masa Pertumbuhan,237
+6,0,Masa Semai (Hari 6/10),15:05,51.4,28.6,6.3,Optimal,OFF,OFF,2.29,0.196,13.5,Masa Pertumbuhan,Masa Pertumbuhan,238
+6,0,Masa Semai (Hari 6/10),15:40,51.0,28.7,6.32,Optimal,OFF,OFF,2.48,0.202,13.8,Masa Pertumbuhan,Masa Pertumbuhan,239
+6,0,Masa Semai (Hari 6/10),16:14,50.8,28.3,6.33,Optimal,OFF,OFF,2.38,0.211,13.6,Masa Pertumbuhan,Masa Pertumbuhan,240
+6,0,Masa Semai (Hari 6/10),16:48,50.6,27.9,6.34,Optimal,OFF,OFF,2.28,0.196,13.6,Masa Pertumbuhan,Masa Pertumbuhan,241
+6,0,Masa Semai (Hari 6/10),17:22,50.4,27.9,6.35,Optimal,OFF,OFF,2.39,0.21,13.5,Masa Pertumbuhan,Masa Pertumbuhan,242
+6,0,Masa Semai (Hari 6/10),17:56,50.2,27.2,6.36,Optimal,OFF,OFF,2.41,0.2,13.6,Masa Pertumbuhan,Masa Pertumbuhan,243
+6,0,Masa Semai (Hari 6/10),18:31,55.5,26.6,6.37,Optimal,ON,OFF,2.5,0.197,13.6,Masa Pertumbuhan,Masa Pertumbuhan,244
+6,0,Masa Semai (Hari 6/10),19:05,60.4,26.5,6.38,Optimal,ON,OFF,2.47,0.196,13.9,Masa Pertumbuhan,Masa Pertumbuhan,245
+6,0,Masa Semai (Hari 6/10),19:39,60.2,25.8,6.39,Optimal,OFF,OFF,2.53,0.217,13.8,Masa Pertumbuhan,Masa Pertumbuhan,246
+6,0,Masa Semai (Hari 6/10),20:13,60.0,25.6,6.4,Optimal,OFF,OFF,2.33,0.194,13.7,Masa Pertumbuhan,Masa Pertumbuhan,247
+6,0,Masa Semai (Hari 6/10),20:47,59.8,24.9,6.41,Optimal,OFF,OFF,2.45,0.202,13.9,Masa Pertumbuhan,Masa Pertumbuhan,248
+6,0,Masa Semai (Hari 6/10),21:22,59.6,24.3,6.42,Optimal,OFF,OFF,2.23,0.201,13.7,Masa Pertumbuhan,Masa Pertumbuhan,249
+6,0,Masa Semai (Hari 6/10),21:56,59.4,24.4,6.43,Optimal,OFF,OFF,2.53,0.211,13.9,Masa Pertumbuhan,Masa Pertumbuhan,250
+6,0,Masa Semai (Hari 6/10),22:30,59.2,23.7,6.44,Optimal,OFF,OFF,2.47,0.217,14.0,Masa Pertumbuhan,Masa Pertumbuhan,251
+6,0,Masa Semai (Hari 6/10),23:04,59.0,23.3,6.45,Optimal,OFF,OFF,2.25,0.204,13.8,Masa Pertumbuhan,Masa Pertumbuhan,252
+6,0,Masa Semai (Hari 6/10),23:38,58.8,23.0,6.46,Optimal,OFF,OFF,2.35,0.192,13.5,Masa Pertumbuhan,Masa Pertumbuhan,253
+7,0,Masa Semai (Hari 7/10),00:13,58.6,22.8,6.47,Optimal,OFF,OFF,2.36,0.197,14.0,Masa Pertumbuhan,Masa Pertumbuhan,254
+7,0,Masa Semai (Hari 7/10),00:47,58.4,22.4,6.48,Optimal,OFF,OFF,2.5,0.201,13.9,Masa Pertumbuhan,Masa Pertumbuhan,255
+7,0,Masa Semai (Hari 7/10),01:21,58.2,22.4,6.49,Optimal,OFF,OFF,2.43,0.209,13.9,Masa Pertumbuhan,Masa Pertumbuhan,256
+7,0,Masa Semai (Hari 7/10),01:55,58.0,22.8,6.23,Optimal,OFF,ON,2.21,0.209,14.1,Masa Pertumbuhan,Masa Pertumbuhan,257
+7,0,Masa Semai (Hari 7/10),02:29,57.8,22.5,5.99,Optimal,OFF,ON,2.37,0.209,13.9,Masa Pertumbuhan,Masa Pertumbuhan,258
+7,0,Masa Semai (Hari 7/10),03:04,57.6,22.7,6.0,Optimal,OFF,OFF,2.41,0.19,14.2,Masa Pertumbuhan,Masa Pertumbuhan,259
+7,0,Masa Semai (Hari 7/10),03:38,57.4,22.6,6.01,Optimal,OFF,OFF,2.51,0.194,14.1,Masa Pertumbuhan,Masa Pertumbuhan,260
+7,0,Masa Semai (Hari 7/10),04:12,57.2,23.1,6.02,Optimal,OFF,OFF,2.39,0.196,14.1,Masa Pertumbuhan,Masa Pertumbuhan,261
+7,0,Masa Semai (Hari 7/10),04:46,57.0,23.0,6.03,Optimal,OFF,OFF,2.49,0.184,14.0,Masa Pertumbuhan,Masa Pertumbuhan,262
+7,0,Masa Semai (Hari 7/10),05:20,56.8,23.7,6.04,Optimal,OFF,OFF,2.37,0.202,14.3,Masa Pertumbuhan,Masa Pertumbuhan,263
+7,0,Masa Semai (Hari 7/10),05:55,56.6,23.8,6.05,Optimal,OFF,OFF,2.35,0.204,14.4,Masa Pertumbuhan,Masa Pertumbuhan,264
+7,0,Masa Semai (Hari 7/10),06:29,56.4,24.5,6.06,Optimal,OFF,OFF,2.31,0.21,14.2,Masa Pertumbuhan,Masa Pertumbuhan,265
+7,0,Masa Semai (Hari 7/10),07:03,56.1,24.8,6.07,Optimal,OFF,OFF,2.38,0.2,14.4,Masa Pertumbuhan,Masa Pertumbuhan,266
+7,0,Masa Semai (Hari 7/10),07:37,55.9,25.3,6.08,Optimal,OFF,OFF,2.39,0.218,14.4,Masa Pertumbuhan,Masa Pertumbuhan,267
+7,0,Masa Semai (Hari 7/10),08:11,55.7,25.7,6.09,Optimal,OFF,OFF,2.51,0.207,14.2,Masa Pertumbuhan,Masa Pertumbuhan,268
+7,0,Masa Semai (Hari 7/10),08:46,55.5,26.1,6.1,Optimal,OFF,OFF,2.41,0.196,14.4,Masa Pertumbuhan,Masa Pertumbuhan,269
+7,0,Masa Semai (Hari 7/10),09:20,55.3,27.1,6.11,Optimal,OFF,OFF,2.56,0.203,14.4,Masa Pertumbuhan,Masa Pertumbuhan,270
+7,0,Masa Semai (Hari 7/10),09:54,55.1,26.8,6.12,Optimal,OFF,OFF,2.53,0.213,14.7,Masa Pertumbuhan,Masa Pertumbuhan,271
+7,0,Masa Semai (Hari 7/10),10:28,54.7,27.6,6.14,Optimal,OFF,OFF,2.43,0.207,14.4,Masa Pertumbuhan,Masa Pertumbuhan,272
+7,0,Masa Semai (Hari 7/10),11:02,54.3,27.9,6.16,Optimal,OFF,OFF,2.55,0.215,14.5,Masa Pertumbuhan,Masa Pertumbuhan,273
+7,0,Masa Semai (Hari 7/10),11:37,53.9,27.6,6.18,Optimal,OFF,OFF,2.46,0.196,14.4,Masa Pertumbuhan,Masa Pertumbuhan,274
+7,0,Masa Semai (Hari 7/10),12:11,53.5,28.5,6.2,Optimal,OFF,OFF,2.44,0.201,14.4,Masa Pertumbuhan,Masa Pertumbuhan,275
+7,0,Masa Semai (Hari 7/10),12:45,53.1,28.9,6.22,Optimal,OFF,OFF,2.59,0.213,14.5,Masa Pertumbuhan,Masa Pertumbuhan,276
+7,0,Masa Semai (Hari 7/10),13:19,52.7,28.7,6.24,Optimal,OFF,OFF,2.5,0.195,14.7,Masa Pertumbuhan,Masa Pertumbuhan,277
+7,0,Masa Semai (Hari 7/10),13:53,52.3,28.6,6.26,Optimal,OFF,OFF,2.46,0.21,14.6,Masa Pertumbuhan,Masa Pertumbuhan,278
+7,0,Masa Semai (Hari 7/10),14:28,51.9,28.9,6.28,Optimal,OFF,OFF,2.64,0.197,14.6,Masa Pertumbuhan,Masa Pertumbuhan,279
+7,0,Masa Semai (Hari 7/10),15:02,51.5,28.7,6.3,Optimal,OFF,OFF,2.52,0.21,14.8,Masa Pertumbuhan,Masa Pertumbuhan,280
+7,0,Masa Semai (Hari 7/10),15:36,51.1,28.5,6.32,Optimal,OFF,OFF,2.64,0.204,14.6,Masa Pertumbuhan,Masa Pertumbuhan,281
+7,0,Masa Semai (Hari 7/10),16:10,50.9,28.5,6.33,Optimal,OFF,OFF,2.56,0.201,14.8,Masa Pertumbuhan,Masa Pertumbuhan,282
+7,0,Masa Semai (Hari 7/10),16:44,50.7,28.0,6.34,Optimal,OFF,OFF,2.46,0.21,14.8,Masa Pertumbuhan,Masa Pertumbuhan,283
+7,0,Masa Semai (Hari 7/10),17:19,50.5,27.8,6.35,Optimal,OFF,OFF,2.59,0.201,14.9,Masa Pertumbuhan,Masa Pertumbuhan,284
+7,0,Masa Semai (Hari 7/10),17:53,50.3,27.3,6.36,Optimal,OFF,OFF,2.47,0.206,14.8,Masa Pertumbuhan,Masa Pertumbuhan,285
+7,0,Masa Semai (Hari 7/10),18:27,50.1,27.0,6.37,Optimal,OFF,OFF,2.42,0.213,15.1,Masa Pertumbuhan,Masa Pertumbuhan,286
+7,0,Masa Semai (Hari 7/10),19:01,55.3,26.4,6.38,Optimal,ON,OFF,2.44,0.208,15.0,Masa Pertumbuhan,Masa Pertumbuhan,287
+7,0,Masa Semai (Hari 7/10),19:35,60.7,26.0,6.39,Optimal,ON,OFF,2.57,0.201,14.7,Masa Pertumbuhan,Masa Pertumbuhan,288
+7,0,Masa Semai (Hari 7/10),20:10,60.5,25.6,6.4,Optimal,OFF,OFF,2.59,0.219,15.1,Masa Pertumbuhan,Masa Pertumbuhan,289
+7,0,Masa Semai (Hari 7/10),20:44,60.3,25.4,6.41,Optimal,OFF,OFF,2.39,0.204,14.9,Masa Pertumbuhan,Masa Pertumbuhan,290
+7,0,Masa Semai (Hari 7/10),21:18,60.1,25.0,6.42,Optimal,OFF,OFF,2.57,0.207,15.3,Masa Pertumbuhan,Masa Pertumbuhan,291
+7,0,Masa Semai (Hari 7/10),21:52,59.9,24.0,6.43,Optimal,OFF,OFF,2.42,0.202,15.1,Masa Pertumbuhan,Masa Pertumbuhan,292
+7,0,Masa Semai (Hari 7/10),22:26,59.7,23.7,6.44,Optimal,OFF,OFF,2.53,0.195,15.2,Masa Pertumbuhan,Masa Pertumbuhan,293
+7,0,Masa Semai (Hari 7/10),23:01,59.5,23.4,6.45,Optimal,OFF,OFF,2.48,0.209,15.3,Masa Pertumbuhan,Masa Pertumbuhan,294
+7,0,Masa Semai (Hari 7/10),23:35,59.3,22.7,6.46,Optimal,OFF,OFF,2.59,0.209,15.1,Masa Pertumbuhan,Masa Pertumbuhan,295
+8,0,Masa Semai (Hari 8/10),00:09,59.1,22.8,6.47,Optimal,OFF,OFF,2.54,0.222,15.2,Masa Pertumbuhan,Masa Pertumbuhan,296
+8,0,Masa Semai (Hari 8/10),00:43,58.9,22.5,6.48,Optimal,OFF,OFF,2.42,0.209,15.3,Masa Pertumbuhan,Masa Pertumbuhan,297
+8,0,Masa Semai (Hari 8/10),01:17,58.7,22.2,6.49,Optimal,OFF,OFF,2.56,0.22,15.4,Masa Pertumbuhan,Masa Pertumbuhan,298
+8,0,Masa Semai (Hari 8/10),01:52,58.5,22.4,6.23,Optimal,OFF,ON,2.54,0.2,15.3,Masa Pertumbuhan,Masa Pertumbuhan,299
+8,0,Masa Semai (Hari 8/10),02:26,58.3,22.5,5.96,Optimal,OFF,ON,2.59,0.199,15.5,Masa Pertumbuhan,Masa Pertumbuhan,300
+8,0,Masa Semai (Hari 8/10),02:59,58.1,22.6,5.97,Optimal,OFF,OFF,2.58,0.215,15.4,Masa Pertumbuhan,Masa Pertumbuhan,301
+8,0,Masa Semai (Hari 8/10),03:34,57.9,22.6,5.98,Optimal,OFF,OFF,2.57,0.208,15.4,Masa Pertumbuhan,Masa Pertumbuhan,302
+8,0,Masa Semai (Hari 8/10),04:08,57.7,22.9,5.99,Optimal,OFF,OFF,2.58,0.209,15.3,Masa Pertumbuhan,Masa Pertumbuhan,303
+8,0,Masa Semai (Hari 8/10),04:43,57.5,23.5,6.0,Optimal,OFF,OFF,2.61,0.203,15.7,Masa Pertumbuhan,Masa Pertumbuhan,304
+8,0,Masa Semai (Hari 8/10),05:17,57.3,23.3,6.01,Optimal,OFF,OFF,2.52,0.22,15.5,Masa Pertumbuhan,Masa Pertumbuhan,305
+8,0,Masa Semai (Hari 8/10),05:51,57.1,24.0,6.02,Optimal,OFF,OFF,2.65,0.215,15.4,Masa Pertumbuhan,Masa Pertumbuhan,306
+8,0,Masa Semai (Hari 8/10),06:25,56.9,24.6,6.03,Optimal,OFF,OFF,2.68,0.2,15.5,Masa Pertumbuhan,Masa Pertumbuhan,307
+8,0,Masa Semai (Hari 8/10),06:59,56.7,24.5,6.04,Optimal,OFF,OFF,2.65,0.219,15.8,Masa Pertumbuhan,Masa Pertumbuhan,308
+8,0,Masa Semai (Hari 8/10),07:34,56.5,25.1,6.05,Optimal,OFF,OFF,2.53,0.217,15.9,Masa Pertumbuhan,Masa Pertumbuhan,309
+8,0,Masa Semai (Hari 8/10),08:08,56.3,25.4,6.06,Optimal,OFF,OFF,2.62,0.203,15.8,Masa Pertumbuhan,Masa Pertumbuhan,310
+8,0,Masa Semai (Hari 8/10),08:42,56.1,26.1,6.07,Optimal,OFF,OFF,2.6,0.206,15.7,Masa Pertumbuhan,Masa Pertumbuhan,311
+8,0,Masa Semai (Hari 8/10),09:16,55.9,26.6,6.08,Optimal,OFF,OFF,2.73,0.214,15.7,Masa Pertumbuhan,Masa Pertumbuhan,312
+8,0,Masa Semai (Hari 8/10),09:50,55.7,27.2,6.09,Optimal,OFF,OFF,2.64,0.209,15.9,Masa Pertumbuhan,Masa Pertumbuhan,313
+8,0,Masa Semai (Hari 8/10),10:25,55.3,27.1,6.11,Optimal,OFF,OFF,2.62,0.223,16.1,Masa Pertumbuhan,Masa Pertumbuhan,314
+8,0,Masa Semai (Hari 8/10),10:59,54.9,27.9,6.13,Optimal,OFF,OFF,2.57,0.203,15.8,Masa Pertumbuhan,Masa Pertumbuhan,315
+8,0,Masa Semai (Hari 8/10),11:33,54.5,28.0,6.15,Optimal,OFF,OFF,2.68,0.201,15.9,Masa Pertumbuhan,Masa Pertumbuhan,316
+8,0,Masa Semai (Hari 8/10),12:07,54.1,28.8,6.17,Optimal,OFF,OFF,2.6,0.219,16.2,Masa Pertumbuhan,Masa Pertumbuhan,317
+8,0,Masa Semai (Hari 8/10),12:41,53.7,28.2,6.19,Optimal,OFF,OFF,2.62,0.231,15.8,Masa Pertumbuhan,Masa Pertumbuhan,318
+8,0,Masa Semai (Hari 8/10),13:16,53.3,28.7,6.21,Optimal,OFF,OFF,2.64,0.213,16.0,Masa Pertumbuhan,Masa Pertumbuhan,319
+8,0,Masa Semai (Hari 8/10),13:50,52.9,28.8,6.23,Optimal,OFF,OFF,2.61,0.213,16.1,Masa Pertumbuhan,Masa Pertumbuhan,320
+8,0,Masa Semai (Hari 8/10),14:24,52.5,28.9,6.25,Optimal,OFF,OFF,2.74,0.203,16.0,Masa Pertumbuhan,Masa Pertumbuhan,321
+8,0,Masa Semai (Hari 8/10),14:58,52.1,28.5,6.27,Optimal,OFF,OFF,2.9,0.219,16.2,Masa Pertumbuhan,Masa Pertumbuhan,322
+8,0,Masa Semai (Hari 8/10),15:32,51.7,28.4,6.29,Optimal,OFF,OFF,2.7,0.215,16.2,Masa Pertumbuhan,Masa Pertumbuhan,323
+8,0,Masa Semai (Hari 8/10),16:07,51.5,28.2,6.3,Optimal,OFF,OFF,2.74,0.216,15.8,Masa Pertumbuhan,Masa Pertumbuhan,324
+8,0,Masa Semai (Hari 8/10),16:41,51.3,28.1,6.31,Optimal,OFF,OFF,2.63,0.22,16.3,Masa Pertumbuhan,Masa Pertumbuhan,325
+8,0,Masa Semai (Hari 8/10),17:15,51.1,27.5,6.32,Optimal,OFF,OFF,2.55,0.206,16.4,Masa Pertumbuhan,Masa Pertumbuhan,326
+8,0,Masa Semai (Hari 8/10),17:49,50.9,27.5,6.33,Optimal,OFF,OFF,2.71,0.206,16.4,Masa Pertumbuhan,Masa Pertumbuhan,327
+8,0,Masa Semai (Hari 8/10),18:23,50.7,27.0,6.34,Optimal,OFF,OFF,2.73,0.214,16.5,Masa Pertumbuhan,Masa Pertumbuhan,328
+8,0,Masa Semai (Hari 8/10),18:58,50.5,26.4,6.35,Optimal,OFF,OFF,2.61,0.206,16.4,Masa Pertumbuhan,Masa Pertumbuhan,329
+8,0,Masa Semai (Hari 8/10),19:32,50.3,25.8,6.36,Optimal,OFF,OFF,2.69,0.212,16.3,Masa Pertumbuhan,Masa Pertumbuhan,330
+8,0,Masa Semai (Hari 8/10),20:06,50.1,25.7,6.37,Optimal,OFF,OFF,2.62,0.206,16.3,Masa Pertumbuhan,Masa Pertumbuhan,331
+8,0,Masa Semai (Hari 8/10),20:40,55.2,25.2,6.38,Optimal,ON,OFF,2.74,0.202,16.5,Masa Pertumbuhan,Masa Pertumbuhan,332
+8,0,Masa Semai (Hari 8/10),21:14,60.1,24.7,6.39,Optimal,ON,OFF,2.7,0.227,16.7,Masa Pertumbuhan,Masa Pertumbuhan,333
+8,0,Masa Semai (Hari 8/10),21:49,59.9,24.2,6.4,Optimal,OFF,OFF,2.62,0.216,16.6,Masa Pertumbuhan,Masa Pertumbuhan,334
+8,0,Masa Semai (Hari 8/10),22:23,59.6,24.0,6.41,Optimal,OFF,OFF,2.66,0.212,16.4,Masa Pertumbuhan,Masa Pertumbuhan,335
+8,0,Masa Semai (Hari 8/10),22:57,59.4,23.3,6.42,Optimal,OFF,OFF,2.71,0.206,16.8,Masa Pertumbuhan,Masa Pertumbuhan,336
+8,0,Masa Semai (Hari 8/10),23:31,59.2,23.1,6.43,Optimal,OFF,OFF,2.72,0.219,16.6,Masa Pertumbuhan,Masa Pertumbuhan,337
+9,0,Masa Semai (Hari 9/10),00:05,59.0,22.7,6.44,Optimal,OFF,OFF,2.64,0.209,16.8,Masa Pertumbuhan,Masa Pertumbuhan,338
+9,0,Masa Semai (Hari 9/10),00:40,58.8,22.7,6.45,Optimal,OFF,OFF,2.7,0.216,16.7,Masa Pertumbuhan,Masa Pertumbuhan,339
+9,0,Masa Semai (Hari 9/10),01:14,58.6,22.6,6.46,Optimal,OFF,OFF,2.71,0.225,16.9,Masa Pertumbuhan,Masa Pertumbuhan,340
+9,0,Masa Semai (Hari 9/10),01:48,58.4,22.7,6.47,Optimal,OFF,OFF,2.74,0.208,16.8,Masa Pertumbuhan,Masa Pertumbuhan,341
+9,0,Masa Semai (Hari 9/10),02:22,58.2,22.7,6.48,Optimal,OFF,OFF,2.69,0.214,16.9,Masa Pertumbuhan,Masa Pertumbuhan,342
+9,0,Masa Semai (Hari 9/10),02:56,58.0,22.3,6.49,Optimal,OFF,OFF,2.63,0.21,16.9,Masa Pertumbuhan,Masa Pertumbuhan,343
+9,0,Masa Semai (Hari 9/10),03:31,57.8,22.6,6.22,Optimal,OFF,ON,2.79,0.205,17.1,Masa Pertumbuhan,Masa Pertumbuhan,344
+9,0,Masa Semai (Hari 9/10),04:05,57.6,22.9,5.98,Optimal,OFF,ON,2.81,0.217,16.9,Masa Pertumbuhan,Masa Pertumbuhan,345
+9,0,Masa Semai (Hari 9/10),04:39,57.4,23.0,5.99,Optimal,OFF,OFF,2.88,0.207,17.1,Masa Pertumbuhan,Masa Pertumbuhan,346
+9,0,Masa Semai (Hari 9/10),05:13,57.2,23.5,6.0,Optimal,OFF,OFF,2.74,0.215,16.9,Masa Pertumbuhan,Masa Pertumbuhan,347
+9,0,Masa Semai (Hari 9/10),05:47,57.0,24.1,6.01,Optimal,OFF,OFF,2.67,0.194,17.1,Masa Pertumbuhan,Masa Pertumbuhan,348
+9,0,Masa Semai (Hari 9/10),06:22,56.8,24.8,6.02,Optimal,OFF,OFF,2.74,0.215,17.2,Masa Pertumbuhan,Masa Pertumbuhan,349
+9,0,Masa Semai (Hari 9/10),06:56,56.6,24.5,6.03,Optimal,OFF,OFF,2.82,0.218,17.2,Masa Pertumbuhan,Masa Pertumbuhan,350
+9,0,Masa Semai (Hari 9/10),07:30,56.4,25.3,6.04,Optimal,OFF,OFF,2.72,0.216,17.4,Masa Pertumbuhan,Masa Pertumbuhan,351
+9,0,Masa Semai (Hari 9/10),08:04,56.2,25.4,6.05,Optimal,OFF,OFF,2.77,0.216,17.3,Masa Pertumbuhan,Masa Pertumbuhan,352
+9,0,Masa Semai (Hari 9/10),08:38,56.0,26.1,6.06,Optimal,OFF,OFF,2.71,0.214,17.1,Masa Pertumbuhan,Masa Pertumbuhan,353
+9,0,Masa Semai (Hari 9/10),09:13,55.8,26.5,6.07,Optimal,OFF,OFF,2.8,0.205,17.3,Masa Pertumbuhan,Masa Pertumbuhan,354
+9,0,Masa Semai (Hari 9/10),09:47,55.6,26.9,6.08,Optimal,OFF,OFF,2.83,0.207,17.4,Masa Pertumbuhan,Masa Pertumbuhan,355
+9,0,Masa Semai (Hari 9/10),10:21,55.2,27.5,6.1,Optimal,OFF,OFF,2.71,0.209,17.3,Masa Pertumbuhan,Masa Pertumbuhan,356
+9,0,Masa Semai (Hari 9/10),10:55,54.8,27.7,6.12,Optimal,OFF,OFF,2.79,0.213,17.5,Masa Pertumbuhan,Masa Pertumbuhan,357
+9,0,Masa Semai (Hari 9/10),11:29,54.4,27.9,6.14,Optimal,OFF,OFF,2.81,0.232,17.5,Masa Pertumbuhan,Masa Pertumbuhan,358
+9,0,Masa Semai (Hari 9/10),12:04,54.0,28.3,6.16,Optimal,OFF,OFF,2.91,0.198,17.7,Masa Pertumbuhan,Masa Pertumbuhan,359
+9,0,Masa Semai (Hari 9/10),12:38,53.6,28.2,6.18,Optimal,OFF,OFF,2.85,0.203,17.6,Masa Pertumbuhan,Masa Pertumbuhan,360
+9,0,Masa Semai (Hari 9/10),13:12,53.2,29.1,6.2,Optimal,OFF,OFF,2.76,0.22,17.6,Masa Pertumbuhan,Masa Pertumbuhan,361
+9,0,Masa Semai (Hari 9/10),13:46,52.8,28.6,6.22,Optimal,OFF,OFF,2.8,0.222,17.5,Masa Pertumbuhan,Masa Pertumbuhan,362
+9,0,Masa Semai (Hari 9/10),14:20,52.4,28.5,6.24,Optimal,OFF,OFF,2.85,0.214,17.7,Masa Pertumbuhan,Masa Pertumbuhan,363
+9,0,Masa Semai (Hari 9/10),14:55,52.0,28.3,6.26,Optimal,OFF,OFF,2.79,0.213,17.8,Masa Pertumbuhan,Masa Pertumbuhan,364
+9,0,Masa Semai (Hari 9/10),15:29,51.6,28.4,6.28,Optimal,OFF,OFF,2.81,0.214,17.7,Masa Pertumbuhan,Masa Pertumbuhan,365
+9,0,Masa Semai (Hari 9/10),16:03,51.4,28.4,6.29,Optimal,OFF,OFF,2.94,0.229,17.7,Masa Pertumbuhan,Masa Pertumbuhan,366
+9,0,Masa Semai (Hari 9/10),16:37,51.2,27.6,6.3,Optimal,OFF,OFF,2.9,0.202,18.0,Masa Pertumbuhan,Masa Pertumbuhan,367
+9,0,Masa Semai (Hari 9/10),17:11,51.0,27.4,6.31,Optimal,OFF,OFF,2.77,0.214,18.0,Masa Pertumbuhan,Masa Pertumbuhan,368
+9,0,Masa Semai (Hari 9/10),17:46,50.8,27.3,6.32,Optimal,OFF,OFF,2.72,0.231,17.9,Masa Pertumbuhan,Masa Pertumbuhan,369
+9,0,Masa Semai (Hari 9/10),18:20,50.6,26.7,6.33,Optimal,OFF,OFF,2.92,0.217,18.2,Masa Pertumbuhan,Masa Pertumbuhan,370
+9,0,Masa Semai (Hari 9/10),18:54,50.4,26.2,6.34,Optimal,OFF,OFF,2.88,0.225,18.0,Masa Pertumbuhan,Masa Pertumbuhan,371
+9,0,Masa Semai (Hari 9/10),19:28,50.2,25.5,6.35,Optimal,OFF,OFF,2.89,0.228,17.9,Masa Pertumbuhan,Masa Pertumbuhan,372
+9,0,Masa Semai (Hari 9/10),20:02,55.1,25.7,6.36,Optimal,ON,OFF,2.82,0.218,18.1,Masa Pertumbuhan,Masa Pertumbuhan,373
+9,0,Masa Semai (Hari 9/10),20:37,60.3,25.0,6.37,Optimal,ON,OFF,2.78,0.224,18.0,Masa Pertumbuhan,Masa Pertumbuhan,374
+9,0,Masa Semai (Hari 9/10),21:11,60.1,24.8,6.38,Optimal,OFF,OFF,2.82,0.228,18.1,Masa Pertumbuhan,Masa Pertumbuhan,375
+9,0,Masa Semai (Hari 9/10),21:45,59.9,24.1,6.39,Optimal,OFF,OFF,2.86,0.214,18.4,Masa Pertumbuhan,Masa Pertumbuhan,376
+9,0,Masa Semai (Hari 9/10),22:19,59.7,24.2,6.4,Optimal,OFF,OFF,2.82,0.212,18.3,Masa Pertumbuhan,Masa Pertumbuhan,377
+9,0,Masa Semai (Hari 9/10),22:53,59.5,23.6,6.41,Optimal,OFF,OFF,2.77,0.227,18.2,Masa Pertumbuhan,Masa Pertumbuhan,378
+9,0,Masa Semai (Hari 9/10),23:28,59.3,23.1,6.42,Optimal,OFF,OFF,3.14,0.224,18.3,Masa Pertumbuhan,Masa Pertumbuhan,379
+10,0,Masa Semai (Hari 10/10),00:02,59.1,23.0,6.43,Optimal,OFF,OFF,3.04,0.221,18.5,Masa Pertumbuhan,Masa Pertumbuhan,380
+10,0,Masa Semai (Hari 10/10),00:36,58.9,22.9,6.44,Optimal,OFF,OFF,2.85,0.215,18.3,Masa Pertumbuhan,Masa Pertumbuhan,381
+10,0,Masa Semai (Hari 10/10),01:10,58.7,22.7,6.45,Optimal,OFF,OFF,3.04,0.22,18.6,Masa Pertumbuhan,Masa Pertumbuhan,382
+10,0,Masa Semai (Hari 10/10),01:44,58.5,22.3,6.46,Optimal,OFF,OFF,2.98,0.217,18.5,Masa Pertumbuhan,Masa Pertumbuhan,383
+10,0,Masa Semai (Hari 10/10),02:19,58.3,22.2,6.47,Optimal,OFF,OFF,2.96,0.224,18.6,Masa Pertumbuhan,Masa Pertumbuhan,384
+10,0,Masa Semai (Hari 10/10),02:53,58.1,22.6,6.48,Optimal,OFF,OFF,2.96,0.224,18.5,Masa Pertumbuhan,Masa Pertumbuhan,385
+10,0,Masa Semai (Hari 10/10),03:27,57.9,22.2,6.49,Optimal,OFF,OFF,2.86,0.226,18.6,Masa Pertumbuhan,Masa Pertumbuhan,386
+10,0,Masa Semai (Hari 10/10),04:01,57.7,23.2,6.24,Optimal,OFF,ON,3.03,0.223,18.6,Masa Pertumbuhan,Masa Pertumbuhan,387
+10,0,Masa Semai (Hari 10/10),04:35,57.5,23.2,5.99,Optimal,OFF,ON,2.83,0.208,18.9,Masa Pertumbuhan,Masa Pertumbuhan,388
+10,0,Masa Semai (Hari 10/10),05:10,57.3,23.4,6.0,Optimal,OFF,OFF,2.8,0.212,18.9,Masa Pertumbuhan,Masa Pertumbuhan,389
+10,0,Masa Semai (Hari 10/10),05:44,57.1,23.8,6.01,Optimal,OFF,OFF,2.99,0.23,19.0,Masa Pertumbuhan,Masa Pertumbuhan,390
+10,0,Masa Semai (Hari 10/10),06:18,56.9,24.2,6.02,Optimal,OFF,OFF,2.97,0.213,18.7,Masa Pertumbuhan,Masa Pertumbuhan,391
+10,0,Masa Semai (Hari 10/10),06:52,56.7,24.8,6.03,Optimal,OFF,OFF,2.89,0.219,18.8,Masa Pertumbuhan,Masa Pertumbuhan,392
+10,0,Masa Semai (Hari 10/10),07:26,56.5,25.3,6.04,Optimal,OFF,OFF,2.89,0.209,18.9,Masa Pertumbuhan,Masa Pertumbuhan,393
+10,0,Masa Semai (Hari 10/10),08:01,56.3,25.6,6.05,Optimal,OFF,OFF,2.88,0.223,19.0,Masa Pertumbuhan,Masa Pertumbuhan,394
+10,0,Masa Semai (Hari 10/10),08:35,56.1,25.9,6.06,Optimal,OFF,OFF,2.95,0.235,19.2,Masa Pertumbuhan,Masa Pertumbuhan,395
+10,0,Masa Semai (Hari 10/10),09:09,55.9,26.2,6.07,Optimal,OFF,OFF,2.88,0.228,19.3,Masa Pertumbuhan,Masa Pertumbuhan,396
+10,0,Masa Semai (Hari 10/10),09:43,55.7,26.7,6.08,Optimal,OFF,OFF,3.0,0.227,19.2,Masa Pertumbuhan,Masa Pertumbuhan,397
+10,0,Masa Semai (Hari 10/10),10:17,55.3,27.4,6.1,Optimal,OFF,OFF,3.08,0.22,19.2,Masa Pertumbuhan,Masa Pertumbuhan,398
+10,0,Masa Semai (Hari 10/10),10:52,54.9,27.4,6.12,Optimal,OFF,OFF,2.98,0.231,19.2,Masa Pertumbuhan,Masa Pertumbuhan,399
+10,0,Masa Semai (Hari 10/10),11:26,54.5,28.1,6.14,Optimal,OFF,OFF,2.98,0.224,19.2,Masa Pertumbuhan,Masa Pertumbuhan,400
+10,0,Masa Semai (Hari 10/10),11:59,54.1,28.3,6.16,Optimal,OFF,OFF,2.87,0.237,19.5,Masa Pertumbuhan,Masa Pertumbuhan,401
+10,0,Masa Semai (Hari 10/10),12:34,53.7,28.2,6.18,Optimal,OFF,OFF,3.03,0.225,19.3,Masa Pertumbuhan,Masa Pertumbuhan,402
+10,0,Masa Semai (Hari 10/10),13:08,53.3,28.4,6.2,Optimal,OFF,OFF,2.94,0.223,19.3,Masa Pertumbuhan,Masa Pertumbuhan,403
+10,0,Masa Semai (Hari 10/10),13:43,52.9,28.8,6.22,Optimal,OFF,OFF,3.03,0.227,19.5,Masa Pertumbuhan,Masa Pertumbuhan,404
+10,0,Masa Semai (Hari 10/10),14:17,52.5,28.7,6.24,Optimal,OFF,OFF,2.92,0.23,19.6,Masa Pertumbuhan,Masa Pertumbuhan,405
+10,0,Masa Semai (Hari 10/10),14:51,52.1,28.5,6.26,Optimal,OFF,OFF,3.01,0.232,19.8,Masa Pertumbuhan,Masa Pertumbuhan,406
+10,0,Masa Semai (Hari 10/10),15:25,51.7,28.3,6.28,Optimal,OFF,OFF,3.09,0.222,19.7,Masa Pertumbuhan,Masa Pertumbuhan,407
+10,0,Masa Semai (Hari 10/10),15:59,51.3,28.0,6.3,Optimal,OFF,OFF,3.17,0.24,19.5,Masa Pertumbuhan,Masa Pertumbuhan,408
+10,0,Masa Semai (Hari 10/10),16:34,51.1,27.9,6.31,Optimal,OFF,OFF,3.04,0.224,19.4,Masa Pertumbuhan,Masa Pertumbuhan,409
+10,0,Masa Semai (Hari 10/10),17:08,50.9,27.7,6.32,Optimal,OFF,OFF,3.16,0.214,19.8,Masa Pertumbuhan,Masa Pertumbuhan,410
+10,0,Masa Semai (Hari 10/10),17:42,50.7,27.3,6.33,Optimal,OFF,OFF,3.08,0.229,19.9,Masa Pertumbuhan,Masa Pertumbuhan,411
+10,0,Masa Semai (Hari 10/10),18:16,50.5,26.9,6.34,Optimal,OFF,OFF,2.99,0.248,20.0,Masa Pertumbuhan,Masa Pertumbuhan,412
+10,0,Masa Semai (Hari 10/10),18:50,50.3,26.2,6.35,Optimal,OFF,OFF,3.1,0.229,19.8,Masa Pertumbuhan,Masa Pertumbuhan,413
+10,0,Masa Semai (Hari 10/10),19:25,50.1,26.0,6.36,Optimal,OFF,OFF,2.89,0.223,19.8,Masa Pertumbuhan,Masa Pertumbuhan,414
+10,0,Masa Semai (Hari 10/10),19:59,55.3,25.7,6.37,Optimal,ON,OFF,3.14,0.229,20.0,Masa Pertumbuhan,Masa Pertumbuhan,415
+10,0,Masa Semai (Hari 10/10),20:33,60.3,25.3,6.38,Optimal,ON,OFF,3.0,0.23,19.9,Masa Pertumbuhan,Masa Pertumbuhan,416
+10,0,Masa Semai (Hari 10/10),21:07,60.1,24.6,6.39,Optimal,OFF,OFF,3.15,0.215,20.0,Masa Pertumbuhan,Masa Pertumbuhan,417
+10,0,Masa Semai (Hari 10/10),21:41,59.9,24.1,6.4,Optimal,OFF,OFF,3.06,0.245,20.1,Masa Pertumbuhan,Masa Pertumbuhan,418
+10,0,Masa Semai (Hari 10/10),22:16,59.7,23.6,6.41,Optimal,OFF,OFF,3.26,0.213,19.9,Masa Pertumbuhan,Masa Pertumbuhan,419
+10,0,Masa Semai (Hari 10/10),22:50,59.5,23.9,6.42,Optimal,OFF,OFF,3.14,0.205,20.2,Masa Pertumbuhan,Masa Pertumbuhan,420
+10,0,Masa Semai (Hari 10/10),23:24,59.3,23.3,6.43,Optimal,OFF,OFF,3.11,0.219,20.2,Masa Pertumbuhan,Masa Pertumbuhan,421
+10,0,Masa Semai (Hari 10/10),23:58,59.1,22.7,6.44,Optimal,OFF,OFF,3.16,0.233,20.2,Masa Pertumbuhan,Masa Pertumbuhan,422
+11,1,Masa Pertumbuhan,00:32,58.9,22.7,6.45,Optimal,OFF,OFF,3.11,0.247,20.2,Masa Pertumbuhan,Masa Pertumbuhan,423
+11,1,Masa Pertumbuhan,01:07,58.7,22.9,6.46,Optimal,OFF,OFF,3.26,0.23,20.4,Masa Pertumbuhan,Masa Pertumbuhan,424
+11,1,Masa Pertumbuhan,01:41,58.5,22.5,6.47,Optimal,OFF,OFF,3.07,0.216,20.4,Masa Pertumbuhan,Masa Pertumbuhan,425
+11,1,Masa Pertumbuhan,02:15,58.3,22.3,6.48,Optimal,OFF,OFF,3.09,0.227,20.5,Masa Pertumbuhan,Masa Pertumbuhan,426
+11,1,Masa Pertumbuhan,02:49,58.1,22.8,6.49,Optimal,OFF,OFF,3.15,0.237,20.4,Masa Pertumbuhan,Masa Pertumbuhan,427
+11,1,Masa Pertumbuhan,03:23,57.9,22.3,6.24,Optimal,OFF,ON,3.09,0.226,20.5,Masa Pertumbuhan,Masa Pertumbuhan,428
+11,1,Masa Pertumbuhan,03:58,57.7,22.4,5.96,Optimal,OFF,ON,3.05,0.226,20.6,Masa Pertumbuhan,Masa Pertumbuhan,429
+11,1,Masa Pertumbuhan,04:32,57.5,23.3,5.97,Optimal,OFF,OFF,3.16,0.231,20.8,Masa Pertumbuhan,Masa Pertumbuhan,430
+11,1,Masa Pertumbuhan,05:06,57.3,23.6,5.98,Optimal,OFF,OFF,3.27,0.231,20.6,Masa Pertumbuhan,Masa Pertumbuhan,431
+11,1,Masa Pertumbuhan,05:40,57.1,24.1,5.99,Optimal,OFF,OFF,3.12,0.23,20.8,Masa Pertumbuhan,Masa Pertumbuhan,432
+11,1,Masa Pertumbuhan,06:14,56.9,24.3,6.0,Optimal,OFF,OFF,3.25,0.23,20.9,Masa Pertumbuhan,Masa Pertumbuhan,433
+11,1,Masa Pertumbuhan,06:49,56.7,24.4,6.01,Optimal,OFF,OFF,3.15,0.222,20.8,Masa Pertumbuhan,Masa Pertumbuhan,434
+11,1,Masa Pertumbuhan,07:23,56.5,24.9,6.02,Optimal,OFF,OFF,3.06,0.229,21.0,Masa Pertumbuhan,Masa Pertumbuhan,435
+11,1,Masa Pertumbuhan,07:57,56.3,25.4,6.03,Optimal,OFF,OFF,3.26,0.223,21.0,Masa Pertumbuhan,Masa Pertumbuhan,436
+11,1,Masa Pertumbuhan,08:31,56.1,25.8,6.04,Optimal,OFF,OFF,3.23,0.219,20.9,Masa Pertumbuhan,Masa Pertumbuhan,437
+11,1,Masa Pertumbuhan,09:05,55.9,26.6,6.05,Optimal,OFF,OFF,3.08,0.236,20.9,Masa Pertumbuhan,Masa Pertumbuhan,438
+11,1,Masa Pertumbuhan,09:40,55.7,27.0,6.06,Optimal,OFF,OFF,3.24,0.231,21.0,Masa Pertumbuhan,Masa Pertumbuhan,439
+11,1,Masa Pertumbuhan,10:14,55.3,27.1,6.08,Optimal,OFF,OFF,3.08,0.23,21.1,Masa Pertumbuhan,Masa Pertumbuhan,440
+11,1,Masa Pertumbuhan,10:48,54.9,27.8,6.1,Optimal,OFF,OFF,3.27,0.232,21.2,Masa Pertumbuhan,Masa Pertumbuhan,441
+11,1,Masa Pertumbuhan,11:22,54.5,28.1,6.12,Optimal,OFF,OFF,3.26,0.222,21.2,Masa Pertumbuhan,Masa Pertumbuhan,442
+11,1,Masa Pertumbuhan,11:56,54.1,28.3,6.14,Optimal,OFF,OFF,3.33,0.239,21.1,Masa Pertumbuhan,Masa Pertumbuhan,443
+11,1,Masa Pertumbuhan,12:31,53.7,28.6,6.16,Optimal,OFF,OFF,3.31,0.246,21.5,Masa Pertumbuhan,Masa Pertumbuhan,444
+11,1,Masa Pertumbuhan,13:05,53.3,28.7,6.18,Optimal,OFF,OFF,3.23,0.228,21.6,Masa Pertumbuhan,Masa Pertumbuhan,445
+11,1,Masa Pertumbuhan,13:39,52.9,28.5,6.2,Optimal,OFF,OFF,3.13,0.233,21.2,Masa Pertumbuhan,Masa Pertumbuhan,446
+11,1,Masa Pertumbuhan,14:13,52.5,28.8,6.22,Optimal,OFF,OFF,3.25,0.246,21.4,Masa Pertumbuhan,Masa Pertumbuhan,447
+11,1,Masa Pertumbuhan,14:47,52.1,28.4,6.24,Optimal,OFF,OFF,3.25,0.239,21.7,Masa Pertumbuhan,Masa Pertumbuhan,448
+11,1,Masa Pertumbuhan,15:22,51.7,28.3,6.26,Optimal,OFF,OFF,3.39,0.236,21.5,Masa Pertumbuhan,Masa Pertumbuhan,449
+11,1,Masa Pertumbuhan,15:56,51.3,28.7,6.28,Optimal,OFF,OFF,3.29,0.244,21.7,Masa Pertumbuhan,Masa Pertumbuhan,450
+11,1,Masa Pertumbuhan,16:30,51.1,28.2,6.29,Optimal,OFF,OFF,3.31,0.211,21.6,Masa Pertumbuhan,Masa Pertumbuhan,451
+11,1,Masa Pertumbuhan,17:04,50.9,27.8,6.3,Optimal,OFF,OFF,3.25,0.246,21.9,Masa Pertumbuhan,Masa Pertumbuhan,452
+11,1,Masa Pertumbuhan,17:38,50.7,27.3,6.31,Optimal,OFF,OFF,3.24,0.233,21.7,Masa Pertumbuhan,Masa Pertumbuhan,453
+11,1,Masa Pertumbuhan,18:13,50.5,26.8,6.32,Optimal,OFF,OFF,3.22,0.239,21.8,Masa Pertumbuhan,Masa Pertumbuhan,454
+11,1,Masa Pertumbuhan,18:47,50.3,26.6,6.33,Optimal,OFF,OFF,3.32,0.228,21.9,Masa Pertumbuhan,Masa Pertumbuhan,455
+11,1,Masa Pertumbuhan,19:21,50.1,26.1,6.34,Optimal,OFF,OFF,3.17,0.228,21.9,Masa Pertumbuhan,Masa Pertumbuhan,456
+11,1,Masa Pertumbuhan,19:55,55.3,25.6,6.35,Optimal,ON,OFF,3.37,0.227,21.8,Masa Pertumbuhan,Masa Pertumbuhan,457
+11,1,Masa Pertumbuhan,20:29,60.4,25.0,6.36,Optimal,ON,OFF,3.2,0.229,22.1,Masa Pertumbuhan,Masa Pertumbuhan,458
+11,1,Masa Pertumbuhan,21:04,60.2,24.9,6.37,Optimal,OFF,OFF,3.24,0.233,22.0,Masa Pertumbuhan,Masa Pertumbuhan,459
+11,1,Masa Pertumbuhan,21:38,60.0,24.4,6.38,Optimal,OFF,OFF,3.34,0.235,22.5,Masa Pertumbuhan,Masa Pertumbuhan,460
+11,1,Masa Pertumbuhan,22:12,59.8,24.0,6.39,Optimal,OFF,OFF,3.18,0.233,22.1,Masa Pertumbuhan,Masa Pertumbuhan,461
+11,1,Masa Pertumbuhan,22:46,59.6,23.7,6.4,Optimal,OFF,OFF,3.28,0.247,22.2,Masa Pertumbuhan,Masa Pertumbuhan,462
+11,1,Masa Pertumbuhan,23:20,59.4,23.6,6.41,Optimal,OFF,OFF,3.36,0.237,22.1,Masa Pertumbuhan,Masa Pertumbuhan,463
+11,1,Masa Pertumbuhan,23:55,59.2,22.9,6.42,Optimal,OFF,OFF,3.23,0.233,22.5,Masa Pertumbuhan,Masa Pertumbuhan,464
+12,2,Masa Pertumbuhan,00:29,59.0,23.0,6.43,Optimal,OFF,OFF,3.32,0.22,22.3,Masa Pertumbuhan,Masa Pertumbuhan,465
+12,2,Masa Pertumbuhan,01:03,58.8,22.9,6.44,Optimal,OFF,OFF,3.33,0.249,22.6,Masa Pertumbuhan,Masa Pertumbuhan,466
+12,2,Masa Pertumbuhan,01:37,58.6,23.0,6.45,Optimal,OFF,OFF,3.24,0.246,22.4,Masa Pertumbuhan,Masa Pertumbuhan,467
+12,2,Masa Pertumbuhan,02:11,58.4,22.6,6.46,Optimal,OFF,OFF,3.3,0.23,22.5,Masa Pertumbuhan,Masa Pertumbuhan,468
+12,2,Masa Pertumbuhan,02:46,58.2,22.4,6.47,Optimal,OFF,OFF,3.39,0.244,22.5,Masa Pertumbuhan,Masa Pertumbuhan,469
+12,2,Masa Pertumbuhan,03:20,58.0,22.5,6.48,Optimal,OFF,OFF,3.39,0.231,22.7,Masa Pertumbuhan,Masa Pertumbuhan,470
+12,2,Masa Pertumbuhan,03:54,57.8,22.6,6.49,Optimal,OFF,OFF,3.36,0.228,22.6,Masa Pertumbuhan,Masa Pertumbuhan,471
+12,2,Masa Pertumbuhan,04:28,57.6,23.2,6.22,Optimal,OFF,ON,3.22,0.231,22.8,Masa Pertumbuhan,Masa Pertumbuhan,472
+12,2,Masa Pertumbuhan,05:02,57.4,23.2,5.95,Optimal,OFF,ON,3.38,0.218,22.6,Masa Pertumbuhan,Masa Pertumbuhan,473
+12,2,Masa Pertumbuhan,05:37,57.2,23.7,5.96,Optimal,OFF,OFF,3.36,0.231,23.0,Masa Pertumbuhan,Masa Pertumbuhan,474
+12,2,Masa Pertumbuhan,06:11,57.0,24.1,5.97,Optimal,OFF,OFF,3.23,0.242,22.9,Masa Pertumbuhan,Masa Pertumbuhan,475
+12,2,Masa Pertumbuhan,06:45,56.7,24.7,5.98,Optimal,OFF,OFF,3.55,0.234,23.0,Masa Pertumbuhan,Masa Pertumbuhan,476
+12,2,Masa Pertumbuhan,07:19,56.5,25.0,5.99,Optimal,OFF,OFF,3.44,0.224,23.1,Masa Pertumbuhan,Masa Pertumbuhan,477
+12,2,Masa Pertumbuhan,07:53,56.3,25.4,6.0,Optimal,OFF,OFF,3.52,0.232,23.1,Masa Pertumbuhan,Masa Pertumbuhan,478
+12,2,Masa Pertumbuhan,08:28,56.1,25.8,6.01,Optimal,OFF,OFF,3.58,0.235,23.2,Masa Pertumbuhan,Masa Pertumbuhan,479
+12,2,Masa Pertumbuhan,09:02,55.9,26.4,6.02,Optimal,OFF,OFF,3.49,0.235,23.2,Masa Pertumbuhan,Masa Pertumbuhan,480
+12,2,Masa Pertumbuhan,09:36,55.7,26.9,6.03,Optimal,OFF,OFF,3.46,0.25,23.4,Masa Pertumbuhan,Masa Pertumbuhan,481
+12,2,Masa Pertumbuhan,10:10,55.3,27.5,6.05,Optimal,OFF,OFF,3.52,0.244,23.5,Masa Pertumbuhan,Masa Pertumbuhan,482
+12,2,Masa Pertumbuhan,10:44,54.9,27.5,6.07,Optimal,OFF,OFF,3.42,0.245,23.3,Masa Pertumbuhan,Masa Pertumbuhan,483
+12,2,Masa Pertumbuhan,11:19,54.5,28.1,6.09,Optimal,OFF,OFF,3.37,0.238,23.0,Masa Pertumbuhan,Masa Pertumbuhan,484
+12,2,Masa Pertumbuhan,11:53,54.1,28.2,6.11,Optimal,OFF,OFF,3.53,0.241,23.6,Masa Pertumbuhan,Masa Pertumbuhan,485
+12,2,Masa Pertumbuhan,12:27,53.7,28.2,6.13,Optimal,OFF,OFF,3.45,0.247,23.4,Masa Pertumbuhan,Masa Pertumbuhan,486
+12,2,Masa Pertumbuhan,13:01,53.3,28.4,6.15,Optimal,OFF,OFF,3.39,0.248,23.5,Masa Pertumbuhan,Masa Pertumbuhan,487
+12,2,Masa Pertumbuhan,13:35,52.9,28.8,6.17,Optimal,OFF,OFF,3.5,0.223,23.6,Masa Pertumbuhan,Masa Pertumbuhan,488
+12,2,Masa Pertumbuhan,14:10,52.5,28.4,6.19,Optimal,OFF,OFF,3.5,0.249,23.6,Masa Pertumbuhan,Masa Pertumbuhan,489
+12,2,Masa Pertumbuhan,14:44,52.1,28.8,6.21,Optimal,OFF,OFF,3.6,0.245,23.8,Masa Pertumbuhan,Masa Pertumbuhan,490
+12,2,Masa Pertumbuhan,15:18,51.7,28.2,6.23,Optimal,OFF,OFF,3.51,0.23,24.1,Masa Pertumbuhan,Masa Pertumbuhan,491
+12,2,Masa Pertumbuhan,15:52,51.3,28.7,6.25,Optimal,OFF,OFF,3.49,0.231,23.9,Masa Pertumbuhan,Masa Pertumbuhan,492
+12,2,Masa Pertumbuhan,16:26,51.1,28.1,6.26,Optimal,OFF,OFF,3.5,0.224,23.8,Masa Pertumbuhan,Masa Pertumbuhan,493
+12,2,Masa Pertumbuhan,17:01,50.9,27.7,6.27,Optimal,OFF,OFF,3.41,0.243,23.8,Masa Pertumbuhan,Masa Pertumbuhan,494
+12,2,Masa Pertumbuhan,17:35,50.7,27.7,6.28,Optimal,OFF,OFF,3.63,0.229,23.8,Masa Pertumbuhan,Masa Pertumbuhan,495
+12,2,Masa Pertumbuhan,18:09,50.5,26.9,6.29,Optimal,OFF,OFF,3.31,0.236,24.1,Masa Pertumbuhan,Masa Pertumbuhan,496
+12,2,Masa Pertumbuhan,18:43,50.3,26.9,6.3,Optimal,OFF,OFF,3.63,0.225,24.1,Masa Pertumbuhan,Masa Pertumbuhan,497
+12,2,Masa Pertumbuhan,19:17,50.1,26.2,6.31,Optimal,OFF,OFF,3.55,0.22,24.1,Masa Pertumbuhan,Masa Pertumbuhan,498
+12,2,Masa Pertumbuhan,19:52,55.3,25.8,6.32,Optimal,ON,OFF,3.52,0.242,24.1,Masa Pertumbuhan,Masa Pertumbuhan,499
+12,2,Masa Pertumbuhan,20:26,60.5,25.2,6.33,Optimal,ON,OFF,3.58,0.246,24.0,Masa Pertumbuhan,Masa Pertumbuhan,500
+12,2,Masa Pertumbuhan,21:00,60.3,25.1,6.34,Optimal,OFF,OFF,3.66,0.23,24.3,Masa Pertumbuhan,Masa Pertumbuhan,501
+12,2,Masa Pertumbuhan,21:34,60.1,24.3,6.35,Optimal,OFF,OFF,3.5,0.237,24.4,Masa Pertumbuhan,Masa Pertumbuhan,502
+12,2,Masa Pertumbuhan,22:08,59.9,23.7,6.36,Optimal,OFF,OFF,3.55,0.24,24.4,Masa Pertumbuhan,Masa Pertumbuhan,503
+12,2,Masa Pertumbuhan,22:43,59.7,23.2,6.37,Optimal,OFF,OFF,3.58,0.243,24.6,Masa Pertumbuhan,Masa Pertumbuhan,504
+12,2,Masa Pertumbuhan,23:17,59.5,23.0,6.38,Optimal,OFF,OFF,3.72,0.236,24.8,Masa Pertumbuhan,Masa Pertumbuhan,505
+12,2,Masa Pertumbuhan,23:51,59.3,23.1,6.39,Optimal,OFF,OFF,3.58,0.251,24.6,Masa Pertumbuhan,Masa Pertumbuhan,506
+13,3,Masa Pertumbuhan,00:25,59.1,22.3,6.4,Optimal,OFF,OFF,3.63,0.242,24.8,Masa Pertumbuhan,Masa Pertumbuhan,507
+13,3,Masa Pertumbuhan,00:59,58.9,22.2,6.41,Optimal,OFF,OFF,3.67,0.241,24.8,Masa Pertumbuhan,Masa Pertumbuhan,508
+13,3,Masa Pertumbuhan,01:34,58.7,22.3,6.42,Optimal,OFF,OFF,3.66,0.241,24.9,Masa Pertumbuhan,Masa Pertumbuhan,509
+13,3,Masa Pertumbuhan,02:08,58.5,22.3,6.43,Optimal,OFF,OFF,3.71,0.237,24.9,Masa Pertumbuhan,Masa Pertumbuhan,510
+13,3,Masa Pertumbuhan,02:42,58.3,22.3,6.44,Optimal,OFF,OFF,3.48,0.234,24.9,Masa Pertumbuhan,Masa Pertumbuhan,511
+13,3,Masa Pertumbuhan,03:16,58.1,22.6,6.45,Optimal,OFF,OFF,3.65,0.241,24.9,Masa Pertumbuhan,Masa Pertumbuhan,512
+13,3,Masa Pertumbuhan,03:50,57.9,23.1,6.46,Optimal,OFF,OFF,3.59,0.247,25.0,Masa Pertumbuhan,Masa Pertumbuhan,513
+13,3,Masa Pertumbuhan,04:25,57.7,23.1,6.47,Optimal,OFF,OFF,3.75,0.244,25.0,Masa Pertumbuhan,Masa Pertumbuhan,514
+13,3,Masa Pertumbuhan,04:59,57.5,23.4,6.48,Optimal,OFF,OFF,3.77,0.244,25.2,Masa Pertumbuhan,Masa Pertumbuhan,515
+13,3,Masa Pertumbuhan,05:33,57.3,24.0,6.49,Optimal,OFF,OFF,3.64,0.251,25.0,Masa Pertumbuhan,Masa Pertumbuhan,516
+13,3,Masa Pertumbuhan,06:07,57.1,24.1,6.22,Optimal,OFF,ON,3.61,0.238,25.3,Masa Pertumbuhan,Masa Pertumbuhan,517
+13,3,Masa Pertumbuhan,06:41,56.9,24.4,6.0,Optimal,OFF,ON,3.64,0.236,25.1,Masa Pertumbuhan,Masa Pertumbuhan,518
+13,3,Masa Pertumbuhan,07:16,56.7,24.7,6.01,Optimal,OFF,OFF,3.7,0.24,25.4,Masa Pertumbuhan,Masa Pertumbuhan,519
+13,3,Masa Pertumbuhan,07:50,56.5,25.4,6.02,Optimal,OFF,OFF,3.55,0.241,25.5,Masa Pertumbuhan,Masa Pertumbuhan,520
+13,3,Masa Pertumbuhan,08:24,56.3,25.9,6.03,Optimal,OFF,OFF,3.74,0.234,25.6,Masa Pertumbuhan,Masa Pertumbuhan,521
+13,3,Masa Pertumbuhan,08:58,56.1,26.2,6.04,Optimal,OFF,OFF,3.66,0.253,25.6,Masa Pertumbuhan,Masa Pertumbuhan,522
+13,3,Masa Pertumbuhan,09:32,55.9,27.0,6.05,Optimal,OFF,OFF,3.68,0.239,25.8,Masa Pertumbuhan,Masa Pertumbuhan,523
+13,3,Masa Pertumbuhan,10:07,55.5,27.0,6.07,Optimal,OFF,OFF,3.86,0.242,25.8,Masa Pertumbuhan,Masa Pertumbuhan,524
+13,3,Masa Pertumbuhan,10:41,55.1,28.1,6.09,Optimal,OFF,OFF,3.57,0.251,25.5,Masa Pertumbuhan,Masa Pertumbuhan,525
+13,3,Masa Pertumbuhan,11:15,54.7,27.8,6.11,Optimal,OFF,OFF,3.76,0.248,25.9,Masa Pertumbuhan,Masa Pertumbuhan,526
+13,3,Masa Pertumbuhan,11:49,54.3,28.0,6.13,Optimal,OFF,OFF,3.8,0.253,25.9,Masa Pertumbuhan,Masa Pertumbuhan,527
+13,3,Masa Pertumbuhan,12:23,53.9,28.7,6.15,Optimal,OFF,OFF,3.86,0.252,26.1,Masa Pertumbuhan,Masa Pertumbuhan,528
+13,3,Masa Pertumbuhan,12:58,53.5,28.2,6.17,Optimal,OFF,OFF,3.8,0.238,26.1,Masa Pertumbuhan,Masa Pertumbuhan,529
+13,3,Masa Pertumbuhan,13:32,53.1,29.0,6.19,Optimal,OFF,OFF,3.67,0.24,26.2,Masa Pertumbuhan,Masa Pertumbuhan,530
+13,3,Masa Pertumbuhan,14:06,52.7,28.9,6.21,Optimal,OFF,OFF,3.6,0.238,26.3,Masa Pertumbuhan,Masa Pertumbuhan,531
+13,3,Masa Pertumbuhan,14:40,52.3,28.4,6.23,Optimal,OFF,OFF,3.67,0.249,26.3,Masa Pertumbuhan,Masa Pertumbuhan,532
+13,3,Masa Pertumbuhan,15:14,51.9,28.5,6.25,Optimal,OFF,OFF,3.86,0.246,26.3,Masa Pertumbuhan,Masa Pertumbuhan,533
+13,3,Masa Pertumbuhan,15:49,51.5,28.5,6.27,Optimal,OFF,OFF,3.63,0.252,26.3,Masa Pertumbuhan,Masa Pertumbuhan,534
+13,3,Masa Pertumbuhan,16:23,51.3,28.3,6.28,Optimal,OFF,OFF,3.8,0.241,26.2,Masa Pertumbuhan,Masa Pertumbuhan,535
+13,3,Masa Pertumbuhan,16:57,51.1,28.1,6.29,Optimal,OFF,OFF,3.8,0.241,26.5,Masa Pertumbuhan,Masa Pertumbuhan,536
+13,3,Masa Pertumbuhan,17:31,50.9,27.6,6.3,Optimal,OFF,OFF,3.77,0.25,26.5,Masa Pertumbuhan,Masa Pertumbuhan,537
+13,3,Masa Pertumbuhan,18:05,50.7,27.0,6.31,Optimal,OFF,OFF,3.86,0.241,26.7,Masa Pertumbuhan,Masa Pertumbuhan,538
+13,3,Masa Pertumbuhan,18:40,50.5,26.9,6.32,Optimal,OFF,OFF,3.86,0.242,26.6,Masa Pertumbuhan,Masa Pertumbuhan,539
+13,3,Masa Pertumbuhan,19:14,50.3,25.7,6.33,Optimal,OFF,OFF,3.94,0.246,26.6,Masa Pertumbuhan,Masa Pertumbuhan,540
+13,3,Masa Pertumbuhan,19:48,50.1,25.6,6.34,Optimal,OFF,OFF,3.63,0.259,26.7,Masa Pertumbuhan,Masa Pertumbuhan,541
+13,3,Masa Pertumbuhan,20:22,55.6,25.0,6.35,Optimal,ON,OFF,3.74,0.258,26.8,Masa Pertumbuhan,Masa Pertumbuhan,542
+13,3,Masa Pertumbuhan,20:56,60.6,24.6,6.36,Optimal,ON,OFF,3.93,0.254,26.9,Masa Pertumbuhan,Masa Pertumbuhan,543
+13,3,Masa Pertumbuhan,21:31,60.4,24.8,6.37,Optimal,OFF,OFF,3.88,0.266,26.8,Masa Pertumbuhan,Masa Pertumbuhan,544
+13,3,Masa Pertumbuhan,22:05,60.2,23.9,6.38,Optimal,OFF,OFF,3.78,0.259,27.2,Masa Pertumbuhan,Masa Pertumbuhan,545
+13,3,Masa Pertumbuhan,22:39,60.0,23.7,6.39,Optimal,OFF,OFF,3.88,0.259,27.1,Masa Pertumbuhan,Masa Pertumbuhan,546
+13,3,Masa Pertumbuhan,23:13,59.8,23.3,6.4,Optimal,OFF,OFF,3.93,0.257,26.9,Masa Pertumbuhan,Masa Pertumbuhan,547
+13,3,Masa Pertumbuhan,23:47,59.6,23.4,6.41,Optimal,OFF,OFF,3.77,0.239,27.1,Masa Pertumbuhan,Masa Pertumbuhan,548
+14,4,Masa Pertumbuhan,00:22,59.4,22.9,6.42,Optimal,OFF,OFF,3.86,0.242,27.3,Masa Pertumbuhan,Masa Pertumbuhan,549
+14,4,Masa Pertumbuhan,00:56,59.2,22.4,6.43,Optimal,OFF,OFF,4.02,0.256,27.2,Masa Pertumbuhan,Masa Pertumbuhan,550
+14,4,Masa Pertumbuhan,01:30,59.0,22.4,6.44,Optimal,OFF,OFF,3.9,0.246,27.3,Masa Pertumbuhan,Masa Pertumbuhan,551
+14,4,Masa Pertumbuhan,02:04,58.8,22.5,6.45,Optimal,OFF,OFF,3.82,0.242,27.2,Masa Pertumbuhan,Masa Pertumbuhan,552
+14,4,Masa Pertumbuhan,02:38,58.6,22.1,6.46,Optimal,OFF,OFF,4.07,0.247,27.5,Masa Pertumbuhan,Masa Pertumbuhan,553
+14,4,Masa Pertumbuhan,03:13,58.4,22.7,6.47,Optimal,OFF,OFF,3.82,0.263,27.7,Masa Pertumbuhan,Masa Pertumbuhan,554
+14,4,Masa Pertumbuhan,03:47,58.2,22.5,6.48,Optimal,OFF,OFF,3.85,0.256,27.5,Masa Pertumbuhan,Masa Pertumbuhan,555
+14,4,Masa Pertumbuhan,04:21,58.0,23.5,6.49,Optimal,OFF,OFF,4.01,0.261,27.6,Masa Pertumbuhan,Masa Pertumbuhan,556
+14,4,Masa Pertumbuhan,04:55,57.8,23.2,6.22,Optimal,OFF,ON,3.81,0.246,27.7,Masa Pertumbuhan,Masa Pertumbuhan,557
+14,4,Masa Pertumbuhan,05:29,57.6,23.7,5.94,Optimal,OFF,ON,4.06,0.271,27.7,Masa Pertumbuhan,Masa Pertumbuhan,558
+14,4,Masa Pertumbuhan,06:04,57.4,24.2,5.95,Optimal,OFF,OFF,3.94,0.256,27.5,Masa Pertumbuhan,Masa Pertumbuhan,559
+14,4,Masa Pertumbuhan,06:38,57.2,24.7,5.96,Optimal,OFF,OFF,4.12,0.248,27.8,Masa Pertumbuhan,Masa Pertumbuhan,560
+14,4,Masa Pertumbuhan,07:12,57.0,25.4,5.97,Optimal,OFF,OFF,3.95,0.26,28.0,Masa Pertumbuhan,Masa Pertumbuhan,561
+14,4,Masa Pertumbuhan,07:46,56.8,25.1,5.98,Optimal,OFF,OFF,3.97,0.257,28.1,Masa Pertumbuhan,Masa Pertumbuhan,562
+14,4,Masa Pertumbuhan,08:20,56.6,25.5,5.99,Optimal,OFF,OFF,4.09,0.257,28.2,Masa Pertumbuhan,Masa Pertumbuhan,563
+14,4,Masa Pertumbuhan,08:55,56.4,26.4,6.0,Optimal,OFF,OFF,3.98,0.272,28.2,Masa Pertumbuhan,Masa Pertumbuhan,564
+14,4,Masa Pertumbuhan,09:29,56.2,26.9,6.01,Optimal,OFF,OFF,4.02,0.255,28.1,Masa Pertumbuhan,Masa Pertumbuhan,565
+14,4,Masa Pertumbuhan,10:03,55.8,27.2,6.03,Optimal,OFF,OFF,3.91,0.253,28.2,Masa Pertumbuhan,Masa Pertumbuhan,566
+14,4,Masa Pertumbuhan,10:37,55.4,27.5,6.05,Optimal,OFF,OFF,3.91,0.253,28.3,Masa Pertumbuhan,Masa Pertumbuhan,567
+14,4,Masa Pertumbuhan,11:11,55.0,27.3,6.07,Optimal,OFF,OFF,3.99,0.255,28.3,Masa Pertumbuhan,Masa Pertumbuhan,568
+14,4,Masa Pertumbuhan,11:46,54.6,28.6,6.09,Optimal,OFF,OFF,4.11,0.256,28.3,Masa Pertumbuhan,Masa Pertumbuhan,569
+14,4,Masa Pertumbuhan,12:20,54.2,28.3,6.11,Optimal,OFF,OFF,4.01,0.254,28.5,Masa Pertumbuhan,Masa Pertumbuhan,570
+14,4,Masa Pertumbuhan,12:54,53.8,28.6,6.13,Optimal,OFF,OFF,3.94,0.263,28.3,Masa Pertumbuhan,Masa Pertumbuhan,571
+14,4,Masa Pertumbuhan,13:28,53.4,28.9,6.15,Optimal,OFF,OFF,3.84,0.253,28.6,Masa Pertumbuhan,Masa Pertumbuhan,572
+14,4,Masa Pertumbuhan,14:02,53.0,28.5,6.17,Optimal,OFF,OFF,4.11,0.248,28.5,Masa Pertumbuhan,Masa Pertumbuhan,573
+14,4,Masa Pertumbuhan,14:37,52.6,28.6,6.19,Optimal,OFF,OFF,4.02,0.26,29.0,Masa Pertumbuhan,Masa Pertumbuhan,574
+14,4,Masa Pertumbuhan,15:11,52.2,28.7,6.21,Optimal,OFF,OFF,4.04,0.266,28.8,Masa Pertumbuhan,Masa Pertumbuhan,575
+14,4,Masa Pertumbuhan,15:45,51.8,28.4,6.23,Optimal,OFF,OFF,3.96,0.259,28.9,Masa Pertumbuhan,Masa Pertumbuhan,576
+14,4,Masa Pertumbuhan,16:19,51.6,28.3,6.24,Optimal,OFF,OFF,4.01,0.27,28.8,Masa Pertumbuhan,Masa Pertumbuhan,577
+14,4,Masa Pertumbuhan,16:53,51.4,27.9,6.25,Optimal,OFF,OFF,4.12,0.267,28.8,Masa Pertumbuhan,Masa Pertumbuhan,578
+14,4,Masa Pertumbuhan,17:28,51.2,27.6,6.26,Optimal,OFF,OFF,4.23,0.252,29.0,Masa Pertumbuhan,Masa Pertumbuhan,579
+14,4,Masa Pertumbuhan,18:02,51.0,27.1,6.27,Optimal,OFF,OFF,4.02,0.269,29.4,Masa Pertumbuhan,Masa Pertumbuhan,580
+14,4,Masa Pertumbuhan,18:36,50.8,26.7,6.29,Optimal,OFF,OFF,4.24,0.263,29.1,Masa Pertumbuhan,Masa Pertumbuhan,581
+14,4,Masa Pertumbuhan,19:10,50.6,26.3,6.3,Optimal,OFF,OFF,4.23,0.265,29.2,Masa Pertumbuhan,Masa Pertumbuhan,582
+14,4,Masa Pertumbuhan,19:44,50.4,26.1,6.31,Optimal,OFF,OFF,4.24,0.249,29.4,Masa Pertumbuhan,Masa Pertumbuhan,583
+14,4,Masa Pertumbuhan,20:19,50.2,25.2,6.32,Optimal,OFF,OFF,4.33,0.243,29.4,Masa Pertumbuhan,Masa Pertumbuhan,584
+14,4,Masa Pertumbuhan,20:53,55.4,25.0,6.33,Optimal,ON,OFF,4.16,0.252,29.2,Masa Pertumbuhan,Masa Pertumbuhan,585
+14,4,Masa Pertumbuhan,21:27,60.6,24.7,6.34,Optimal,ON,OFF,4.23,0.26,29.7,Masa Pertumbuhan,Masa Pertumbuhan,586
+14,4,Masa Pertumbuhan,22:01,60.4,24.0,6.35,Optimal,OFF,OFF,4.17,0.249,29.7,Masa Pertumbuhan,Masa Pertumbuhan,587
+14,4,Masa Pertumbuhan,22:35,60.2,23.5,6.36,Optimal,OFF,OFF,4.08,0.276,29.9,Masa Pertumbuhan,Masa Pertumbuhan,588
+14,4,Masa Pertumbuhan,23:10,60.0,23.7,6.37,Optimal,OFF,OFF,4.07,0.254,29.7,Masa Pertumbuhan,Masa Pertumbuhan,589
+14,4,Masa Pertumbuhan,23:44,59.8,23.3,6.38,Optimal,OFF,OFF,4.23,0.278,29.7,Masa Pertumbuhan,Masa Pertumbuhan,590
+15,5,Masa Pertumbuhan,00:18,59.6,23.1,6.39,Optimal,OFF,OFF,4.27,0.262,29.9,Masa Pertumbuhan,Masa Pertumbuhan,591
+15,5,Masa Pertumbuhan,00:52,59.4,22.5,6.41,Optimal,OFF,OFF,4.19,0.266,29.9,Masa Pertumbuhan,Masa Pertumbuhan,592
+15,5,Masa Pertumbuhan,01:26,59.2,22.4,6.42,Optimal,OFF,OFF,4.17,0.26,30.1,Masa Pertumbuhan,Masa Pertumbuhan,593
+15,5,Masa Pertumbuhan,02:01,59.0,22.5,6.43,Optimal,OFF,OFF,4.27,0.252,30.1,Masa Pertumbuhan,Masa Pertumbuhan,594
+15,5,Masa Pertumbuhan,02:35,58.8,22.8,6.44,Optimal,OFF,OFF,4.24,0.245,30.2,Masa Pertumbuhan,Masa Pertumbuhan,595
+15,5,Masa Pertumbuhan,03:09,58.6,23.1,6.45,Optimal,OFF,OFF,4.28,0.248,30.2,Masa Pertumbuhan,Masa Pertumbuhan,596
+15,5,Masa Pertumbuhan,03:43,58.4,22.9,6.46,Optimal,OFF,OFF,4.29,0.264,30.3,Masa Pertumbuhan,Masa Pertumbuhan,597
+15,5,Masa Pertumbuhan,04:17,58.2,23.0,6.47,Optimal,OFF,OFF,4.28,0.257,30.4,Masa Pertumbuhan,Masa Pertumbuhan,598
+15,5,Masa Pertumbuhan,04:52,58.0,23.1,6.48,Optimal,OFF,OFF,4.16,0.264,30.5,Masa Pertumbuhan,Masa Pertumbuhan,599
+15,5,Masa Pertumbuhan,05:26,57.8,23.8,6.49,Optimal,OFF,OFF,4.3,0.265,30.4,Masa Pertumbuhan,Masa Pertumbuhan,600
+15,5,Masa Pertumbuhan,05:59,57.6,24.1,6.25,Optimal,OFF,ON,4.27,0.28,30.5,Masa Pertumbuhan,Masa Pertumbuhan,601
+15,5,Masa Pertumbuhan,06:34,57.4,24.3,5.97,Optimal,OFF,ON,4.17,0.268,30.7,Masa Pertumbuhan,Masa Pertumbuhan,602
+15,5,Masa Pertumbuhan,07:08,57.2,24.9,5.98,Optimal,OFF,OFF,4.35,0.253,30.8,Masa Pertumbuhan,Masa Pertumbuhan,603
+15,5,Masa Pertumbuhan,07:43,57.0,25.4,5.99,Optimal,OFF,OFF,4.27,0.272,30.8,Masa Pertumbuhan,Masa Pertumbuhan,604
+15,5,Masa Pertumbuhan,08:17,56.8,25.6,6.0,Optimal,OFF,OFF,4.39,0.268,30.8,Masa Pertumbuhan,Masa Pertumbuhan,605
+15,5,Masa Pertumbuhan,08:51,56.6,26.8,6.01,Optimal,OFF,OFF,4.29,0.267,31.0,Masa Pertumbuhan,Masa Pertumbuhan,606
+15,5,Masa Pertumbuhan,09:25,56.4,27.0,6.02,Optimal,OFF,OFF,4.28,0.259,31.0,Masa Pertumbuhan,Masa Pertumbuhan,607
+15,5,Masa Pertumbuhan,09:59,56.2,27.3,6.03,Optimal,OFF,OFF,4.43,0.256,31.0,Masa Pertumbuhan,Masa Pertumbuhan,608
+15,5,Masa Pertumbuhan,10:34,55.8,27.5,6.05,Optimal,OFF,OFF,4.43,0.267,31.1,Masa Pertumbuhan,Masa Pertumbuhan,609
+15,5,Masa Pertumbuhan,11:08,55.4,27.5,6.07,Optimal,OFF,OFF,4.16,0.272,31.2,Masa Pertumbuhan,Masa Pertumbuhan,610
+15,5,Masa Pertumbuhan,11:42,55.0,28.9,6.09,Optimal,OFF,OFF,4.33,0.272,31.5,Masa Pertumbuhan,Masa Pertumbuhan,611
+15,5,Masa Pertumbuhan,12:16,54.6,28.0,6.11,Optimal,OFF,OFF,4.39,0.268,31.5,Masa Pertumbuhan,Masa Pertumbuhan,612
+15,5,Masa Pertumbuhan,12:50,54.2,28.3,6.13,Optimal,OFF,OFF,4.29,0.248,31.4,Masa Pertumbuhan,Masa Pertumbuhan,613
+15,5,Masa Pertumbuhan,13:25,53.8,28.8,6.15,Optimal,OFF,OFF,4.35,0.262,31.3,Masa Pertumbuhan,Masa Pertumbuhan,614
+15,5,Masa Pertumbuhan,13:59,53.4,28.5,6.17,Optimal,OFF,OFF,4.38,0.257,31.5,Masa Pertumbuhan,Masa Pertumbuhan,615
+15,5,Masa Pertumbuhan,14:33,53.0,28.2,6.19,Optimal,OFF,OFF,4.26,0.261,31.7,Masa Pertumbuhan,Masa Pertumbuhan,616
+15,5,Masa Pertumbuhan,15:07,52.6,28.8,6.21,Optimal,OFF,OFF,4.23,0.266,31.9,Masa Pertumbuhan,Masa Pertumbuhan,617
+15,5,Masa Pertumbuhan,15:41,52.2,28.5,6.23,Optimal,OFF,OFF,4.39,0.259,31.9,Masa Pertumbuhan,Masa Pertumbuhan,618
+15,5,Masa Pertumbuhan,16:16,52.0,28.2,6.24,Optimal,OFF,OFF,4.51,0.271,31.8,Masa Pertumbuhan,Masa Pertumbuhan,619
+15,5,Masa Pertumbuhan,16:50,51.8,28.1,6.25,Optimal,OFF,OFF,4.35,0.252,32.0,Masa Pertumbuhan,Masa Pertumbuhan,620
+15,5,Masa Pertumbuhan,17:24,51.6,27.1,6.26,Optimal,OFF,OFF,4.41,0.265,31.9,Masa Pertumbuhan,Masa Pertumbuhan,621
+15,5,Masa Pertumbuhan,17:58,51.4,26.9,6.27,Optimal,OFF,OFF,4.38,0.269,31.9,Masa Pertumbuhan,Masa Pertumbuhan,622
+15,5,Masa Pertumbuhan,18:32,51.2,26.8,6.28,Optimal,OFF,OFF,4.4,0.269,32.1,Masa Pertumbuhan,Masa Pertumbuhan,623
+15,5,Masa Pertumbuhan,19:07,51.0,26.3,6.29,Optimal,OFF,OFF,4.46,0.259,32.1,Masa Pertumbuhan,Masa Pertumbuhan,624
+15,5,Masa Pertumbuhan,19:41,50.8,25.6,6.3,Optimal,OFF,OFF,4.46,0.26,32.3,Masa Pertumbuhan,Masa Pertumbuhan,625
+15,5,Masa Pertumbuhan,20:15,50.6,25.4,6.31,Optimal,OFF,OFF,4.52,0.26,32.4,Masa Pertumbuhan,Masa Pertumbuhan,626
+15,5,Masa Pertumbuhan,20:49,50.4,24.8,6.32,Optimal,OFF,OFF,4.32,0.265,32.4,Masa Pertumbuhan,Masa Pertumbuhan,627
+15,5,Masa Pertumbuhan,21:23,50.2,24.4,6.33,Optimal,OFF,OFF,4.49,0.268,32.5,Masa Pertumbuhan,Masa Pertumbuhan,628
+15,5,Masa Pertumbuhan,21:58,55.2,23.9,6.34,Optimal,ON,OFF,4.57,0.272,32.5,Masa Pertumbuhan,Masa Pertumbuhan,629
+15,5,Masa Pertumbuhan,22:32,60.1,23.6,6.35,Optimal,ON,OFF,4.46,0.278,32.7,Masa Pertumbuhan,Masa Pertumbuhan,630
+15,5,Masa Pertumbuhan,23:06,59.9,23.1,6.36,Optimal,OFF,OFF,4.44,0.277,32.5,Masa Pertumbuhan,Masa Pertumbuhan,631
+15,5,Masa Pertumbuhan,23:40,59.7,23.4,6.37,Optimal,OFF,OFF,4.47,0.268,32.6,Masa Pertumbuhan,Masa Pertumbuhan,632
+16,6,Masa Pertumbuhan,00:14,59.5,22.7,6.38,Optimal,OFF,OFF,4.42,0.266,32.8,Masa Pertumbuhan,Masa Pertumbuhan,633
+16,6,Masa Pertumbuhan,00:49,59.3,22.3,6.39,Optimal,OFF,OFF,4.5,0.266,32.8,Masa Pertumbuhan,Masa Pertumbuhan,634
+16,6,Masa Pertumbuhan,01:23,59.1,22.5,6.4,Optimal,OFF,OFF,4.47,0.272,33.2,Masa Pertumbuhan,Masa Pertumbuhan,635
+16,6,Masa Pertumbuhan,01:57,58.9,22.5,6.41,Optimal,OFF,OFF,4.55,0.261,32.9,Masa Pertumbuhan,Masa Pertumbuhan,636
+16,6,Masa Pertumbuhan,02:31,58.7,22.4,6.42,Optimal,OFF,OFF,4.56,0.258,33.1,Masa Pertumbuhan,Masa Pertumbuhan,637
+16,6,Masa Pertumbuhan,03:05,58.5,22.7,6.43,Optimal,OFF,OFF,4.48,0.27,33.3,Masa Pertumbuhan,Masa Pertumbuhan,638
+16,6,Masa Pertumbuhan,03:40,58.3,22.3,6.44,Optimal,OFF,OFF,4.63,0.276,33.3,Masa Pertumbuhan,Masa Pertumbuhan,639
+16,6,Masa Pertumbuhan,04:14,58.1,22.8,6.45,Optimal,OFF,OFF,4.65,0.282,33.4,Masa Pertumbuhan,Masa Pertumbuhan,640
+16,6,Masa Pertumbuhan,04:48,57.9,23.4,6.46,Optimal,OFF,OFF,4.57,0.284,33.3,Masa Pertumbuhan,Masa Pertumbuhan,641
+16,6,Masa Pertumbuhan,05:22,57.7,24.0,6.47,Optimal,OFF,OFF,4.47,0.276,33.4,Masa Pertumbuhan,Masa Pertumbuhan,642
+16,6,Masa Pertumbuhan,05:56,57.5,23.7,6.48,Optimal,OFF,OFF,4.53,0.259,33.5,Masa Pertumbuhan,Masa Pertumbuhan,643
+16,6,Masa Pertumbuhan,06:31,57.3,24.4,6.49,Optimal,OFF,OFF,4.6,0.287,33.7,Masa Pertumbuhan,Masa Pertumbuhan,644
+16,6,Masa Pertumbuhan,07:05,57.1,24.8,6.23,Optimal,OFF,ON,4.69,0.276,33.6,Masa Pertumbuhan,Masa Pertumbuhan,645
+16,6,Masa Pertumbuhan,07:39,56.9,25.4,5.95,Optimal,OFF,ON,4.68,0.273,33.8,Masa Pertumbuhan,Masa Pertumbuhan,646
+16,6,Masa Pertumbuhan,08:13,56.7,26.1,5.96,Optimal,OFF,OFF,4.56,0.275,34.0,Masa Pertumbuhan,Masa Pertumbuhan,647
+16,6,Masa Pertumbuhan,08:47,56.5,26.1,5.97,Optimal,OFF,OFF,4.71,0.277,34.0,Masa Pertumbuhan,Masa Pertumbuhan,648
+16,6,Masa Pertumbuhan,09:22,56.3,26.6,5.98,Optimal,OFF,OFF,4.58,0.29,34.1,Masa Pertumbuhan,Masa Pertumbuhan,649
+16,6,Masa Pertumbuhan,09:56,56.1,27.0,5.99,Optimal,OFF,OFF,4.63,0.282,34.1,Masa Pertumbuhan,Masa Pertumbuhan,650
+16,6,Masa Pertumbuhan,10:30,55.7,27.3,6.01,Optimal,OFF,OFF,4.72,0.268,34.2,Masa Pertumbuhan,Masa Pertumbuhan,651
+16,6,Masa Pertumbuhan,11:04,55.3,27.9,6.03,Optimal,OFF,OFF,4.77,0.27,34.1,Masa Pertumbuhan,Masa Pertumbuhan,652
+16,6,Masa Pertumbuhan,11:38,54.9,28.2,6.05,Optimal,OFF,OFF,4.69,0.278,34.5,Masa Pertumbuhan,Masa Pertumbuhan,653
+16,6,Masa Pertumbuhan,12:13,54.5,28.5,6.07,Optimal,OFF,OFF,4.81,0.299,34.2,Masa Pertumbuhan,Masa Pertumbuhan,654
+16,6,Masa Pertumbuhan,12:47,54.1,28.6,6.09,Optimal,OFF,OFF,4.65,0.29,34.3,Masa Pertumbuhan,Masa Pertumbuhan,655
+16,6,Masa Pertumbuhan,13:21,53.7,28.3,6.11,Optimal,OFF,OFF,4.76,0.258,34.5,Masa Pertumbuhan,Masa Pertumbuhan,656
+16,6,Masa Pertumbuhan,13:55,53.3,28.2,6.13,Optimal,OFF,OFF,4.74,0.268,34.6,Masa Pertumbuhan,Masa Pertumbuhan,657
+16,6,Masa Pertumbuhan,14:29,52.9,28.7,6.15,Optimal,OFF,OFF,4.76,0.253,34.6,Masa Pertumbuhan,Masa Pertumbuhan,658
+16,6,Masa Pertumbuhan,15:04,52.5,28.5,6.17,Optimal,OFF,OFF,4.61,0.267,34.8,Masa Pertumbuhan,Masa Pertumbuhan,659
+16,6,Masa Pertumbuhan,15:38,52.1,28.4,6.19,Optimal,OFF,OFF,4.79,0.271,34.8,Masa Pertumbuhan,Masa Pertumbuhan,660
+16,6,Masa Pertumbuhan,16:12,51.9,28.7,6.2,Optimal,OFF,OFF,4.8,0.27,34.8,Masa Pertumbuhan,Masa Pertumbuhan,661
+16,6,Masa Pertumbuhan,16:46,51.7,27.7,6.21,Optimal,OFF,OFF,4.81,0.283,34.8,Masa Pertumbuhan,Masa Pertumbuhan,662
+16,6,Masa Pertumbuhan,17:20,51.5,27.3,6.22,Optimal,OFF,OFF,4.83,0.28,35.0,Masa Pertumbuhan,Masa Pertumbuhan,663
+16,6,Masa Pertumbuhan,17:55,51.3,27.2,6.23,Optimal,OFF,OFF,4.83,0.263,35.1,Masa Pertumbuhan,Masa Pertumbuhan,664
+16,6,Masa Pertumbuhan,18:29,51.1,27.0,6.24,Optimal,OFF,OFF,5.0,0.276,35.2,Masa Pertumbuhan,Masa Pertumbuhan,665
+16,6,Masa Pertumbuhan,19:03,50.9,26.2,6.25,Optimal,OFF,OFF,4.8,0.269,35.3,Masa Pertumbuhan,Masa Pertumbuhan,666
+16,6,Masa Pertumbuhan,19:37,50.7,26.2,6.26,Optimal,OFF,OFF,4.77,0.283,35.4,Masa Pertumbuhan,Masa Pertumbuhan,667
+16,6,Masa Pertumbuhan,20:11,50.5,25.2,6.27,Optimal,OFF,OFF,4.75,0.279,35.4,Masa Pertumbuhan,Masa Pertumbuhan,668
+16,6,Masa Pertumbuhan,20:46,50.3,24.7,6.28,Optimal,OFF,OFF,4.75,0.265,35.5,Masa Pertumbuhan,Masa Pertumbuhan,669
+16,6,Masa Pertumbuhan,21:20,50.1,24.4,6.29,Optimal,OFF,OFF,4.66,0.275,35.5,Masa Pertumbuhan,Masa Pertumbuhan,670
+16,6,Masa Pertumbuhan,21:54,55.6,24.3,6.3,Optimal,ON,OFF,4.93,0.276,35.7,Masa Pertumbuhan,Masa Pertumbuhan,671
+16,6,Masa Pertumbuhan,22:28,60.7,23.7,6.31,Optimal,ON,OFF,4.95,0.277,35.7,Masa Pertumbuhan,Masa Pertumbuhan,672
+16,6,Masa Pertumbuhan,23:02,60.5,23.7,6.32,Optimal,OFF,OFF,4.8,0.277,35.8,Masa Pertumbuhan,Masa Pertumbuhan,673
+16,6,Masa Pertumbuhan,23:37,60.3,22.8,6.33,Optimal,OFF,OFF,4.92,0.278,35.9,Masa Pertumbuhan,Masa Pertumbuhan,674
+17,7,Masa Pertumbuhan,00:11,60.1,22.8,6.34,Optimal,OFF,OFF,4.88,0.288,35.8,Masa Pertumbuhan,Masa Pertumbuhan,675
+17,7,Masa Pertumbuhan,00:45,59.9,23.0,6.35,Optimal,OFF,OFF,4.84,0.277,35.8,Masa Pertumbuhan,Masa Pertumbuhan,676
+17,7,Masa Pertumbuhan,01:19,59.7,22.4,6.36,Optimal,OFF,OFF,4.87,0.287,36.1,Masa Pertumbuhan,Masa Pertumbuhan,677
+17,7,Masa Pertumbuhan,01:53,59.5,22.6,6.37,Optimal,OFF,OFF,5.03,0.274,36.4,Masa Pertumbuhan,Masa Pertumbuhan,678
+17,7,Masa Pertumbuhan,02:28,59.3,22.5,6.38,Optimal,OFF,OFF,5.0,0.279,36.2,Masa Pertumbuhan,Masa Pertumbuhan,679
+17,7,Masa Pertumbuhan,03:02,59.1,22.6,6.39,Optimal,OFF,OFF,4.9,0.285,36.5,Masa Pertumbuhan,Masa Pertumbuhan,680
+17,7,Masa Pertumbuhan,03:36,58.9,22.9,6.4,Optimal,OFF,OFF,4.7,0.284,36.4,Masa Pertumbuhan,Masa Pertumbuhan,681
+17,7,Masa Pertumbuhan,04:10,58.7,22.9,6.41,Optimal,OFF,OFF,5.01,0.281,36.4,Masa Pertumbuhan,Masa Pertumbuhan,682
+17,7,Masa Pertumbuhan,04:44,58.5,23.5,6.42,Optimal,OFF,OFF,4.89,0.276,36.6,Masa Pertumbuhan,Masa Pertumbuhan,683
+17,7,Masa Pertumbuhan,05:19,58.3,23.6,6.43,Optimal,OFF,OFF,4.79,0.278,36.7,Masa Pertumbuhan,Masa Pertumbuhan,684
+17,7,Masa Pertumbuhan,05:53,58.1,23.9,6.44,Optimal,OFF,OFF,4.89,0.269,36.7,Masa Pertumbuhan,Masa Pertumbuhan,685
+17,7,Masa Pertumbuhan,06:27,57.9,24.3,6.45,Optimal,OFF,OFF,4.99,0.282,36.8,Masa Pertumbuhan,Masa Pertumbuhan,686
+17,7,Masa Pertumbuhan,07:01,57.7,25.2,6.46,Optimal,OFF,OFF,4.92,0.275,36.8,Masa Pertumbuhan,Masa Pertumbuhan,687
+17,7,Masa Pertumbuhan,07:35,57.5,25.2,6.48,Optimal,OFF,OFF,4.91,0.279,36.9,Masa Pertumbuhan,Masa Pertumbuhan,688
+17,7,Masa Pertumbuhan,08:10,57.3,25.8,6.49,Optimal,OFF,OFF,4.79,0.263,36.9,Masa Pertumbuhan,Masa Pertumbuhan,689
+17,7,Masa Pertumbuhan,08:44,57.1,26.4,6.5,Optimal,OFF,OFF,5.03,0.285,37.0,Masa Pertumbuhan,Masa Pertumbuhan,690
+17,7,Masa Pertumbuhan,09:18,56.9,26.4,6.24,Optimal,OFF,ON,5.04,0.26,37.1,Masa Pertumbuhan,Masa Pertumbuhan,691
+17,7,Masa Pertumbuhan,09:52,56.7,26.8,5.96,Optimal,OFF,ON,4.86,0.283,37.3,Masa Pertumbuhan,Masa Pertumbuhan,692
+17,7,Masa Pertumbuhan,10:26,56.3,27.9,5.98,Optimal,OFF,OFF,4.87,0.264,37.4,Masa Pertumbuhan,Masa Pertumbuhan,693
+17,7,Masa Pertumbuhan,11:01,55.9,27.8,6.0,Optimal,OFF,OFF,5.06,0.299,37.4,Masa Pertumbuhan,Masa Pertumbuhan,694
+17,7,Masa Pertumbuhan,11:35,55.5,28.2,6.02,Optimal,OFF,OFF,5.14,0.279,37.5,Masa Pertumbuhan,Masa Pertumbuhan,695
+17,7,Masa Pertumbuhan,12:09,55.1,28.0,6.04,Optimal,OFF,OFF,5.01,0.296,37.5,Masa Pertumbuhan,Masa Pertumbuhan,696
+17,7,Masa Pertumbuhan,12:43,54.7,28.1,6.06,Optimal,OFF,OFF,5.1,0.285,37.4,Masa Pertumbuhan,Masa Pertumbuhan,697
+17,7,Masa Pertumbuhan,13:17,54.3,28.7,6.08,Optimal,OFF,OFF,5.05,0.293,37.7,Masa Pertumbuhan,Masa Pertumbuhan,698
+17,7,Masa Pertumbuhan,13:52,53.9,28.7,6.1,Optimal,OFF,OFF,5.15,0.278,38.0,Masa Pertumbuhan,Masa Pertumbuhan,699
+17,7,Masa Pertumbuhan,14:26,53.5,28.7,6.12,Optimal,OFF,OFF,5.05,0.291,37.8,Masa Pertumbuhan,Masa Pertumbuhan,700
+17,7,Masa Pertumbuhan,14:59,53.1,28.6,6.14,Optimal,OFF,OFF,4.92,0.276,38.1,Masa Pertumbuhan,Masa Pertumbuhan,701
+17,7,Masa Pertumbuhan,15:34,52.7,28.4,6.16,Optimal,OFF,OFF,5.01,0.269,38.0,Masa Pertumbuhan,Masa Pertumbuhan,702
+17,7,Masa Pertumbuhan,16:08,52.5,28.1,6.17,Optimal,OFF,OFF,5.13,0.303,37.9,Masa Pertumbuhan,Masa Pertumbuhan,703
+17,7,Masa Pertumbuhan,16:43,52.3,28.2,6.18,Optimal,OFF,OFF,5.13,0.282,38.2,Masa Pertumbuhan,Masa Pertumbuhan,704
+17,7,Masa Pertumbuhan,17:17,52.1,28.0,6.19,Optimal,OFF,OFF,5.08,0.274,38.2,Masa Pertumbuhan,Masa Pertumbuhan,705
+17,7,Masa Pertumbuhan,17:51,51.9,27.5,6.2,Optimal,OFF,OFF,5.14,0.279,38.2,Masa Pertumbuhan,Masa Pertumbuhan,706
+17,7,Masa Pertumbuhan,18:25,51.7,26.8,6.21,Optimal,OFF,OFF,5.19,0.276,38.2,Masa Pertumbuhan,Masa Pertumbuhan,707
+17,7,Masa Pertumbuhan,18:59,51.5,26.3,6.22,Optimal,OFF,OFF,5.11,0.287,38.3,Masa Pertumbuhan,Masa Pertumbuhan,708
+17,7,Masa Pertumbuhan,19:34,51.3,26.1,6.23,Optimal,OFF,OFF,5.23,0.278,38.7,Masa Pertumbuhan,Masa Pertumbuhan,709
+17,7,Masa Pertumbuhan,20:08,51.1,25.5,6.24,Optimal,OFF,OFF,5.15,0.297,38.5,Masa Pertumbuhan,Masa Pertumbuhan,710
+17,7,Masa Pertumbuhan,20:42,50.9,24.9,6.25,Optimal,OFF,OFF,5.24,0.301,38.7,Masa Pertumbuhan,Masa Pertumbuhan,711
+17,7,Masa Pertumbuhan,21:16,50.7,24.7,6.26,Optimal,OFF,OFF,5.2,0.292,38.7,Masa Pertumbuhan,Masa Pertumbuhan,712
+17,7,Masa Pertumbuhan,21:50,50.5,23.8,6.27,Optimal,OFF,OFF,5.16,0.296,38.9,Masa Pertumbuhan,Masa Pertumbuhan,713
+17,7,Masa Pertumbuhan,22:25,50.3,24.2,6.28,Optimal,OFF,OFF,5.2,0.288,38.8,Masa Pertumbuhan,Masa Pertumbuhan,714
+17,7,Masa Pertumbuhan,22:59,50.1,23.2,6.29,Optimal,OFF,OFF,5.21,0.287,38.8,Masa Pertumbuhan,Masa Pertumbuhan,715
+17,7,Masa Pertumbuhan,23:33,55.3,23.2,6.3,Optimal,ON,OFF,5.26,0.294,39.2,Masa Pertumbuhan,Masa Pertumbuhan,716
+18,8,Masa Pertumbuhan,00:07,60.7,22.7,6.31,Optimal,ON,OFF,5.39,0.285,39.2,Masa Pertumbuhan,Masa Pertumbuhan,717
+18,8,Masa Pertumbuhan,00:41,60.5,22.5,6.32,Optimal,OFF,OFF,5.19,0.281,39.3,Masa Pertumbuhan,Masa Pertumbuhan,718
+18,8,Masa Pertumbuhan,01:16,60.3,22.8,6.33,Optimal,OFF,OFF,5.41,0.292,39.3,Masa Pertumbuhan,Masa Pertumbuhan,719
+18,8,Masa Pertumbuhan,01:50,60.1,22.5,6.34,Optimal,OFF,OFF,5.27,0.285,39.4,Masa Pertumbuhan,Masa Pertumbuhan,720
+18,8,Masa Pertumbuhan,02:24,59.9,22.4,6.35,Optimal,OFF,OFF,5.31,0.294,39.6,Masa Pertumbuhan,Masa Pertumbuhan,721
+18,8,Masa Pertumbuhan,02:58,59.7,22.7,6.36,Optimal,OFF,OFF,5.16,0.283,39.5,Masa Pertumbuhan,Masa Pertumbuhan,722
+18,8,Masa Pertumbuhan,03:32,59.5,23.0,6.37,Optimal,OFF,OFF,5.36,0.284,39.7,Masa Pertumbuhan,Masa Pertumbuhan,723
+18,8,Masa Pertumbuhan,04:07,59.3,22.9,6.38,Optimal,OFF,OFF,5.26,0.295,39.9,Masa Pertumbuhan,Masa Pertumbuhan,724
+18,8,Masa Pertumbuhan,04:41,59.1,23.1,6.39,Optimal,OFF,OFF,5.1,0.293,39.9,Masa Pertumbuhan,Masa Pertumbuhan,725
+18,8,Masa Pertumbuhan,05:15,58.9,23.6,6.4,Optimal,OFF,OFF,5.13,0.302,39.8,Masa Pertumbuhan,Masa Pertumbuhan,726
+18,8,Masa Pertumbuhan,05:49,58.7,24.2,6.41,Optimal,OFF,OFF,5.22,0.294,39.9,Masa Pertumbuhan,Masa Pertumbuhan,727
+18,8,Masa Pertumbuhan,06:23,58.5,24.4,6.42,Optimal,OFF,OFF,5.14,0.294,40.0,Masa Pertumbuhan,Masa Pertumbuhan,728
+18,8,Masa Pertumbuhan,06:58,58.3,24.6,6.43,Optimal,OFF,OFF,5.31,0.289,40.2,Masa Pertumbuhan,Masa Pertumbuhan,729
+18,8,Masa Pertumbuhan,07:32,58.1,24.9,6.44,Optimal,OFF,OFF,5.4,0.277,40.2,Masa Pertumbuhan,Masa Pertumbuhan,730
+18,8,Masa Pertumbuhan,08:06,57.9,25.5,6.45,Optimal,OFF,OFF,5.47,0.289,40.3,Masa Pertumbuhan,Masa Pertumbuhan,731
+18,8,Masa Pertumbuhan,08:40,57.7,26.4,6.46,Optimal,OFF,OFF,5.38,0.284,40.2,Masa Pertumbuhan,Masa Pertumbuhan,732
+18,8,Masa Pertumbuhan,09:14,57.5,26.2,6.47,Optimal,OFF,OFF,5.52,0.3,40.6,Masa Pertumbuhan,Masa Pertumbuhan,733
+18,8,Masa Pertumbuhan,09:49,57.3,26.9,6.48,Optimal,OFF,OFF,5.41,0.294,40.6,Masa Pertumbuhan,Masa Pertumbuhan,734
+18,8,Masa Pertumbuhan,10:23,56.9,27.5,6.21,Optimal,OFF,ON,5.45,0.298,40.6,Masa Pertumbuhan,Masa Pertumbuhan,735
+18,8,Masa Pertumbuhan,10:57,56.5,27.9,5.97,Optimal,OFF,ON,5.42,0.287,40.8,Masa Pertumbuhan,Masa Pertumbuhan,736
+18,8,Masa Pertumbuhan,11:31,56.1,28.1,5.99,Optimal,OFF,OFF,5.36,0.301,40.8,Masa Pertumbuhan,Masa Pertumbuhan,737
+18,8,Masa Pertumbuhan,12:05,55.7,28.4,6.01,Optimal,OFF,OFF,5.38,0.301,41.1,Masa Pertumbuhan,Masa Pertumbuhan,738
+18,8,Masa Pertumbuhan,12:40,55.3,28.3,6.03,Optimal,OFF,OFF,5.33,0.287,40.8,Masa Pertumbuhan,Masa Pertumbuhan,739
+18,8,Masa Pertumbuhan,13:14,54.9,28.3,6.05,Optimal,OFF,OFF,5.46,0.3,41.1,Masa Pertumbuhan,Masa Pertumbuhan,740
+18,8,Masa Pertumbuhan,13:48,54.5,28.8,6.07,Optimal,OFF,OFF,5.53,0.29,41.0,Masa Pertumbuhan,Masa Pertumbuhan,741
+18,8,Masa Pertumbuhan,14:22,54.1,28.6,6.09,Optimal,OFF,OFF,5.48,0.298,41.1,Masa Pertumbuhan,Masa Pertumbuhan,742
+18,8,Masa Pertumbuhan,14:56,53.7,28.5,6.11,Optimal,OFF,OFF,5.63,0.305,41.4,Mendekati Panen,Mendekati Panen,743
+18,8,Masa Pertumbuhan,15:31,53.3,28.2,6.13,Optimal,OFF,OFF,5.42,0.297,41.5,Masa Pertumbuhan,Masa Pertumbuhan,744
+18,8,Masa Pertumbuhan,16:05,53.1,28.4,6.14,Optimal,OFF,OFF,5.43,0.298,41.4,Masa Pertumbuhan,Masa Pertumbuhan,745
+18,8,Masa Pertumbuhan,16:39,52.9,27.9,6.15,Optimal,OFF,OFF,5.64,0.282,41.5,Mendekati Panen,Mendekati Panen,746
+18,8,Masa Pertumbuhan,17:13,52.7,27.7,6.16,Optimal,OFF,OFF,5.49,0.3,41.6,Masa Pertumbuhan,Masa Pertumbuhan,747
+18,8,Masa Pertumbuhan,17:47,52.5,27.6,6.17,Optimal,OFF,OFF,5.43,0.296,41.7,Masa Pertumbuhan,Masa Pertumbuhan,748
+18,8,Masa Pertumbuhan,18:22,52.3,26.7,6.18,Optimal,OFF,OFF,5.57,0.289,42.0,Masa Pertumbuhan,Masa Pertumbuhan,749
+18,8,Masa Pertumbuhan,18:56,52.1,26.3,6.19,Optimal,OFF,OFF,5.48,0.304,41.7,Masa Pertumbuhan,Masa Pertumbuhan,750
+18,8,Masa Pertumbuhan,19:30,51.9,26.3,6.2,Optimal,OFF,OFF,5.51,0.304,41.9,Masa Pertumbuhan,Masa Pertumbuhan,751
+18,8,Masa Pertumbuhan,20:04,51.7,25.4,6.21,Optimal,OFF,OFF,5.69,0.293,42.1,Mendekati Panen,Mendekati Panen,752
+18,8,Masa Pertumbuhan,20:38,51.5,25.1,6.22,Optimal,OFF,OFF,5.61,0.297,42.3,Mendekati Panen,Mendekati Panen,753
+18,8,Masa Pertumbuhan,21:13,51.3,24.9,6.23,Optimal,OFF,OFF,5.47,0.293,42.2,Masa Pertumbuhan,Masa Pertumbuhan,754
+18,8,Masa Pertumbuhan,21:47,51.1,24.3,6.24,Optimal,OFF,OFF,5.58,0.296,42.4,Masa Pertumbuhan,Masa Pertumbuhan,755
+18,8,Masa Pertumbuhan,22:21,50.9,23.9,6.25,Optimal,OFF,OFF,5.65,0.312,42.5,Mendekati Panen,Mendekati Panen,756
+18,8,Masa Pertumbuhan,22:55,50.7,23.2,6.26,Optimal,OFF,OFF,5.63,0.305,42.3,Mendekati Panen,Mendekati Panen,757
+18,8,Masa Pertumbuhan,23:29,50.5,23.2,6.27,Optimal,OFF,OFF,5.56,0.3,42.5,Masa Pertumbuhan,Masa Pertumbuhan,758
+19,9,Masa Pertumbuhan,00:04,50.3,23.1,6.28,Optimal,OFF,OFF,5.6,0.296,42.8,Mendekati Panen,Mendekati Panen,759
+19,9,Masa Pertumbuhan,00:38,50.1,22.5,6.29,Optimal,OFF,OFF,5.72,0.294,42.6,Mendekati Panen,Mendekati Panen,760
+19,9,Masa Pertumbuhan,01:12,55.0,22.8,6.3,Optimal,ON,OFF,5.66,0.307,42.7,Mendekati Panen,Mendekati Panen,761
+19,9,Masa Pertumbuhan,01:46,60.0,22.0,6.31,Optimal,ON,OFF,5.41,0.307,42.9,Masa Pertumbuhan,Masa Pertumbuhan,762
+19,9,Masa Pertumbuhan,02:20,59.8,22.5,6.32,Optimal,OFF,OFF,5.77,0.289,42.9,Mendekati Panen,Mendekati Panen,763
+19,9,Masa Pertumbuhan,02:55,59.6,22.2,6.33,Optimal,OFF,OFF,5.7,0.301,43.1,Mendekati Panen,Mendekati Panen,764
+19,9,Masa Pertumbuhan,03:29,59.4,22.9,6.34,Optimal,OFF,OFF,5.59,0.303,43.0,Masa Pertumbuhan,Masa Pertumbuhan,765
+19,9,Masa Pertumbuhan,04:03,59.2,23.3,6.35,Optimal,OFF,OFF,5.63,0.307,43.2,Mendekati Panen,Mendekati Panen,766
+19,9,Masa Pertumbuhan,04:37,59.0,23.1,6.36,Optimal,OFF,OFF,5.68,0.307,43.1,Mendekati Panen,Mendekati Panen,767
+19,9,Masa Pertumbuhan,05:11,58.8,23.6,6.37,Optimal,OFF,OFF,5.61,0.307,43.5,Mendekati Panen,Mendekati Panen,768
+19,9,Masa Pertumbuhan,05:46,58.6,24.1,6.38,Optimal,OFF,OFF,5.65,0.314,43.4,Mendekati Panen,Mendekati Panen,769
+19,9,Masa Pertumbuhan,06:20,58.4,24.1,6.39,Optimal,OFF,OFF,5.63,0.291,43.5,Mendekati Panen,Mendekati Panen,770
+19,9,Masa Pertumbuhan,06:54,58.2,24.7,6.4,Optimal,OFF,OFF,5.76,0.301,43.6,Mendekati Panen,Mendekati Panen,771
+19,9,Masa Pertumbuhan,07:28,58.0,25.3,6.41,Optimal,OFF,OFF,5.69,0.295,43.5,Mendekati Panen,Mendekati Panen,772
+19,9,Masa Pertumbuhan,08:02,57.8,25.8,6.42,Optimal,OFF,OFF,5.73,0.314,43.7,Mendekati Panen,Mendekati Panen,773
+19,9,Masa Pertumbuhan,08:37,57.6,26.3,6.43,Optimal,OFF,OFF,5.79,0.307,43.9,Mendekati Panen,Mendekati Panen,774
+19,9,Masa Pertumbuhan,09:11,57.4,26.6,6.45,Optimal,OFF,OFF,5.85,0.309,44.0,Mendekati Panen,Mendekati Panen,775
+19,9,Masa Pertumbuhan,09:45,57.2,27.2,6.46,Optimal,OFF,OFF,5.74,0.303,43.6,Mendekati Panen,Mendekati Panen,776
+19,9,Masa Pertumbuhan,10:19,56.8,27.4,6.48,Optimal,OFF,OFF,5.77,0.295,44.1,Mendekati Panen,Mendekati Panen,777
+19,9,Masa Pertumbuhan,10:53,56.4,27.5,6.21,Optimal,OFF,ON,5.72,0.305,44.0,Mendekati Panen,Mendekati Panen,778
+19,9,Masa Pertumbuhan,11:28,56.0,28.2,5.95,Optimal,OFF,ON,5.82,0.317,44.2,Mendekati Panen,Mendekati Panen,779
+19,9,Masa Pertumbuhan,12:02,55.6,28.3,5.97,Optimal,OFF,OFF,5.81,0.314,44.3,Mendekati Panen,Mendekati Panen,780
+19,9,Masa Pertumbuhan,12:36,55.2,28.4,5.99,Optimal,OFF,OFF,5.83,0.293,44.6,Mendekati Panen,Mendekati Panen,781
+19,9,Masa Pertumbuhan,13:10,54.8,28.5,6.01,Optimal,OFF,OFF,5.87,0.311,44.6,Mendekati Panen,Mendekati Panen,782
+19,9,Masa Pertumbuhan,13:44,54.4,28.5,6.03,Optimal,OFF,OFF,5.81,0.314,44.7,Mendekati Panen,Mendekati Panen,783
+19,9,Masa Pertumbuhan,14:19,54.0,28.7,6.05,Optimal,OFF,OFF,5.84,0.287,44.8,Mendekati Panen,Mendekati Panen,784
+19,9,Masa Pertumbuhan,14:53,53.6,28.6,6.07,Optimal,OFF,OFF,5.59,0.308,44.8,Masa Pertumbuhan,Masa Pertumbuhan,785
+19,9,Masa Pertumbuhan,15:27,53.2,28.1,6.09,Optimal,OFF,OFF,5.83,0.312,44.8,Mendekati Panen,Mendekati Panen,786
+19,9,Masa Pertumbuhan,16:01,53.0,27.8,6.1,Optimal,OFF,OFF,5.83,0.306,45.0,Mendekati Panen,Mendekati Panen,787
+19,9,Masa Pertumbuhan,16:35,52.8,28.0,6.11,Optimal,OFF,OFF,5.72,0.29,45.1,Mendekati Panen,Mendekati Panen,788
+19,9,Masa Pertumbuhan,17:10,52.6,27.8,6.12,Optimal,OFF,OFF,5.83,0.305,44.9,Mendekati Panen,Mendekati Panen,789
+19,9,Masa Pertumbuhan,17:44,52.4,27.2,6.13,Optimal,OFF,OFF,5.86,0.313,45.0,Mendekati Panen,Mendekati Panen,790
+19,9,Masa Pertumbuhan,18:18,52.2,27.1,6.14,Optimal,OFF,OFF,5.88,0.318,45.2,Mendekati Panen,Mendekati Panen,791
+19,9,Masa Pertumbuhan,18:52,52.0,26.6,6.15,Optimal,OFF,OFF,5.9,0.301,45.4,Mendekati Panen,Mendekati Panen,792
+19,9,Masa Pertumbuhan,19:26,51.8,26.0,6.16,Optimal,OFF,OFF,5.99,0.315,45.3,Mendekati Panen,Mendekati Panen,793
+19,9,Masa Pertumbuhan,20:01,51.6,25.8,6.17,Optimal,OFF,OFF,5.98,0.293,45.5,Mendekati Panen,Mendekati Panen,794
+19,9,Masa Pertumbuhan,20:35,51.4,25.0,6.18,Optimal,OFF,OFF,5.89,0.302,45.6,Mendekati Panen,Mendekati Panen,795
+19,9,Masa Pertumbuhan,21:09,51.2,24.8,6.19,Optimal,OFF,OFF,5.99,0.291,45.6,Mendekati Panen,Mendekati Panen,796
+19,9,Masa Pertumbuhan,21:43,51.0,24.1,6.2,Optimal,OFF,OFF,6.16,0.313,45.8,Mendekati Panen,Mendekati Panen,797
+19,9,Masa Pertumbuhan,22:17,50.8,24.1,6.21,Optimal,OFF,OFF,6.05,0.31,45.8,Mendekati Panen,Mendekati Panen,798
+19,9,Masa Pertumbuhan,22:52,50.6,23.4,6.22,Optimal,OFF,OFF,5.87,0.309,45.7,Mendekati Panen,Mendekati Panen,799
+19,9,Masa Pertumbuhan,23:26,50.4,23.2,6.23,Optimal,OFF,OFF,5.95,0.334,46.2,Mendekati Panen,Mendekati Panen,800
+19,9,Masa Pertumbuhan,23:59,50.2,22.6,6.24,Optimal,OFF,OFF,5.92,0.299,46.2,Mendekati Panen,Mendekati Panen,801
+20,10,Masa Pertumbuhan,00:34,55.6,22.6,6.25,Optimal,ON,OFF,5.94,0.314,46.3,Mendekati Panen,Mendekati Panen,802
+20,10,Masa Pertumbuhan,01:08,61.1,22.5,6.26,Optimal,ON,OFF,6.07,0.304,46.1,Mendekati Panen,Mendekati Panen,803
+20,10,Masa Pertumbuhan,01:43,60.9,22.4,6.27,Optimal,OFF,OFF,6.03,0.297,46.2,Mendekati Panen,Mendekati Panen,804
+20,10,Masa Pertumbuhan,02:17,60.7,22.7,6.28,Optimal,OFF,OFF,5.95,0.303,46.4,Mendekati Panen,Mendekati Panen,805
+20,10,Masa Pertumbuhan,02:51,60.5,22.7,6.29,Optimal,OFF,OFF,5.95,0.313,46.4,Mendekati Panen,Mendekati Panen,806
+20,10,Masa Pertumbuhan,03:25,60.3,22.6,6.3,Optimal,OFF,OFF,6.07,0.301,46.7,Mendekati Panen,Mendekati Panen,807
+20,10,Masa Pertumbuhan,03:59,60.1,23.1,6.31,Optimal,OFF,OFF,6.17,0.325,46.7,Mendekati Panen,Mendekati Panen,808
+20,10,Masa Pertumbuhan,04:34,59.9,23.3,6.32,Optimal,OFF,OFF,6.03,0.308,46.8,Mendekati Panen,Mendekati Panen,809
+20,10,Masa Pertumbuhan,05:08,59.7,23.2,6.33,Optimal,OFF,OFF,5.91,0.325,47.0,Mendekati Panen,Mendekati Panen,810
+20,10,Masa Pertumbuhan,05:42,59.5,23.7,6.34,Optimal,OFF,OFF,6.19,0.32,46.8,Mendekati Panen,Mendekati Panen,811
+20,10,Masa Pertumbuhan,06:16,59.3,24.4,6.35,Optimal,OFF,OFF,6.04,0.327,47.2,Mendekati Panen,Mendekati Panen,812
+20,10,Masa Pertumbuhan,06:50,59.1,24.5,6.36,Optimal,OFF,OFF,6.15,0.315,47.3,Mendekati Panen,Mendekati Panen,813
+20,10,Masa Pertumbuhan,07:25,58.9,25.3,6.37,Optimal,OFF,OFF,6.01,0.312,47.3,Mendekati Panen,Mendekati Panen,814
+20,10,Masa Pertumbuhan,07:59,58.7,25.6,6.38,Optimal,OFF,OFF,6.05,0.313,47.3,Mendekati Panen,Mendekati Panen,815
+20,10,Masa Pertumbuhan,08:33,58.5,25.9,6.39,Optimal,OFF,OFF,6.23,0.311,47.6,Mendekati Panen,Mendekati Panen,816
+20,10,Masa Pertumbuhan,09:07,58.3,26.8,6.4,Optimal,OFF,OFF,5.98,0.302,47.3,Mendekati Panen,Mendekati Panen,817
+20,10,Masa Pertumbuhan,09:41,58.1,27.2,6.41,Optimal,OFF,OFF,5.98,0.305,47.7,Mendekati Panen,Mendekati Panen,818
+20,10,Masa Pertumbuhan,10:16,57.7,27.4,6.43,Optimal,OFF,OFF,6.3,0.313,47.7,Mendekati Panen,Mendekati Panen,819
+20,10,Masa Pertumbuhan,10:50,57.3,27.7,6.45,Optimal,OFF,OFF,6.23,0.314,47.8,Mendekati Panen,Mendekati Panen,820
+20,10,Masa Pertumbuhan,11:24,56.9,27.9,6.47,Optimal,OFF,OFF,6.44,0.321,47.7,Mendekati Panen,Mendekati Panen,821
+20,10,Masa Pertumbuhan,11:58,56.5,28.2,6.49,Optimal,OFF,OFF,6.17,0.321,47.7,Mendekati Panen,Mendekati Panen,822
+20,10,Masa Pertumbuhan,12:32,56.1,28.7,6.23,Optimal,OFF,ON,6.33,0.321,48.0,Mendekati Panen,Mendekati Panen,823
+20,10,Masa Pertumbuhan,13:07,55.7,28.6,6.0,Optimal,OFF,ON,6.38,0.317,48.1,Mendekati Panen,Mendekati Panen,824
+20,10,Masa Pertumbuhan,13:41,55.3,28.7,6.02,Optimal,OFF,OFF,6.1,0.334,48.0,Mendekati Panen,Mendekati Panen,825
+20,10,Masa Pertumbuhan,14:15,54.9,28.5,6.04,Optimal,OFF,OFF,6.24,0.306,48.4,Mendekati Panen,Mendekati Panen,826
+20,10,Masa Pertumbuhan,14:49,54.5,28.8,6.06,Optimal,OFF,OFF,6.44,0.334,48.2,Mendekati Panen,Mendekati Panen,827
+20,10,Masa Pertumbuhan,15:23,54.1,28.9,6.08,Optimal,OFF,OFF,6.12,0.315,48.3,Mendekati Panen,Mendekati Panen,828
+20,10,Masa Pertumbuhan,15:58,53.7,28.5,6.1,Optimal,OFF,OFF,6.26,0.326,48.5,Mendekati Panen,Mendekati Panen,829
+20,10,Masa Pertumbuhan,16:32,53.5,28.2,6.11,Optimal,OFF,OFF,6.25,0.307,48.4,Mendekati Panen,Mendekati Panen,830
+20,10,Masa Pertumbuhan,17:06,53.3,27.9,6.12,Optimal,OFF,OFF,6.25,0.315,48.8,Mendekati Panen,Mendekati Panen,831
+20,10,Masa Pertumbuhan,17:40,53.1,27.3,6.13,Optimal,OFF,OFF,6.28,0.318,48.9,Mendekati Panen,Mendekati Panen,832
+20,10,Masa Pertumbuhan,18:14,52.9,27.0,6.14,Optimal,OFF,OFF,6.28,0.323,48.6,Mendekati Panen,Mendekati Panen,833
+20,10,Masa Pertumbuhan,18:49,52.7,26.6,6.15,Optimal,OFF,OFF,6.39,0.321,49.1,Mendekati Panen,Mendekati Panen,834
+20,10,Masa Pertumbuhan,19:23,52.5,25.9,6.16,Optimal,OFF,OFF,6.24,0.326,49.3,Mendekati Panen,Mendekati Panen,835
+20,10,Masa Pertumbuhan,19:57,52.3,25.6,6.17,Optimal,OFF,OFF,6.27,0.304,49.0,Mendekati Panen,Mendekati Panen,836
+20,10,Masa Pertumbuhan,20:31,52.1,24.9,6.18,Optimal,OFF,OFF,6.31,0.326,49.0,Mendekati Panen,Mendekati Panen,837
+20,10,Masa Pertumbuhan,21:05,51.9,24.6,6.19,Optimal,OFF,OFF,6.39,0.321,49.3,Mendekati Panen,Mendekati Panen,838
+20,10,Masa Pertumbuhan,21:40,51.7,24.4,6.2,Optimal,OFF,OFF,6.36,0.311,49.4,Mendekati Panen,Mendekati Panen,839
+20,10,Masa Pertumbuhan,22:14,51.5,23.8,6.21,Optimal,OFF,OFF,6.26,0.319,49.5,Mendekati Panen,Mendekati Panen,840
+20,10,Masa Pertumbuhan,22:48,51.3,23.9,6.22,Optimal,OFF,OFF,6.44,0.309,49.5,Mendekati Panen,Mendekati Panen,841
+20,10,Masa Pertumbuhan,23:22,51.1,23.1,6.23,Optimal,OFF,OFF,6.33,0.318,49.6,Mendekati Panen,Mendekati Panen,842
+20,10,Masa Pertumbuhan,23:56,50.9,23.0,6.24,Optimal,OFF,OFF,6.47,0.324,49.7,Mendekati Panen,Mendekati Panen,843
+21,11,Masa Pertumbuhan,00:31,50.7,22.4,6.25,Optimal,OFF,OFF,6.47,0.315,49.7,Mendekati Panen,Mendekati Panen,844
+21,11,Masa Pertumbuhan,01:05,50.5,22.5,6.26,Optimal,OFF,OFF,6.38,0.328,49.9,Mendekati Panen,Mendekati Panen,845
+21,11,Masa Pertumbuhan,01:39,50.3,22.5,6.27,Optimal,OFF,OFF,6.45,0.339,49.8,Mendekati Panen,Mendekati Panen,846
+21,11,Masa Pertumbuhan,02:13,50.1,22.6,6.28,Optimal,OFF,OFF,6.43,0.323,50.4,Mendekati Panen,Mendekati Panen,847
+21,11,Masa Pertumbuhan,02:47,55.4,22.5,6.29,Optimal,ON,OFF,6.44,0.322,50.2,Mendekati Panen,Mendekati Panen,848
+21,11,Masa Pertumbuhan,03:22,60.6,22.9,6.3,Optimal,ON,OFF,6.36,0.324,50.1,Mendekati Panen,Mendekati Panen,849
+21,11,Masa Pertumbuhan,03:56,60.4,22.8,6.31,Optimal,OFF,OFF,6.61,0.312,50.1,Mendekati Panen,Mendekati Panen,850
+21,11,Masa Pertumbuhan,04:30,60.2,23.1,6.32,Optimal,OFF,OFF,6.44,0.321,50.4,Mendekati Panen,Mendekati Panen,851
+21,11,Masa Pertumbuhan,05:04,60.0,23.7,6.33,Optimal,OFF,OFF,6.5,0.315,50.7,Mendekati Panen,Mendekati Panen,852
+21,11,Masa Pertumbuhan,05:38,59.8,23.7,6.34,Optimal,OFF,OFF,6.45,0.308,50.5,Mendekati Panen,Mendekati Panen,853
+21,11,Masa Pertumbuhan,06:13,59.6,24.4,6.35,Optimal,OFF,OFF,6.58,0.321,50.6,Mendekati Panen,Mendekati Panen,854
+21,11,Masa Pertumbuhan,06:47,59.4,24.7,6.37,Optimal,OFF,OFF,6.58,0.333,50.7,Mendekati Panen,Mendekati Panen,855
+21,11,Masa Pertumbuhan,07:21,59.2,24.8,6.38,Optimal,OFF,OFF,6.44,0.322,50.8,Mendekati Panen,Mendekati Panen,856
+21,11,Masa Pertumbuhan,07:55,59.0,25.6,6.39,Optimal,OFF,OFF,6.49,0.32,50.7,Mendekati Panen,Mendekati Panen,857
+21,11,Masa Pertumbuhan,08:29,58.8,26.4,6.4,Optimal,OFF,OFF,6.47,0.348,50.8,Mendekati Panen,Mendekati Panen,858
+21,11,Masa Pertumbuhan,09:04,58.6,26.4,6.41,Optimal,OFF,OFF,6.63,0.339,51.1,Mendekati Panen,Mendekati Panen,859
+21,11,Masa Pertumbuhan,09:38,58.4,26.7,6.42,Optimal,OFF,OFF,6.73,0.313,51.3,Mendekati Panen,Mendekati Panen,860
+21,11,Masa Pertumbuhan,10:12,58.0,27.3,6.44,Optimal,OFF,OFF,6.5,0.331,51.3,Mendekati Panen,Mendekati Panen,861
+21,11,Masa Pertumbuhan,10:46,57.6,27.9,6.46,Optimal,OFF,OFF,6.45,0.332,51.4,Mendekati Panen,Mendekati Panen,862
+21,11,Masa Pertumbuhan,11:20,57.2,27.8,6.48,Optimal,OFF,OFF,6.47,0.319,51.3,Mendekati Panen,Mendekati Panen,863
+21,11,Masa Pertumbuhan,11:55,56.8,28.2,6.5,Optimal,OFF,OFF,6.76,0.336,51.4,Mendekati Panen,Mendekati Panen,864
+21,11,Masa Pertumbuhan,12:29,56.4,28.5,6.25,Optimal,OFF,ON,6.7,0.322,51.4,Mendekati Panen,Mendekati Panen,865
+21,11,Masa Pertumbuhan,13:03,56.0,28.8,6.01,Optimal,OFF,ON,6.67,0.323,51.8,Mendekati Panen,Mendekati Panen,866
+21,11,Masa Pertumbuhan,13:37,55.6,28.4,6.03,Optimal,OFF,OFF,6.63,0.321,51.8,Mendekati Panen,Mendekati Panen,867
+21,11,Masa Pertumbuhan,14:11,55.2,28.9,6.05,Optimal,OFF,OFF,6.67,0.317,52.0,Mendekati Panen,Mendekati Panen,868
+21,11,Masa Pertumbuhan,14:46,54.8,28.5,6.07,Optimal,OFF,OFF,6.68,0.315,51.8,Mendekati Panen,Mendekati Panen,869
+21,11,Masa Pertumbuhan,15:20,54.4,28.8,6.09,Optimal,OFF,OFF,6.72,0.333,52.0,Mendekati Panen,Mendekati Panen,870
+21,11,Masa Pertumbuhan,15:54,54.0,28.3,6.11,Optimal,OFF,OFF,6.71,0.325,52.2,Mendekati Panen,Mendekati Panen,871
+21,11,Masa Pertumbuhan,16:28,53.8,28.0,6.12,Optimal,OFF,OFF,6.6,0.325,52.3,Mendekati Panen,Mendekati Panen,872
+21,11,Masa Pertumbuhan,17:02,53.6,27.6,6.13,Optimal,OFF,OFF,6.66,0.316,52.2,Mendekati Panen,Mendekati Panen,873
+21,11,Masa Pertumbuhan,17:37,53.4,27.4,6.14,Optimal,OFF,OFF,6.6,0.337,52.4,Mendekati Panen,Mendekati Panen,874
+21,11,Masa Pertumbuhan,18:11,53.2,27.1,6.15,Optimal,OFF,OFF,6.72,0.332,52.2,Mendekati Panen,Mendekati Panen,875
+21,11,Masa Pertumbuhan,18:45,53.0,26.5,6.16,Optimal,OFF,OFF,6.81,0.322,52.5,Mendekati Panen,Mendekati Panen,876
+21,11,Masa Pertumbuhan,19:19,52.8,26.0,6.17,Optimal,OFF,OFF,6.78,0.32,52.7,Mendekati Panen,Mendekati Panen,877
+21,11,Masa Pertumbuhan,19:53,52.6,25.3,6.18,Optimal,OFF,OFF,6.87,0.327,52.4,Mendekati Panen,Mendekati Panen,878
+21,11,Masa Pertumbuhan,20:28,52.4,24.8,6.19,Optimal,OFF,OFF,6.77,0.331,52.9,Mendekati Panen,Mendekati Panen,879
+21,11,Masa Pertumbuhan,21:02,52.2,24.7,6.2,Optimal,OFF,OFF,6.68,0.315,52.8,Mendekati Panen,Mendekati Panen,880
+21,11,Masa Pertumbuhan,21:36,52.0,24.3,6.21,Optimal,OFF,OFF,6.69,0.328,52.8,Mendekati Panen,Mendekati Panen,881
+21,11,Masa Pertumbuhan,22:10,51.8,24.2,6.22,Optimal,OFF,OFF,6.9,0.32,52.9,Mendekati Panen,Mendekati Panen,882
+21,11,Masa Pertumbuhan,22:44,51.6,23.3,6.23,Optimal,OFF,OFF,6.84,0.351,52.8,Mendekati Panen,Mendekati Panen,883
+21,11,Masa Pertumbuhan,23:19,51.4,23.4,6.24,Optimal,OFF,OFF,6.74,0.323,53.4,Mendekati Panen,Mendekati Panen,884
+21,11,Masa Pertumbuhan,23:53,51.2,23.2,6.25,Optimal,OFF,OFF,6.68,0.32,53.0,Mendekati Panen,Mendekati Panen,885
+22,12,Masa Pertumbuhan,00:27,51.0,22.6,6.26,Optimal,OFF,OFF,6.82,0.32,53.5,Mendekati Panen,Mendekati Panen,886
+22,12,Masa Pertumbuhan,01:01,50.8,22.7,6.27,Optimal,OFF,OFF,6.84,0.322,53.4,Mendekati Panen,Mendekati Panen,887
+22,12,Masa Pertumbuhan,01:35,50.6,22.6,6.28,Optimal,OFF,OFF,6.83,0.319,53.7,Mendekati Panen,Mendekati Panen,888
+22,12,Masa Pertumbuhan,02:10,50.4,22.5,6.29,Optimal,OFF,OFF,6.8,0.326,53.7,Mendekati Panen,Mendekati Panen,889
+22,12,Masa Pertumbuhan,02:44,50.2,22.4,6.3,Optimal,OFF,OFF,6.69,0.327,53.6,Mendekati Panen,Mendekati Panen,890
+22,12,Masa Pertumbuhan,03:18,50.0,22.7,6.31,Optimal,OFF,OFF,6.85,0.331,53.9,Mendekati Panen,Mendekati Panen,891
+22,12,Masa Pertumbuhan,03:52,55.1,23.1,6.32,Optimal,ON,OFF,6.81,0.328,53.9,Mendekati Panen,Mendekati Panen,892
+22,12,Masa Pertumbuhan,04:26,60.2,23.0,6.33,Optimal,ON,OFF,6.97,0.335,54.0,Mendekati Panen,Mendekati Panen,893
+22,12,Masa Pertumbuhan,05:01,60.0,23.3,6.34,Optimal,OFF,OFF,6.84,0.339,54.0,Mendekati Panen,Mendekati Panen,894
+22,12,Masa Pertumbuhan,05:35,59.8,23.5,6.35,Optimal,OFF,OFF,6.78,0.33,54.2,Mendekati Panen,Mendekati Panen,895
+22,12,Masa Pertumbuhan,06:09,59.6,24.5,6.36,Optimal,OFF,OFF,7.02,0.328,54.2,Mendekati Panen,Mendekati Panen,896
+22,12,Masa Pertumbuhan,06:43,59.4,24.4,6.37,Optimal,OFF,OFF,6.97,0.342,54.2,Mendekati Panen,Mendekati Panen,897
+22,12,Masa Pertumbuhan,07:17,59.2,24.6,6.38,Optimal,OFF,OFF,6.94,0.331,54.4,Mendekati Panen,Mendekati Panen,898
+22,12,Masa Pertumbuhan,07:52,59.0,25.8,6.39,Optimal,OFF,OFF,6.89,0.333,54.7,Mendekati Panen,Mendekati Panen,899
+22,12,Masa Pertumbuhan,08:26,58.8,25.9,6.4,Optimal,OFF,OFF,7.03,0.35,54.6,Mendekati Panen,Mendekati Panen,900
+22,12,Masa Pertumbuhan,09:00,58.6,26.4,6.41,Optimal,OFF,OFF,7.01,0.336,54.7,Mendekati Panen,Mendekati Panen,901
+22,12,Masa Pertumbuhan,09:34,58.4,26.7,6.42,Optimal,OFF,OFF,7.04,0.332,55.0,Mendekati Panen,Mendekati Panen,902
+22,12,Masa Pertumbuhan,10:08,58.0,27.3,6.44,Optimal,OFF,OFF,6.92,0.318,55.0,Mendekati Panen,Mendekati Panen,903
+22,12,Masa Pertumbuhan,10:43,57.6,27.8,6.46,Optimal,OFF,OFF,6.87,0.332,55.0,Mendekati Panen,Mendekati Panen,904
+22,12,Masa Pertumbuhan,11:17,57.2,27.7,6.48,Optimal,OFF,OFF,6.98,0.337,55.1,Mendekati Panen,Mendekati Panen,905
+22,12,Masa Pertumbuhan,11:51,56.8,28.4,6.24,Optimal,OFF,ON,7.04,0.341,54.9,Mendekati Panen,Mendekati Panen,906
+22,12,Masa Pertumbuhan,12:25,56.4,28.1,5.97,Optimal,OFF,ON,6.96,0.329,55.1,Mendekati Panen,Mendekati Panen,907
+22,12,Masa Pertumbuhan,12:59,56.0,28.8,5.99,Optimal,OFF,OFF,7.01,0.347,55.2,Mendekati Panen,Mendekati Panen,908
+22,12,Masa Pertumbuhan,13:34,55.6,29.0,6.01,Optimal,OFF,OFF,7.23,0.328,55.3,Mendekati Panen,Mendekati Panen,909
+22,12,Masa Pertumbuhan,14:08,55.2,28.4,6.03,Optimal,OFF,OFF,7.17,0.347,55.4,Mendekati Panen,Mendekati Panen,910
+22,12,Masa Pertumbuhan,14:42,54.8,28.6,6.05,Optimal,OFF,OFF,7.08,0.333,55.7,Mendekati Panen,Mendekati Panen,911
+22,12,Masa Pertumbuhan,15:16,54.4,28.3,6.07,Optimal,OFF,OFF,7.11,0.337,55.4,Mendekati Panen,Mendekati Panen,912
+22,12,Masa Pertumbuhan,15:50,54.0,28.4,6.09,Optimal,OFF,OFF,7.13,0.329,55.7,Mendekati Panen,Mendekati Panen,913
+22,12,Masa Pertumbuhan,16:25,53.8,28.0,6.1,Optimal,OFF,OFF,7.13,0.347,55.8,Mendekati Panen,Mendekati Panen,914
+22,12,Masa Pertumbuhan,16:59,53.6,27.9,6.11,Optimal,OFF,OFF,7.04,0.335,55.8,Mendekati Panen,Mendekati Panen,915
+22,12,Masa Pertumbuhan,17:33,53.4,27.2,6.12,Optimal,OFF,OFF,7.11,0.328,55.9,Mendekati Panen,Mendekati Panen,916
+22,12,Masa Pertumbuhan,18:07,53.2,27.5,6.13,Optimal,OFF,OFF,7.14,0.348,55.9,Mendekati Panen,Mendekati Panen,917
+22,12,Masa Pertumbuhan,18:41,53.0,26.5,6.14,Optimal,OFF,OFF,7.24,0.334,56.1,Mendekati Panen,Mendekati Panen,918
+22,12,Masa Pertumbuhan,19:16,52.8,26.0,6.15,Optimal,OFF,OFF,6.98,0.342,56.1,Mendekati Panen,Mendekati Panen,919
+22,12,Masa Pertumbuhan,19:50,52.6,25.8,6.16,Optimal,OFF,OFF,7.12,0.338,56.4,Mendekati Panen,Mendekati Panen,920
+22,12,Masa Pertumbuhan,20:24,52.4,25.4,6.17,Optimal,OFF,OFF,7.11,0.347,56.4,Mendekati Panen,Mendekati Panen,921
+22,12,Masa Pertumbuhan,20:58,52.2,25.0,6.18,Optimal,OFF,OFF,7.16,0.336,56.1,Mendekati Panen,Mendekati Panen,922
+22,12,Masa Pertumbuhan,21:32,52.0,24.3,6.19,Optimal,OFF,OFF,7.15,0.337,56.3,Mendekati Panen,Mendekati Panen,923
+22,12,Masa Pertumbuhan,22:07,51.8,23.8,6.2,Optimal,OFF,OFF,7.16,0.343,56.7,Mendekati Panen,Mendekati Panen,924
+22,12,Masa Pertumbuhan,22:41,51.6,23.4,6.21,Optimal,OFF,OFF,7.25,0.342,56.7,Mendekati Panen,Mendekati Panen,925
+22,12,Masa Pertumbuhan,23:15,51.4,23.1,6.23,Optimal,OFF,OFF,7.11,0.338,56.8,Mendekati Panen,Mendekati Panen,926
+22,12,Masa Pertumbuhan,23:49,51.2,23.2,6.24,Optimal,OFF,OFF,7.31,0.347,56.6,Mendekati Panen,Mendekati Panen,927
+23,13,Mendekati Panen,00:23,51.0,22.6,6.25,Optimal,OFF,OFF,7.28,0.34,56.9,Mendekati Panen,Mendekati Panen,928
+23,13,Mendekati Panen,00:58,50.8,22.6,6.26,Optimal,OFF,OFF,7.15,0.35,57.0,Mendekati Panen,Mendekati Panen,929
+23,13,Mendekati Panen,01:32,50.6,22.8,6.27,Optimal,OFF,OFF,7.15,0.342,56.9,Mendekati Panen,Mendekati Panen,930
+23,13,Mendekati Panen,02:06,50.4,22.4,6.28,Optimal,OFF,OFF,7.29,0.328,57.4,Mendekati Panen,Mendekati Panen,931
+23,13,Mendekati Panen,02:40,50.2,23.1,6.29,Optimal,OFF,OFF,7.47,0.332,57.3,Mendekati Panen,Mendekati Panen,932
+23,13,Mendekati Panen,03:14,55.4,22.7,6.3,Optimal,ON,OFF,7.18,0.34,57.2,Mendekati Panen,Mendekati Panen,933
+23,13,Mendekati Panen,03:49,60.3,22.9,6.31,Optimal,ON,OFF,7.23,0.332,57.4,Mendekati Panen,Mendekati Panen,934
+23,13,Mendekati Panen,04:23,60.1,23.1,6.32,Optimal,OFF,OFF,7.19,0.357,57.6,Mendekati Panen,Mendekati Panen,935
+23,13,Mendekati Panen,04:57,59.9,23.3,6.33,Optimal,OFF,OFF,7.33,0.343,57.6,Mendekati Panen,Mendekati Panen,936
+23,13,Mendekati Panen,05:31,59.7,23.7,6.34,Optimal,OFF,OFF,7.13,0.351,57.7,Mendekati Panen,Mendekati Panen,937
+23,13,Mendekati Panen,06:05,59.5,23.9,6.35,Optimal,OFF,OFF,7.22,0.35,57.8,Mendekati Panen,Mendekati Panen,938
+23,13,Mendekati Panen,06:40,59.3,24.6,6.36,Optimal,OFF,OFF,7.29,0.348,57.6,Mendekati Panen,Mendekati Panen,939
+23,13,Mendekati Panen,07:14,59.1,24.9,6.37,Optimal,OFF,OFF,7.27,0.34,57.8,Mendekati Panen,Mendekati Panen,940
+23,13,Mendekati Panen,07:48,58.9,25.0,6.38,Optimal,OFF,OFF,7.33,0.343,58.0,Mendekati Panen,Mendekati Panen,941
+23,13,Mendekati Panen,08:22,58.7,26.1,6.39,Optimal,OFF,OFF,7.32,0.349,58.3,Mendekati Panen,Mendekati Panen,942
+23,13,Mendekati Panen,08:56,58.5,26.2,6.4,Optimal,OFF,OFF,7.27,0.345,58.0,Mendekati Panen,Mendekati Panen,943
+23,13,Mendekati Panen,09:31,58.3,26.4,6.41,Optimal,OFF,OFF,7.37,0.345,58.2,Mendekati Panen,Mendekati Panen,944
+23,13,Mendekati Panen,10:05,57.9,27.2,6.43,Optimal,OFF,OFF,7.26,0.344,58.2,Mendekati Panen,Mendekati Panen,945
+23,13,Mendekati Panen,10:39,57.5,27.7,6.45,Optimal,OFF,OFF,7.45,0.346,58.5,Mendekati Panen,Mendekati Panen,946
+23,13,Mendekati Panen,11:13,57.1,27.7,6.47,Optimal,OFF,OFF,7.36,0.351,58.5,Mendekati Panen,Mendekati Panen,947
+23,13,Mendekati Panen,11:47,56.7,28.2,6.49,Optimal,OFF,OFF,7.38,0.352,58.5,Mendekati Panen,Mendekati Panen,948
+23,13,Mendekati Panen,12:22,56.3,28.5,6.24,Optimal,OFF,ON,7.41,0.352,58.6,Mendekati Panen,Mendekati Panen,949
+23,13,Mendekati Panen,12:56,55.9,28.4,5.98,Optimal,OFF,ON,7.46,0.346,59.0,Mendekati Panen,Mendekati Panen,950
+23,13,Mendekati Panen,13:30,55.5,28.3,6.0,Optimal,OFF,OFF,7.22,0.349,58.9,Mendekati Panen,Mendekati Panen,951
+23,13,Mendekati Panen,14:04,55.1,28.6,6.02,Optimal,OFF,OFF,7.41,0.351,58.9,Mendekati Panen,Mendekati Panen,952
+23,13,Mendekati Panen,14:38,54.7,28.7,6.04,Optimal,OFF,OFF,7.59,0.357,59.1,Mendekati Panen,Mendekati Panen,953
+23,13,Mendekati Panen,15:13,54.3,28.0,6.06,Optimal,OFF,OFF,7.43,0.356,59.3,Mendekati Panen,Mendekati Panen,954
+23,13,Mendekati Panen,15:47,53.9,28.4,6.08,Optimal,OFF,OFF,7.52,0.341,59.2,Mendekati Panen,Mendekati Panen,955
+23,13,Mendekati Panen,16:21,53.7,27.9,6.09,Optimal,OFF,OFF,7.49,0.339,59.4,Mendekati Panen,Mendekati Panen,956
+23,13,Mendekati Panen,16:55,53.5,27.7,6.1,Optimal,OFF,OFF,7.48,0.349,59.5,Mendekati Panen,Mendekati Panen,957
+23,13,Mendekati Panen,17:29,53.3,27.4,6.11,Optimal,OFF,OFF,7.56,0.35,59.4,Mendekati Panen,Mendekati Panen,958
+23,13,Mendekati Panen,18:04,53.1,26.7,6.12,Optimal,OFF,OFF,7.45,0.351,59.4,Mendekati Panen,Mendekati Panen,959
+23,13,Mendekati Panen,18:38,52.9,26.4,6.13,Optimal,OFF,OFF,7.46,0.372,59.5,Mendekati Panen,Mendekati Panen,960
+23,13,Mendekati Panen,19:12,52.7,26.0,6.14,Optimal,OFF,OFF,7.48,0.354,59.6,Mendekati Panen,Mendekati Panen,961
+23,13,Mendekati Panen,19:46,52.5,25.5,6.15,Optimal,OFF,OFF,7.49,0.347,59.7,Mendekati Panen,Mendekati Panen,962
+23,13,Mendekati Panen,20:20,52.3,25.6,6.16,Optimal,OFF,OFF,7.39,0.345,59.8,Mendekati Panen,Mendekati Panen,963
+23,13,Mendekati Panen,20:55,52.1,24.7,6.17,Optimal,OFF,OFF,7.51,0.345,60.0,Mendekati Panen,Mendekati Panen,964
+23,13,Mendekati Panen,21:29,51.9,24.5,6.18,Optimal,OFF,OFF,7.48,0.337,60.1,Mendekati Panen,Mendekati Panen,965
+23,13,Mendekati Panen,22:03,51.7,23.8,6.19,Optimal,OFF,OFF,7.67,0.356,59.9,Mendekati Panen,Mendekati Panen,966
+23,13,Mendekati Panen,22:37,51.5,23.3,6.2,Optimal,OFF,OFF,7.51,0.332,60.2,Mendekati Panen,Mendekati Panen,967
+23,13,Mendekati Panen,23:11,51.3,23.3,6.21,Optimal,OFF,OFF,7.46,0.354,60.4,Mendekati Panen,Mendekati Panen,968
+23,13,Mendekati Panen,23:46,51.1,22.7,6.22,Optimal,OFF,OFF,7.68,0.35,60.1,Mendekati Panen,Mendekati Panen,969
+24,14,Mendekati Panen,00:20,50.9,22.8,6.23,Optimal,OFF,OFF,7.57,0.35,60.1,Mendekati Panen,Mendekati Panen,970
+24,14,Mendekati Panen,00:54,50.7,23.0,6.24,Optimal,OFF,OFF,7.6,0.361,60.6,Mendekati Panen,Mendekati Panen,971
+24,14,Mendekati Panen,01:28,50.5,22.5,6.25,Optimal,OFF,OFF,7.47,0.357,60.5,Mendekati Panen,Mendekati Panen,972
+24,14,Mendekati Panen,02:02,50.3,22.8,6.26,Optimal,OFF,OFF,7.63,0.338,60.6,Mendekati Panen,Mendekati Panen,973
+24,14,Mendekati Panen,02:37,50.1,22.7,6.27,Optimal,OFF,OFF,7.67,0.344,60.7,Mendekati Panen,Mendekati Panen,974
+24,14,Mendekati Panen,03:11,55.6,22.7,6.28,Optimal,ON,OFF,7.74,0.34,61.0,Mendekati Panen,Mendekati Panen,975
+24,14,Mendekati Panen,03:45,60.9,23.3,6.29,Optimal,ON,OFF,7.53,0.356,61.0,Mendekati Panen,Mendekati Panen,976
+24,14,Mendekati Panen,04:19,60.7,22.9,6.3,Optimal,OFF,OFF,7.55,0.354,61.0,Mendekati Panen,Mendekati Panen,977
+24,14,Mendekati Panen,04:53,60.5,23.2,6.31,Optimal,OFF,OFF,7.74,0.352,61.2,Mendekati Panen,Mendekati Panen,978
+24,14,Mendekati Panen,05:28,60.3,23.6,6.32,Optimal,OFF,OFF,7.85,0.353,61.0,Mendekati Panen,Mendekati Panen,979
+24,14,Mendekati Panen,06:02,60.1,24.4,6.33,Optimal,OFF,OFF,7.79,0.356,61.2,Mendekati Panen,Mendekati Panen,980
+24,14,Mendekati Panen,06:36,59.9,24.7,6.34,Optimal,OFF,OFF,7.53,0.357,61.3,Mendekati Panen,Mendekati Panen,981
+24,14,Mendekati Panen,07:10,59.7,25.3,6.35,Optimal,OFF,OFF,7.75,0.346,61.6,Mendekati Panen,Mendekati Panen,982
+24,14,Mendekati Panen,07:44,59.5,25.8,6.36,Optimal,OFF,OFF,7.67,0.348,61.5,Mendekati Panen,Mendekati Panen,983
+24,14,Mendekati Panen,08:19,59.3,25.9,6.37,Optimal,OFF,OFF,7.75,0.346,61.7,Mendekati Panen,Mendekati Panen,984
+24,14,Mendekati Panen,08:53,59.1,26.5,6.38,Optimal,OFF,OFF,7.64,0.358,61.5,Mendekati Panen,Mendekati Panen,985
+24,14,Mendekati Panen,09:27,58.9,26.5,6.39,Optimal,OFF,OFF,7.7,0.353,61.9,Mendekati Panen,Mendekati Panen,986
+24,14,Mendekati Panen,10:01,58.5,27.1,6.41,Optimal,OFF,OFF,7.69,0.354,61.9,Mendekati Panen,Mendekati Panen,987
+24,14,Mendekati Panen,10:35,58.1,27.6,6.43,Optimal,OFF,OFF,7.7,0.373,61.9,Mendekati Panen,Mendekati Panen,988
+24,14,Mendekati Panen,11:10,57.7,27.8,6.45,Optimal,OFF,OFF,7.81,0.375,62.0,Mendekati Panen,Mendekati Panen,989
+24,14,Mendekati Panen,11:44,57.3,28.1,6.47,Optimal,OFF,OFF,7.66,0.34,62.0,Mendekati Panen,Mendekati Panen,990
+24,14,Mendekati Panen,12:18,56.9,28.0,6.49,Optimal,OFF,OFF,7.72,0.344,62.2,Mendekati Panen,Mendekati Panen,991
+24,14,Mendekati Panen,12:52,56.5,28.8,6.22,Optimal,OFF,ON,7.88,0.366,62.5,Mendekati Panen,Mendekati Panen,992
+24,14,Mendekati Panen,13:26,56.1,28.6,5.96,Optimal,OFF,ON,7.93,0.346,62.2,Mendekati Panen,Mendekati Panen,993
+24,14,Mendekati Panen,14:01,55.7,29.0,5.98,Optimal,OFF,OFF,7.89,0.359,62.6,Mendekati Panen,Mendekati Panen,994
+24,14,Mendekati Panen,14:35,55.3,28.7,6.0,Optimal,OFF,OFF,7.88,0.357,62.6,Mendekati Panen,Mendekati Panen,995
+24,14,Mendekati Panen,15:09,54.9,28.5,6.02,Optimal,OFF,OFF,7.82,0.35,62.7,Mendekati Panen,Mendekati Panen,996
+24,14,Mendekati Panen,15:43,54.5,28.6,6.04,Optimal,OFF,OFF,7.73,0.359,62.7,Mendekati Panen,Mendekati Panen,997
+24,14,Mendekati Panen,16:17,54.3,28.5,6.05,Optimal,OFF,OFF,7.78,0.347,62.9,Mendekati Panen,Mendekati Panen,998
+24,14,Mendekati Panen,16:52,54.1,28.2,6.06,Optimal,OFF,OFF,7.88,0.357,62.8,Mendekati Panen,Mendekati Panen,999
+24,14,Mendekati Panen,17:26,53.9,27.5,6.07,Optimal,OFF,OFF,7.87,0.364,62.9,Mendekati Panen,Mendekati Panen,1000
+24,14,Mendekati Panen,18:00,53.7,27.1,6.08,Optimal,OFF,OFF,7.94,0.349,63.0,Mendekati Panen,Mendekati Panen,1001
+24,14,Mendekati Panen,18:34,53.5,26.8,6.09,Optimal,OFF,OFF,7.91,0.349,63.1,Mendekati Panen,Mendekati Panen,1002
+24,14,Mendekati Panen,19:08,53.3,26.1,6.11,Optimal,OFF,OFF,7.83,0.363,63.0,Mendekati Panen,Mendekati Panen,1003
+24,14,Mendekati Panen,19:43,53.1,26.1,6.12,Optimal,OFF,OFF,7.84,0.357,63.1,Mendekati Panen,Mendekati Panen,1004
+24,14,Mendekati Panen,20:17,52.9,25.6,6.13,Optimal,OFF,OFF,7.89,0.358,63.3,Mendekati Panen,Mendekati Panen,1005
+24,14,Mendekati Panen,20:51,52.7,24.7,6.14,Optimal,OFF,OFF,7.87,0.369,63.6,Mendekati Panen,Mendekati Panen,1006
+24,14,Mendekati Panen,21:25,52.5,24.3,6.15,Optimal,OFF,OFF,7.89,0.374,63.5,Mendekati Panen,Mendekati Panen,1007
+24,14,Mendekati Panen,21:59,52.3,23.9,6.16,Optimal,OFF,OFF,7.9,0.36,63.6,Mendekati Panen,Mendekati Panen,1008
+24,14,Mendekati Panen,22:34,52.1,23.6,6.17,Optimal,OFF,OFF,8.01,0.365,63.6,Mendekati Panen,Mendekati Panen,1009
+24,14,Mendekati Panen,23:08,51.9,23.3,6.18,Optimal,OFF,OFF,7.98,0.375,63.6,Mendekati Panen,Mendekati Panen,1010
+24,14,Mendekati Panen,23:42,51.7,22.9,6.19,Optimal,OFF,OFF,8.01,0.359,63.7,Mendekati Panen,Mendekati Panen,1011
+25,15,Mendekati Panen,00:16,51.5,22.8,6.2,Optimal,OFF,OFF,8.05,0.351,63.7,Mendekati Panen,Mendekati Panen,1012
+25,15,Mendekati Panen,00:50,51.3,23.0,6.21,Optimal,OFF,OFF,7.98,0.359,64.0,Mendekati Panen,Mendekati Panen,1013
+25,15,Mendekati Panen,01:25,51.1,22.3,6.22,Optimal,OFF,OFF,7.89,0.364,64.0,Mendekati Panen,Mendekati Panen,1014
+25,15,Mendekati Panen,01:59,50.9,22.5,6.23,Optimal,OFF,OFF,8.08,0.369,64.1,Mendekati Panen,Mendekati Panen,1015
+25,15,Mendekati Panen,02:33,50.7,22.2,6.24,Optimal,OFF,OFF,7.96,0.365,64.3,Mendekati Panen,Mendekati Panen,1016
+25,15,Mendekati Panen,03:07,50.5,22.6,6.25,Optimal,OFF,OFF,7.94,0.356,64.4,Mendekati Panen,Mendekati Panen,1017
+25,15,Mendekati Panen,03:41,50.3,22.2,6.26,Optimal,OFF,OFF,8.0,0.359,64.3,Mendekati Panen,Mendekati Panen,1018
+25,15,Mendekati Panen,04:16,50.1,22.9,6.28,Optimal,OFF,OFF,8.19,0.353,64.6,Mendekati Panen,Mendekati Panen,1019
+25,15,Mendekati Panen,04:50,55.3,23.2,6.29,Optimal,ON,OFF,8.13,0.363,64.4,Mendekati Panen,Mendekati Panen,1020
+25,15,Mendekati Panen,05:24,60.2,23.4,6.3,Optimal,ON,OFF,7.97,0.36,64.7,Mendekati Panen,Mendekati Panen,1021
+25,15,Mendekati Panen,05:58,60.0,24.3,6.31,Optimal,OFF,OFF,8.22,0.367,64.6,Mendekati Panen,Mendekati Panen,1022
+25,15,Mendekati Panen,06:32,59.8,24.1,6.32,Optimal,OFF,OFF,8.03,0.365,64.7,Mendekati Panen,Mendekati Panen,1023
+25,15,Mendekati Panen,07:07,59.6,24.8,6.33,Optimal,OFF,OFF,8.16,0.358,64.8,Mendekati Panen,Mendekati Panen,1024
+25,15,Mendekati Panen,07:41,59.4,25.2,6.34,Optimal,OFF,OFF,8.02,0.374,65.0,Mendekati Panen,Mendekati Panen,1025
+25,15,Mendekati Panen,08:15,59.2,25.7,6.35,Optimal,OFF,OFF,8.16,0.35,65.1,Mendekati Panen,Mendekati Panen,1026
+25,15,Mendekati Panen,08:49,59.0,26.1,6.37,Optimal,OFF,OFF,8.14,0.361,64.8,Mendekati Panen,Mendekati Panen,1027
+25,15,Mendekati Panen,09:23,58.8,27.0,6.38,Optimal,OFF,OFF,8.1,0.375,65.2,Mendekati Panen,Mendekati Panen,1028
+25,15,Mendekati Panen,09:58,58.6,27.1,6.39,Optimal,OFF,OFF,8.14,0.365,65.3,Mendekati Panen,Mendekati Panen,1029
+25,15,Mendekati Panen,10:32,58.2,27.7,6.41,Optimal,OFF,OFF,8.2,0.364,65.1,Mendekati Panen,Mendekati Panen,1030
+25,15,Mendekati Panen,11:06,57.8,27.8,6.43,Optimal,OFF,OFF,8.13,0.355,65.4,Mendekati Panen,Mendekati Panen,1031
+25,15,Mendekati Panen,11:40,57.4,28.2,6.45,Optimal,OFF,OFF,8.24,0.36,65.4,Mendekati Panen,Mendekati Panen,1032
+25,15,Mendekati Panen,12:14,57.0,28.1,6.47,Optimal,OFF,OFF,8.14,0.363,65.7,Mendekati Panen,Mendekati Panen,1033
+25,15,Mendekati Panen,12:49,56.6,28.7,6.49,Optimal,OFF,OFF,8.23,0.358,65.4,Mendekati Panen,Mendekati Panen,1034
+25,15,Mendekati Panen,13:23,56.2,28.6,6.25,Optimal,OFF,ON,8.26,0.375,65.4,Mendekati Panen,Mendekati Panen,1035
+25,15,Mendekati Panen,13:57,55.8,28.9,5.99,Optimal,OFF,ON,8.19,0.364,65.9,Mendekati Panen,Mendekati Panen,1036
+25,15,Mendekati Panen,14:31,55.4,28.4,6.01,Optimal,OFF,OFF,8.26,0.385,65.8,Mendekati Panen,Mendekati Panen,1037
+25,15,Mendekati Panen,15:05,55.0,28.8,6.03,Optimal,OFF,OFF,8.21,0.363,66.0,Mendekati Panen,Mendekati Panen,1038
+25,15,Mendekati Panen,15:40,54.6,28.3,6.05,Optimal,OFF,OFF,8.27,0.378,66.0,Mendekati Panen,Mendekati Panen,1039
+25,15,Mendekati Panen,16:14,54.4,28.5,6.06,Optimal,OFF,OFF,8.2,0.366,66.1,Mendekati Panen,Mendekati Panen,1040
+25,15,Mendekati Panen,16:48,54.2,28.1,6.07,Optimal,OFF,OFF,8.23,0.359,66.1,Mendekati Panen,Mendekati Panen,1041
+25,15,Mendekati Panen,17:22,54.0,27.5,6.08,Optimal,OFF,OFF,8.25,0.364,66.4,Mendekati Panen,Mendekati Panen,1042
+25,15,Mendekati Panen,17:56,53.8,26.9,6.1,Optimal,OFF,OFF,8.17,0.356,66.4,Mendekati Panen,Mendekati Panen,1043
+25,15,Mendekati Panen,18:31,53.6,26.3,6.12,Optimal,OFF,OFF,8.14,0.352,66.2,Mendekati Panen,Mendekati Panen,1044
+25,15,Mendekati Panen,19:05,53.4,26.5,6.13,Optimal,OFF,OFF,8.32,0.379,66.6,Mendekati Panen,Mendekati Panen,1045
+25,15,Mendekati Panen,19:39,53.2,25.8,6.14,Optimal,OFF,OFF,8.24,0.366,66.5,Mendekati Panen,Mendekati Panen,1046
+25,15,Mendekati Panen,20:13,53.0,25.7,6.15,Optimal,OFF,OFF,8.37,0.371,66.6,Mendekati Panen,Mendekati Panen,1047
+25,15,Mendekati Panen,20:47,52.8,25.2,6.17,Optimal,OFF,OFF,8.18,0.364,66.6,Mendekati Panen,Mendekati Panen,1048
+25,15,Mendekati Panen,21:22,52.6,24.6,6.18,Optimal,OFF,OFF,8.19,0.375,66.8,Mendekati Panen,Mendekati Panen,1049
+25,15,Mendekati Panen,21:56,52.4,23.7,6.19,Optimal,OFF,OFF,8.26,0.362,66.9,Mendekati Panen,Mendekati Panen,1050
+25,15,Mendekati Panen,22:30,52.2,23.7,6.2,Optimal,OFF,OFF,8.21,0.372,66.8,Mendekati Panen,Mendekati Panen,1051
+25,15,Mendekati Panen,23:04,52.0,23.3,6.21,Optimal,OFF,OFF,8.44,0.369,67.0,Mendekati Panen,Mendekati Panen,1052
+25,15,Mendekati Panen,23:38,51.8,23.0,6.22,Optimal,OFF,OFF,8.33,0.355,67.1,Mendekati Panen,Mendekati Panen,1053
+26,16,Mendekati Panen,00:13,51.6,22.9,6.23,Optimal,OFF,OFF,8.46,0.374,67.1,Mendekati Panen,Mendekati Panen,1054
+26,16,Mendekati Panen,00:47,51.4,22.4,6.24,Optimal,OFF,OFF,8.37,0.365,67.3,Mendekati Panen,Mendekati Panen,1055
+26,16,Mendekati Panen,01:21,51.2,22.4,6.25,Optimal,OFF,OFF,8.33,0.365,67.0,Mendekati Panen,Mendekati Panen,1056
+26,16,Mendekati Panen,01:55,51.0,22.2,6.26,Optimal,OFF,OFF,8.35,0.359,67.3,Mendekati Panen,Mendekati Panen,1057
+26,16,Mendekati Panen,02:29,50.8,22.6,6.27,Optimal,OFF,OFF,8.37,0.359,67.5,Mendekati Panen,Mendekati Panen,1058
+26,16,Mendekati Panen,03:04,50.6,22.8,6.28,Optimal,OFF,OFF,8.35,0.353,67.5,Mendekati Panen,Mendekati Panen,1059
+26,16,Mendekati Panen,03:38,50.4,22.7,6.29,Optimal,OFF,OFF,8.35,0.359,67.5,Mendekati Panen,Mendekati Panen,1060
+26,16,Mendekati Panen,04:12,50.2,22.7,6.3,Optimal,OFF,OFF,8.42,0.368,67.5,Mendekati Panen,Mendekati Panen,1061
+26,16,Mendekati Panen,04:46,55.2,23.2,6.31,Optimal,ON,OFF,8.35,0.367,67.8,Mendekati Panen,Mendekati Panen,1062
+26,16,Mendekati Panen,05:20,60.3,23.5,6.32,Optimal,ON,OFF,8.23,0.357,67.9,Mendekati Panen,Mendekati Panen,1063
+26,16,Mendekati Panen,05:55,60.1,24.2,6.33,Optimal,OFF,OFF,8.45,0.377,67.6,Mendekati Panen,Mendekati Panen,1064
+26,16,Mendekati Panen,06:29,59.9,24.2,6.34,Optimal,OFF,OFF,8.64,0.37,67.8,Mendekati Panen,Mendekati Panen,1065
+26,16,Mendekati Panen,07:03,59.7,24.9,6.35,Optimal,OFF,OFF,8.38,0.38,68.1,Mendekati Panen,Mendekati Panen,1066
+26,16,Mendekati Panen,07:37,59.5,25.1,6.36,Optimal,OFF,OFF,8.55,0.372,68.1,Mendekati Panen,Mendekati Panen,1067
+26,16,Mendekati Panen,08:11,59.3,26.0,6.37,Optimal,OFF,OFF,8.35,0.381,68.1,Mendekati Panen,Mendekati Panen,1068
+26,16,Mendekati Panen,08:46,59.1,26.5,6.38,Optimal,OFF,OFF,8.59,0.385,68.4,Mendekati Panen,Mendekati Panen,1069
+26,16,Mendekati Panen,09:20,58.9,26.5,6.39,Optimal,OFF,OFF,8.42,0.386,68.3,Mendekati Panen,Mendekati Panen,1070
+26,16,Mendekati Panen,09:54,58.7,26.5,6.4,Optimal,OFF,OFF,8.48,0.37,68.5,Mendekati Panen,Mendekati Panen,1071
+26,16,Mendekati Panen,10:28,58.3,27.7,6.42,Optimal,OFF,OFF,8.49,0.374,68.4,Mendekati Panen,Mendekati Panen,1072
+26,16,Mendekati Panen,11:02,57.9,27.9,6.44,Optimal,OFF,OFF,8.61,0.368,68.6,Mendekati Panen,Mendekati Panen,1073
+26,16,Mendekati Panen,11:37,57.5,27.9,6.46,Optimal,OFF,OFF,8.43,0.376,68.3,Mendekati Panen,Mendekati Panen,1074
+26,16,Mendekati Panen,12:11,57.1,28.0,6.48,Optimal,OFF,OFF,8.49,0.361,68.6,Mendekati Panen,Mendekati Panen,1075
+26,16,Mendekati Panen,12:45,56.7,28.6,6.5,Optimal,OFF,OFF,8.62,0.377,68.7,Mendekati Panen,Mendekati Panen,1076
+26,16,Mendekati Panen,13:19,56.3,28.6,6.22,Optimal,OFF,ON,8.59,0.386,68.8,Mendekati Panen,Mendekati Panen,1077
+26,16,Mendekati Panen,13:53,55.9,29.0,5.96,Optimal,OFF,ON,8.6,0.386,68.9,Mendekati Panen,Mendekati Panen,1078
+26,16,Mendekati Panen,14:28,55.5,28.7,5.98,Optimal,OFF,OFF,8.45,0.392,68.9,Mendekati Panen,Mendekati Panen,1079
+26,16,Mendekati Panen,15:02,55.1,28.6,6.0,Optimal,OFF,OFF,8.48,0.377,68.8,Mendekati Panen,Mendekati Panen,1080
+26,16,Mendekati Panen,15:36,54.7,28.4,6.02,Optimal,OFF,OFF,8.45,0.388,69.1,Mendekati Panen,Mendekati Panen,1081
+26,16,Mendekati Panen,16:10,54.5,28.5,6.03,Optimal,OFF,OFF,8.6,0.374,69.1,Mendekati Panen,Mendekati Panen,1082
+26,16,Mendekati Panen,16:44,54.3,28.3,6.04,Optimal,OFF,OFF,8.69,0.372,69.2,Mendekati Panen,Mendekati Panen,1083
+26,16,Mendekati Panen,17:19,54.1,27.2,6.05,Optimal,OFF,OFF,8.6,0.383,69.4,Mendekati Panen,Mendekati Panen,1084
+26,16,Mendekati Panen,17:53,53.9,27.2,6.06,Optimal,OFF,OFF,8.62,0.37,69.4,Mendekati Panen,Mendekati Panen,1085
+26,16,Mendekati Panen,18:27,53.7,27.0,6.07,Optimal,OFF,OFF,8.79,0.382,69.5,Mendekati Panen,Mendekati Panen,1086
+26,16,Mendekati Panen,19:01,53.5,26.6,6.08,Optimal,OFF,OFF,8.6,0.357,69.6,Mendekati Panen,Mendekati Panen,1087
+26,16,Mendekati Panen,19:35,53.3,26.0,6.09,Optimal,OFF,OFF,8.46,0.38,69.8,Mendekati Panen,Mendekati Panen,1088
+26,16,Mendekati Panen,20:10,53.1,25.3,6.1,Optimal,OFF,OFF,8.67,0.374,69.6,Mendekati Panen,Mendekati Panen,1089
+26,16,Mendekati Panen,20:44,52.9,24.8,6.11,Optimal,OFF,OFF,8.54,0.374,69.8,Mendekati Panen,Mendekati Panen,1090
+26,16,Mendekati Panen,21:18,52.7,24.3,6.12,Optimal,OFF,OFF,8.6,0.369,70.1,Mendekati Panen,Mendekati Panen,1091
+26,16,Mendekati Panen,21:52,52.5,24.3,6.13,Optimal,OFF,OFF,8.68,0.379,69.9,Mendekati Panen,Mendekati Panen,1092
+26,16,Mendekati Panen,22:26,52.3,23.6,6.14,Optimal,OFF,OFF,8.81,0.367,70.2,Mendekati Panen,Mendekati Panen,1093
+26,16,Mendekati Panen,23:01,52.1,23.4,6.15,Optimal,OFF,OFF,8.63,0.385,69.8,Mendekati Panen,Mendekati Panen,1094
+26,16,Mendekati Panen,23:35,51.9,22.9,6.16,Optimal,OFF,OFF,8.67,0.381,70.2,Mendekati Panen,Mendekati Panen,1095
+27,17,Mendekati Panen,00:09,51.7,22.9,6.17,Optimal,OFF,OFF,8.7,0.386,70.3,Mendekati Panen,Mendekati Panen,1096
+27,17,Mendekati Panen,00:43,51.5,22.7,6.18,Optimal,OFF,OFF,8.66,0.376,70.3,Mendekati Panen,Mendekati Panen,1097
+27,17,Mendekati Panen,01:17,51.3,22.7,6.19,Optimal,OFF,OFF,8.72,0.374,70.3,Mendekati Panen,Mendekati Panen,1098
+27,17,Mendekati Panen,01:52,51.1,22.1,6.2,Optimal,OFF,OFF,8.66,0.377,70.5,Mendekati Panen,Mendekati Panen,1099
+27,17,Mendekati Panen,02:26,50.9,22.6,6.21,Optimal,OFF,OFF,8.82,0.37,70.4,Mendekati Panen,Mendekati Panen,1100
+27,17,Mendekati Panen,03:00,50.7,22.9,6.22,Optimal,OFF,OFF,8.62,0.377,70.4,Mendekati Panen,Mendekati Panen,1101
+27,17,Mendekati Panen,03:34,50.5,22.7,6.23,Optimal,OFF,OFF,8.72,0.388,70.8,Mendekati Panen,Mendekati Panen,1102
+27,17,Mendekati Panen,04:08,50.3,23.3,6.24,Optimal,OFF,OFF,8.79,0.388,70.7,Mendekati Panen,Mendekati Panen,1103
+27,17,Mendekati Panen,04:43,50.1,23.6,6.25,Optimal,OFF,OFF,8.84,0.382,70.5,Mendekati Panen,Mendekati Panen,1104
+27,17,Mendekati Panen,05:17,55.1,23.5,6.26,Optimal,ON,OFF,8.68,0.394,71.1,Mendekati Panen,Mendekati Panen,1105
+27,17,Mendekati Panen,05:51,60.2,23.8,6.27,Optimal,ON,OFF,8.81,0.387,71.0,Mendekati Panen,Mendekati Panen,1106
+27,17,Mendekati Panen,06:25,60.0,25.0,6.28,Optimal,OFF,OFF,8.75,0.368,70.8,Mendekati Panen,Mendekati Panen,1107
+27,17,Mendekati Panen,06:59,59.8,24.6,6.29,Optimal,OFF,OFF,8.83,0.376,71.1,Mendekati Panen,Mendekati Panen,1108
+27,17,Mendekati Panen,07:34,59.6,25.4,6.3,Optimal,OFF,OFF,8.83,0.365,70.9,Mendekati Panen,Mendekati Panen,1109
+27,17,Mendekati Panen,08:08,59.4,25.8,6.32,Optimal,OFF,OFF,8.82,0.387,71.2,Mendekati Panen,Mendekati Panen,1110
+27,17,Mendekati Panen,08:42,59.2,26.2,6.33,Optimal,OFF,OFF,8.85,0.398,71.3,Mendekati Panen,Mendekati Panen,1111
+27,17,Mendekati Panen,09:16,59.0,27.0,6.34,Optimal,OFF,OFF,8.82,0.364,71.2,Mendekati Panen,Mendekati Panen,1112
+27,17,Mendekati Panen,09:50,58.8,26.8,6.35,Optimal,OFF,OFF,8.85,0.388,71.4,Mendekati Panen,Mendekati Panen,1113
+27,17,Mendekati Panen,10:25,58.4,27.7,6.37,Optimal,OFF,OFF,8.81,0.387,71.4,Mendekati Panen,Mendekati Panen,1114
+27,17,Mendekati Panen,10:59,58.0,28.0,6.39,Optimal,OFF,OFF,8.9,0.381,71.5,Mendekati Panen,Mendekati Panen,1115
+27,17,Mendekati Panen,11:33,57.6,28.3,6.41,Optimal,OFF,OFF,8.96,0.394,71.8,Mendekati Panen,Mendekati Panen,1116
+27,17,Mendekati Panen,12:07,57.2,28.3,6.43,Optimal,OFF,OFF,8.79,0.363,71.9,Mendekati Panen,Mendekati Panen,1117
+27,17,Mendekati Panen,12:41,56.8,28.3,6.45,Optimal,OFF,OFF,8.92,0.379,71.6,Mendekati Panen,Mendekati Panen,1118
+27,17,Mendekati Panen,13:16,56.4,28.7,6.47,Optimal,OFF,OFF,8.71,0.371,71.9,Mendekati Panen,Mendekati Panen,1119
+27,17,Mendekati Panen,13:50,56.0,28.3,6.49,Optimal,OFF,OFF,8.84,0.399,72.1,Mendekati Panen,Mendekati Panen,1120
+27,17,Mendekati Panen,14:24,55.6,28.5,6.24,Optimal,OFF,ON,8.77,0.383,72.0,Mendekati Panen,Mendekati Panen,1121
+27,17,Mendekati Panen,14:58,55.2,28.5,6.0,Optimal,OFF,ON,8.91,0.386,71.9,Mendekati Panen,Mendekati Panen,1122
+27,17,Mendekati Panen,15:32,54.8,28.7,6.02,Optimal,OFF,OFF,8.88,0.378,72.0,Mendekati Panen,Mendekati Panen,1123
+27,17,Mendekati Panen,16:07,54.6,28.7,6.04,Optimal,OFF,OFF,8.95,0.384,72.2,Mendekati Panen,Mendekati Panen,1124
+27,17,Mendekati Panen,16:41,54.4,28.5,6.05,Optimal,OFF,OFF,8.86,0.384,72.0,Mendekati Panen,Mendekati Panen,1125
+27,17,Mendekati Panen,17:15,54.2,27.6,6.06,Optimal,OFF,OFF,8.91,0.379,72.4,Mendekati Panen,Mendekati Panen,1126
+27,17,Mendekati Panen,17:49,54.0,27.1,6.07,Optimal,OFF,OFF,8.96,0.384,72.5,Mendekati Panen,Mendekati Panen,1127
+27,17,Mendekati Panen,18:23,53.8,27.1,6.08,Optimal,OFF,OFF,8.84,0.388,72.5,Mendekati Panen,Mendekati Panen,1128
+27,17,Mendekati Panen,18:58,53.6,26.1,6.09,Optimal,OFF,OFF,8.88,0.389,72.4,Mendekati Panen,Mendekati Panen,1129
+27,17,Mendekati Panen,19:32,53.4,25.9,6.1,Optimal,OFF,OFF,8.96,0.379,72.6,Mendekati Panen,Mendekati Panen,1130
+27,17,Mendekati Panen,20:06,53.2,25.6,6.11,Optimal,OFF,OFF,9.11,0.38,72.7,Mendekati Panen,Mendekati Panen,1131
+27,17,Mendekati Panen,20:40,52.9,25.3,6.12,Optimal,OFF,OFF,9.01,0.379,72.7,Mendekati Panen,Mendekati Panen,1132
+27,17,Mendekati Panen,21:14,52.7,24.5,6.13,Optimal,OFF,OFF,8.86,0.393,72.8,Mendekati Panen,Mendekati Panen,1133
+27,17,Mendekati Panen,21:49,52.5,24.3,6.14,Optimal,OFF,OFF,9.01,0.376,72.8,Mendekati Panen,Mendekati Panen,1134
+27,17,Mendekati Panen,22:23,52.3,23.6,6.15,Optimal,OFF,OFF,9.1,0.38,73.1,Mendekati Panen,Mendekati Panen,1135
+27,17,Mendekati Panen,22:57,52.1,23.7,6.16,Optimal,OFF,OFF,9.21,0.4,73.0,Mendekati Panen,Mendekati Panen,1136
+27,17,Mendekati Panen,23:31,51.9,23.2,6.17,Optimal,OFF,OFF,8.95,0.37,72.9,Mendekati Panen,Mendekati Panen,1137
+28,18,Mendekati Panen,00:05,51.7,22.9,6.18,Optimal,OFF,OFF,8.93,0.38,73.2,Mendekati Panen,Mendekati Panen,1138
+28,18,Mendekati Panen,00:40,51.5,22.7,6.19,Optimal,OFF,OFF,9.07,0.398,73.1,Mendekati Panen,Mendekati Panen,1139
+28,18,Mendekati Panen,01:14,51.3,22.5,6.2,Optimal,OFF,OFF,9.11,0.397,73.4,Mendekati Panen,Mendekati Panen,1140
+28,18,Mendekati Panen,01:48,51.1,22.1,6.21,Optimal,OFF,OFF,9.11,0.384,73.4,Mendekati Panen,Mendekati Panen,1141
+28,18,Mendekati Panen,02:22,50.9,22.2,6.22,Optimal,OFF,OFF,9.0,0.379,73.2,Mendekati Panen,Mendekati Panen,1142
+28,18,Mendekati Panen,02:56,50.7,22.6,6.24,Optimal,OFF,OFF,9.06,0.396,73.5,Mendekati Panen,Mendekati Panen,1143
+28,18,Mendekati Panen,03:31,50.5,22.8,6.25,Optimal,OFF,OFF,9.11,0.383,73.5,Mendekati Panen,Mendekati Panen,1144
+28,18,Mendekati Panen,04:05,50.3,22.9,6.26,Optimal,OFF,OFF,9.07,0.403,73.7,Mendekati Panen,Mendekati Panen,1145
+28,18,Mendekati Panen,04:39,50.1,23.5,6.27,Optimal,OFF,OFF,9.16,0.4,73.4,Mendekati Panen,Mendekati Panen,1146
+28,18,Mendekati Panen,05:13,55.2,23.2,6.28,Optimal,ON,OFF,8.99,0.383,73.6,Mendekati Panen,Mendekati Panen,1147
+28,18,Mendekati Panen,05:47,60.4,24.4,6.29,Optimal,ON,OFF,9.17,0.396,73.9,Mendekati Panen,Mendekati Panen,1148
+28,18,Mendekati Panen,06:22,60.2,24.2,6.3,Optimal,OFF,OFF,9.06,0.388,73.9,Mendekati Panen,Mendekati Panen,1149
+28,18,Mendekati Panen,06:56,60.0,24.9,6.31,Optimal,OFF,OFF,9.09,0.394,74.0,Mendekati Panen,Mendekati Panen,1150
+28,18,Mendekati Panen,07:30,59.8,25.5,6.32,Optimal,OFF,OFF,9.23,0.391,74.0,Mendekati Panen,Mendekati Panen,1151
+28,18,Mendekati Panen,08:04,59.6,25.8,6.33,Optimal,OFF,OFF,9.16,0.389,74.0,Mendekati Panen,Mendekati Panen,1152
+28,18,Mendekati Panen,08:38,59.4,26.4,6.35,Optimal,OFF,OFF,9.0,0.385,74.1,Mendekati Panen,Mendekati Panen,1153
+28,18,Mendekati Panen,09:13,59.2,26.8,6.36,Optimal,OFF,OFF,9.05,0.38,74.2,Mendekati Panen,Mendekati Panen,1154
+28,18,Mendekati Panen,09:47,59.0,26.7,6.37,Optimal,OFF,OFF,9.07,0.402,74.4,Mendekati Panen,Mendekati Panen,1155
+28,18,Mendekati Panen,10:21,58.6,27.0,6.39,Optimal,OFF,OFF,9.09,0.396,74.3,Mendekati Panen,Mendekati Panen,1156
+28,18,Mendekati Panen,10:55,58.2,27.8,6.41,Optimal,OFF,OFF,9.12,0.39,74.4,Mendekati Panen,Mendekati Panen,1157
+28,18,Mendekati Panen,11:29,57.8,27.8,6.43,Optimal,OFF,OFF,9.2,0.398,74.5,Mendekati Panen,Mendekati Panen,1158
+28,18,Mendekati Panen,12:04,57.4,28.3,6.45,Optimal,OFF,OFF,9.17,0.406,74.6,Mendekati Panen,Mendekati Panen,1159
+28,18,Mendekati Panen,12:38,57.0,28.8,6.47,Optimal,OFF,OFF,9.19,0.392,74.5,Mendekati Panen,Mendekati Panen,1160
+28,18,Mendekati Panen,13:12,56.6,28.5,6.49,Optimal,OFF,OFF,9.02,0.4,74.5,Mendekati Panen,Mendekati Panen,1161
+28,18,Mendekati Panen,13:46,56.2,28.4,6.21,Optimal,OFF,ON,9.26,0.407,74.8,Mendekati Panen,Mendekati Panen,1162
+28,18,Mendekati Panen,14:20,55.8,28.7,5.96,Optimal,OFF,ON,9.15,0.388,74.5,Mendekati Panen,Mendekati Panen,1163
+28,18,Mendekati Panen,14:55,55.4,28.6,5.98,Optimal,OFF,OFF,9.28,0.387,75.0,Mendekati Panen,Mendekati Panen,1164
+28,18,Mendekati Panen,15:29,55.0,28.1,6.0,Optimal,OFF,OFF,9.08,0.413,74.9,Mendekati Panen,Mendekati Panen,1165
+28,18,Mendekati Panen,16:03,54.8,28.1,6.01,Optimal,OFF,OFF,9.21,0.392,74.9,Mendekati Panen,Mendekati Panen,1166
+28,18,Mendekati Panen,16:37,54.6,28.1,6.02,Optimal,OFF,OFF,9.22,0.373,75.1,Mendekati Panen,Mendekati Panen,1167
+28,18,Mendekati Panen,17:11,54.4,27.5,6.03,Optimal,OFF,OFF,9.16,0.4,75.0,Mendekati Panen,Mendekati Panen,1168
+28,18,Mendekati Panen,17:46,54.2,27.7,6.04,Optimal,OFF,OFF,9.3,0.388,75.1,Mendekati Panen,Mendekati Panen,1169
+28,18,Mendekati Panen,18:20,54.0,26.8,6.05,Optimal,OFF,OFF,9.1,0.392,75.3,Mendekati Panen,Mendekati Panen,1170
+28,18,Mendekati Panen,18:54,53.8,26.5,6.06,Optimal,OFF,OFF,9.25,0.397,75.3,Mendekati Panen,Mendekati Panen,1171
+28,18,Mendekati Panen,19:28,53.6,25.9,6.07,Optimal,OFF,OFF,9.22,0.388,75.5,Mendekati Panen,Mendekati Panen,1172
+28,18,Mendekati Panen,20:02,53.4,24.9,6.08,Optimal,OFF,OFF,9.14,0.395,75.5,Mendekati Panen,Mendekati Panen,1173
+28,18,Mendekati Panen,20:37,53.2,25.2,6.09,Optimal,OFF,OFF,9.22,0.398,75.6,Mendekati Panen,Mendekati Panen,1174
+28,18,Mendekati Panen,21:11,53.0,24.5,6.1,Optimal,OFF,OFF,9.12,0.402,75.4,Mendekati Panen,Mendekati Panen,1175
+28,18,Mendekati Panen,21:45,52.8,24.0,6.11,Optimal,OFF,OFF,9.29,0.397,75.4,Mendekati Panen,Mendekati Panen,1176
+28,18,Mendekati Panen,22:19,52.6,23.7,6.12,Optimal,OFF,OFF,9.29,0.402,75.7,Mendekati Panen,Mendekati Panen,1177
+28,18,Mendekati Panen,22:53,52.4,23.4,6.13,Optimal,OFF,OFF,9.36,0.404,75.8,Mendekati Panen,Mendekati Panen,1178
+28,18,Mendekati Panen,23:28,52.2,23.4,6.14,Optimal,OFF,OFF,9.26,0.396,75.7,Mendekati Panen,Mendekati Panen,1179
+29,19,Mendekati Panen,00:02,52.0,23.1,6.15,Optimal,OFF,OFF,9.38,0.377,76.1,Mendekati Panen,Mendekati Panen,1180
+29,19,Mendekati Panen,00:36,51.8,22.6,6.16,Optimal,OFF,OFF,9.33,0.393,76.0,Mendekati Panen,Mendekati Panen,1181
+29,19,Mendekati Panen,01:10,51.6,22.7,6.17,Optimal,OFF,OFF,9.33,0.408,75.8,Mendekati Panen,Mendekati Panen,1182
+29,19,Mendekati Panen,01:44,51.4,22.5,6.18,Optimal,OFF,OFF,9.28,0.38,76.1,Mendekati Panen,Mendekati Panen,1183
+29,19,Mendekati Panen,02:19,51.2,22.6,6.19,Optimal,OFF,OFF,9.44,0.413,76.1,Mendekati Panen,Mendekati Panen,1184
+29,19,Mendekati Panen,02:53,51.0,22.3,6.2,Optimal,OFF,OFF,9.4,0.39,76.3,Mendekati Panen,Mendekati Panen,1185
+29,19,Mendekati Panen,03:27,50.8,22.5,6.21,Optimal,OFF,OFF,9.18,0.393,76.6,Mendekati Panen,Mendekati Panen,1186
+29,19,Mendekati Panen,04:01,50.6,22.9,6.22,Optimal,OFF,OFF,9.37,0.396,76.4,Mendekati Panen,Mendekati Panen,1187
+29,19,Mendekati Panen,04:35,50.4,23.0,6.23,Optimal,OFF,OFF,9.44,0.39,76.5,Mendekati Panen,Mendekati Panen,1188
+29,19,Mendekati Panen,05:10,50.2,23.4,6.24,Optimal,OFF,OFF,9.31,0.401,76.4,Mendekati Panen,Mendekati Panen,1189
+29,19,Mendekati Panen,05:44,55.5,23.7,6.25,Optimal,ON,OFF,9.38,0.396,76.2,Mendekati Panen,Mendekati Panen,1190
+29,19,Mendekati Panen,06:18,60.6,23.9,6.26,Optimal,ON,OFF,9.48,0.401,76.7,Mendekati Panen,Mendekati Panen,1191
+29,19,Mendekati Panen,06:52,60.4,24.7,6.27,Optimal,OFF,OFF,9.6,0.412,76.6,Siap Panen,Siap Panen,1192
+29,19,Mendekati Panen,07:26,60.2,25.2,6.28,Optimal,OFF,OFF,9.36,0.403,76.7,Mendekati Panen,Mendekati Panen,1193
+29,19,Mendekati Panen,08:01,60.0,25.6,6.29,Optimal,OFF,OFF,9.44,0.403,76.7,Mendekati Panen,Mendekati Panen,1194
+29,19,Mendekati Panen,08:35,59.8,26.4,6.3,Optimal,OFF,OFF,9.42,0.396,76.9,Mendekati Panen,Mendekati Panen,1195
+29,19,Mendekati Panen,09:09,59.6,26.3,6.31,Optimal,OFF,OFF,9.43,0.406,76.7,Mendekati Panen,Mendekati Panen,1196
+29,19,Mendekati Panen,09:43,59.4,27.2,6.32,Optimal,OFF,OFF,9.44,0.373,76.8,Mendekati Panen,Mendekati Panen,1197
+29,19,Mendekati Panen,10:17,59.0,27.2,6.34,Optimal,OFF,OFF,9.41,0.39,76.8,Mendekati Panen,Mendekati Panen,1198
+29,19,Mendekati Panen,10:52,58.6,27.6,6.36,Optimal,OFF,OFF,9.41,0.393,77.0,Mendekati Panen,Mendekati Panen,1199
+29,19,Mendekati Panen,11:26,58.2,28.1,6.38,Optimal,OFF,OFF,9.57,0.389,77.0,Siap Panen,Siap Panen,1200
+29,19,Mendekati Panen,11:59,57.8,28.2,6.4,Optimal,OFF,OFF,9.31,0.388,77.3,Mendekati Panen,Mendekati Panen,1201
+29,19,Mendekati Panen,12:34,57.4,28.3,6.42,Optimal,OFF,OFF,9.33,0.402,77.2,Mendekati Panen,Mendekati Panen,1202
+29,19,Mendekati Panen,13:08,57.0,28.5,6.44,Optimal,OFF,OFF,9.54,0.407,77.3,Siap Panen,Siap Panen,1203
+29,19,Mendekati Panen,13:43,56.6,28.4,6.46,Optimal,OFF,OFF,9.54,0.417,77.5,Siap Panen,Siap Panen,1204
+29,19,Mendekati Panen,14:17,56.2,28.7,6.48,Optimal,OFF,OFF,9.35,0.398,77.5,Mendekati Panen,Mendekati Panen,1205
+29,19,Mendekati Panen,14:51,55.8,28.5,6.23,Optimal,OFF,ON,9.46,0.39,77.3,Mendekati Panen,Mendekati Panen,1206
+29,19,Mendekati Panen,15:25,55.4,28.2,5.99,Optimal,OFF,ON,9.52,0.394,77.6,Siap Panen,Siap Panen,1207
+29,19,Mendekati Panen,15:59,55.0,28.6,6.01,Optimal,OFF,OFF,9.49,0.389,77.8,Mendekati Panen,Mendekati Panen,1208
+29,19,Mendekati Panen,16:34,54.8,27.9,6.02,Optimal,OFF,OFF,9.47,0.407,77.7,Mendekati Panen,Mendekati Panen,1209
+29,19,Mendekati Panen,17:08,54.6,28.1,6.03,Optimal,OFF,OFF,9.48,0.4,77.7,Mendekati Panen,Mendekati Panen,1210
+29,19,Mendekati Panen,17:42,54.4,27.3,6.04,Optimal,OFF,OFF,9.69,0.403,77.8,Siap Panen,Siap Panen,1211
+29,19,Mendekati Panen,18:16,54.2,27.1,6.05,Optimal,OFF,OFF,9.57,0.397,77.7,Siap Panen,Siap Panen,1212
+29,19,Mendekati Panen,18:50,54.0,26.5,6.06,Optimal,OFF,OFF,9.57,0.403,77.9,Siap Panen,Siap Panen,1213
+29,19,Mendekati Panen,19:25,53.8,26.4,6.07,Optimal,OFF,OFF,9.52,0.4,77.7,Siap Panen,Siap Panen,1214
+29,19,Mendekati Panen,19:59,53.6,25.9,6.08,Optimal,OFF,OFF,9.67,0.394,78.0,Siap Panen,Siap Panen,1215
+29,19,Mendekati Panen,20:33,53.4,25.1,6.09,Optimal,OFF,OFF,9.7,0.397,78.1,Siap Panen,Siap Panen,1216
+29,19,Mendekati Panen,21:07,53.2,24.3,6.1,Optimal,OFF,OFF,9.58,0.398,78.1,Siap Panen,Siap Panen,1217
+29,19,Mendekati Panen,21:41,53.0,24.8,6.11,Optimal,OFF,OFF,9.5,0.4,78.1,Siap Panen,Siap Panen,1218
+29,19,Mendekati Panen,22:16,52.8,23.8,6.12,Optimal,OFF,OFF,9.67,0.386,78.2,Siap Panen,Siap Panen,1219
+29,19,Mendekati Panen,22:50,52.6,23.4,6.13,Optimal,OFF,OFF,9.47,0.401,78.1,Mendekati Panen,Mendekati Panen,1220
+29,19,Mendekati Panen,23:24,52.4,23.3,6.14,Optimal,OFF,OFF,9.62,0.394,78.3,Siap Panen,Siap Panen,1221
+29,19,Mendekati Panen,23:58,52.2,22.6,6.15,Optimal,OFF,OFF,9.83,0.401,78.4,Siap Panen,Siap Panen,1222
+30,20,Mendekati Panen,00:32,52.0,22.3,6.16,Optimal,OFF,OFF,9.57,0.411,78.4,Siap Panen,Siap Panen,1223
+30,20,Mendekati Panen,01:07,51.8,22.5,6.17,Optimal,OFF,OFF,9.7,0.393,78.3,Siap Panen,Siap Panen,1224
+30,20,Mendekati Panen,01:41,51.6,22.3,6.18,Optimal,OFF,OFF,9.51,0.396,78.5,Siap Panen,Siap Panen,1225
+30,20,Mendekati Panen,02:15,51.4,22.2,6.2,Optimal,OFF,OFF,9.56,0.399,78.5,Siap Panen,Siap Panen,1226
+30,20,Mendekati Panen,02:49,51.2,22.5,6.21,Optimal,OFF,OFF,9.61,0.392,78.8,Siap Panen,Siap Panen,1227
+30,20,Mendekati Panen,03:23,51.0,22.7,6.22,Optimal,OFF,OFF,9.66,0.417,78.6,Siap Panen,Siap Panen,1228
+30,20,Mendekati Panen,03:58,50.8,22.8,6.23,Optimal,OFF,OFF,9.62,0.399,78.7,Siap Panen,Siap Panen,1229
+30,20,Mendekati Panen,04:32,50.6,23.4,6.24,Optimal,OFF,OFF,9.72,0.4,78.7,Siap Panen,Siap Panen,1230
+30,20,Mendekati Panen,05:06,50.4,23.3,6.25,Optimal,OFF,OFF,9.62,0.398,79.1,Siap Panen,Siap Panen,1231
+30,20,Mendekati Panen,05:40,50.2,23.2,6.26,Optimal,OFF,OFF,9.68,0.408,78.9,Siap Panen,Siap Panen,1232
+30,20,Mendekati Panen,06:14,50.0,24.1,6.27,Optimal,OFF,OFF,9.61,0.396,78.9,Siap Panen,Siap Panen,1233
+30,20,Mendekati Panen,06:49,55.2,25.0,6.28,Optimal,ON,OFF,9.58,0.406,79.2,Siap Panen,Siap Panen,1234
+30,20,Mendekati Panen,07:23,60.5,25.0,6.29,Optimal,ON,OFF,9.56,0.404,79.1,Siap Panen,Siap Panen,1235
+30,20,Mendekati Panen,07:57,60.3,25.5,6.3,Optimal,OFF,OFF,9.66,0.391,78.9,Siap Panen,Siap Panen,1236
+30,20,Mendekati Panen,08:31,60.1,26.3,6.31,Optimal,OFF,OFF,9.66,0.399,79.1,Siap Panen,Siap Panen,1237
+30,20,Mendekati Panen,09:05,59.9,26.4,6.32,Optimal,OFF,OFF,9.68,0.408,79.2,Siap Panen,Siap Panen,1238
+30,20,Mendekati Panen,09:40,59.7,27.1,6.33,Optimal,OFF,OFF,9.75,0.403,79.2,Siap Panen,Siap Panen,1239
+30,20,Mendekati Panen,10:14,59.3,27.5,6.35,Optimal,OFF,OFF,9.87,0.391,79.2,Siap Panen,Siap Panen,1240
+30,20,Mendekati Panen,10:48,58.9,27.9,6.37,Optimal,OFF,OFF,9.72,0.397,79.4,Siap Panen,Siap Panen,1241
+30,20,Mendekati Panen,11:22,58.5,27.7,6.39,Optimal,OFF,OFF,9.8,0.407,79.3,Siap Panen,Siap Panen,1242
+30,20,Mendekati Panen,11:56,58.1,28.2,6.41,Optimal,OFF,OFF,9.69,0.395,79.5,Siap Panen,Siap Panen,1243
+30,20,Mendekati Panen,12:31,57.7,28.3,6.43,Optimal,OFF,OFF,9.63,0.387,79.6,Siap Panen,Siap Panen,1244
+30,20,Mendekati Panen,13:05,57.3,28.5,6.45,Optimal,OFF,OFF,9.8,0.404,79.8,Siap Panen,Siap Panen,1245
+30,20,Mendekati Panen,13:39,56.9,28.8,6.47,Optimal,OFF,OFF,9.82,0.408,79.7,Siap Panen,Siap Panen,1246
+30,20,Mendekati Panen,14:13,56.5,28.5,6.49,Optimal,OFF,OFF,9.75,0.416,79.7,Siap Panen,Siap Panen,1247
+30,20,Mendekati Panen,14:47,56.1,28.3,6.23,Optimal,OFF,ON,9.75,0.401,79.9,Siap Panen,Siap Panen,1248
+30,20,Mendekati Panen,15:22,55.7,28.3,5.98,Optimal,OFF,ON,9.72,0.402,79.8,Siap Panen,Siap Panen,1249
+30,20,Mendekati Panen,15:56,55.4,28.4,6.0,Optimal,OFF,OFF,9.74,0.417,79.8,Siap Panen,Siap Panen,1250
+30,20,Mendekati Panen,16:30,55.2,28.1,6.01,Optimal,OFF,OFF,9.81,0.399,79.9,Siap Panen,Siap Panen,1251
+30,20,Mendekati Panen,17:04,55.0,27.6,6.03,Optimal,OFF,OFF,9.86,0.414,80.1,Siap Panen,Siap Panen,1252
+30,20,Mendekati Panen,17:38,54.8,27.0,6.04,Optimal,OFF,OFF,9.73,0.413,80.1,Siap Panen,Siap Panen,1253
+30,20,Mendekati Panen,18:13,54.6,27.4,6.05,Optimal,OFF,OFF,9.77,0.417,79.9,Siap Panen,Siap Panen,1254
+30,20,Mendekati Panen,18:47,54.4,26.1,6.06,Optimal,OFF,OFF,9.81,0.413,80.1,Siap Panen,Siap Panen,1255
+30,20,Mendekati Panen,19:21,54.2,25.7,6.07,Optimal,OFF,OFF,9.73,0.415,80.2,Siap Panen,Siap Panen,1256
+30,20,Mendekati Panen,19:55,54.0,25.7,6.08,Optimal,OFF,OFF,9.79,0.418,80.0,Siap Panen,Siap Panen,1257
+30,20,Mendekati Panen,20:29,53.8,25.4,6.09,Optimal,OFF,OFF,9.84,0.401,80.4,Siap Panen,Siap Panen,1258
+30,20,Mendekati Panen,21:04,53.6,24.9,6.1,Optimal,OFF,OFF,9.79,0.406,80.4,Siap Panen,Siap Panen,1259
+30,20,Mendekati Panen,21:38,53.4,24.5,6.11,Optimal,OFF,OFF,9.81,0.4,80.3,Siap Panen,Siap Panen,1260
+30,20,Mendekati Panen,22:12,53.2,23.9,6.12,Optimal,OFF,OFF,9.77,0.411,80.4,Siap Panen,Siap Panen,1261
+30,20,Mendekati Panen,22:46,53.0,23.5,6.13,Optimal,OFF,OFF,9.92,0.403,80.6,Siap Panen,Siap Panen,1262
+30,20,Mendekati Panen,23:20,52.8,23.2,6.14,Optimal,OFF,OFF,9.81,0.419,80.6,Siap Panen,Siap Panen,1263
+30,20,Mendekati Panen,23:55,52.6,23.1,6.15,Optimal,OFF,OFF,9.75,0.411,80.7,Siap Panen,Siap Panen,1264
+31,21,Mendekati Panen,00:29,52.4,22.9,6.16,Optimal,OFF,OFF,9.94,0.401,80.7,Siap Panen,Siap Panen,1265
+31,21,Mendekati Panen,01:03,52.2,22.9,6.17,Optimal,OFF,OFF,9.8,0.41,80.6,Siap Panen,Siap Panen,1266
+31,21,Mendekati Panen,01:37,52.0,22.5,6.18,Optimal,OFF,OFF,9.93,0.402,80.9,Siap Panen,Siap Panen,1267
+31,21,Mendekati Panen,02:11,51.8,22.4,6.19,Optimal,OFF,OFF,10.0,0.409,80.8,Siap Panen,Siap Panen,1268
+31,21,Mendekati Panen,02:46,51.6,22.9,6.2,Optimal,OFF,OFF,9.76,0.411,80.9,Siap Panen,Siap Panen,1269
+31,21,Mendekati Panen,03:20,51.4,23.0,6.21,Optimal,OFF,OFF,9.89,0.409,80.8,Siap Panen,Siap Panen,1270
+31,21,Mendekati Panen,03:54,51.2,23.5,6.22,Optimal,OFF,OFF,9.95,0.414,81.0,Siap Panen,Siap Panen,1271
+31,21,Mendekati Panen,04:28,51.0,23.0,6.23,Optimal,OFF,OFF,9.84,0.42,81.1,Siap Panen,Siap Panen,1272
+31,21,Mendekati Panen,05:02,50.8,23.6,6.24,Optimal,OFF,OFF,9.94,0.415,81.0,Siap Panen,Siap Panen,1273
+31,21,Mendekati Panen,05:37,50.6,23.8,6.25,Optimal,OFF,OFF,10.1,0.397,81.0,Siap Panen,Siap Panen,1274
+31,21,Mendekati Panen,06:11,50.4,24.5,6.26,Optimal,OFF,OFF,9.97,0.42,81.2,Siap Panen,Siap Panen,1275
+31,21,Mendekati Panen,06:45,50.2,25.2,6.27,Optimal,OFF,OFF,10.02,0.416,81.2,Siap Panen,Siap Panen,1276
+31,21,Mendekati Panen,07:19,55.5,25.0,6.28,Optimal,ON,OFF,10.02,0.401,81.3,Siap Panen,Siap Panen,1277
+31,21,Mendekati Panen,07:53,60.9,25.3,6.29,Optimal,ON,OFF,10.15,0.411,81.4,Siap Panen,Siap Panen,1278
+31,21,Mendekati Panen,08:28,60.7,26.0,6.3,Optimal,OFF,OFF,10.03,0.41,81.3,Siap Panen,Siap Panen,1279
+31,21,Mendekati Panen,09:02,60.5,26.2,6.31,Optimal,OFF,OFF,10.05,0.399,81.4,Siap Panen,Siap Panen,1280
+31,21,Mendekati Panen,09:36,60.3,26.9,6.32,Optimal,OFF,OFF,9.9,0.403,81.5,Siap Panen,Siap Panen,1281
+31,21,Mendekati Panen,10:10,59.9,27.2,6.34,Optimal,OFF,OFF,10.1,0.423,81.3,Siap Panen,Siap Panen,1282
+31,21,Mendekati Panen,10:44,59.5,27.8,6.36,Optimal,OFF,OFF,9.93,0.411,81.6,Siap Panen,Siap Panen,1283
+31,21,Mendekati Panen,11:19,59.1,27.8,6.38,Optimal,OFF,OFF,9.99,0.415,81.8,Siap Panen,Siap Panen,1284
+31,21,Mendekati Panen,11:53,58.7,28.1,6.4,Optimal,OFF,OFF,10.07,0.41,81.7,Siap Panen,Siap Panen,1285
+31,21,Mendekati Panen,12:27,58.3,28.5,6.42,Optimal,OFF,OFF,10.04,0.415,81.7,Siap Panen,Siap Panen,1286
+31,21,Mendekati Panen,13:01,57.9,28.6,6.44,Optimal,OFF,OFF,9.98,0.408,81.8,Siap Panen,Siap Panen,1287
+31,21,Mendekati Panen,13:35,57.5,28.7,6.46,Optimal,OFF,OFF,9.96,0.423,82.0,Siap Panen,Siap Panen,1288
+31,21,Mendekati Panen,14:10,57.1,28.5,6.48,Optimal,OFF,OFF,9.97,0.427,81.9,Siap Panen,Siap Panen,1289
+31,21,Mendekati Panen,14:44,56.7,28.7,6.5,Optimal,OFF,OFF,9.94,0.401,81.8,Siap Panen,Siap Panen,1290
+31,21,Mendekati Panen,15:18,56.3,27.9,6.24,Optimal,OFF,ON,9.9,0.406,81.9,Siap Panen,Siap Panen,1291
+31,21,Mendekati Panen,15:52,55.9,28.1,6.0,Optimal,OFF,ON,10.07,0.423,82.3,Siap Panen,Siap Panen,1292
+31,21,Mendekati Panen,16:26,55.7,28.7,6.02,Optimal,OFF,OFF,9.99,0.406,82.1,Siap Panen,Siap Panen,1293
+31,21,Mendekati Panen,17:01,55.5,27.7,6.03,Optimal,OFF,OFF,10.01,0.422,82.1,Siap Panen,Siap Panen,1294
+31,21,Mendekati Panen,17:35,55.3,27.5,6.04,Optimal,OFF,OFF,9.9,0.416,82.2,Siap Panen,Siap Panen,1295
+31,21,Mendekati Panen,18:09,55.1,27.1,6.05,Optimal,OFF,OFF,9.96,0.396,82.2,Siap Panen,Siap Panen,1296
+31,21,Mendekati Panen,18:43,54.9,26.9,6.06,Optimal,OFF,OFF,10.0,0.4,82.2,Siap Panen,Siap Panen,1297
+31,21,Mendekati Panen,19:17,54.7,26.3,6.07,Optimal,OFF,OFF,10.04,0.412,82.3,Siap Panen,Siap Panen,1298
+31,21,Mendekati Panen,19:52,54.5,25.9,6.08,Optimal,OFF,OFF,10.1,0.41,82.5,Siap Panen,Siap Panen,1299
+31,21,Mendekati Panen,20:26,54.3,25.2,6.09,Optimal,OFF,OFF,10.02,0.407,82.5,Siap Panen,Siap Panen,1300
+31,21,Mendekati Panen,20:59,54.1,25.1,6.1,Optimal,OFF,OFF,10.17,0.41,82.6,Siap Panen,Siap Panen,1301
+31,21,Mendekati Panen,21:34,53.9,24.2,6.11,Optimal,OFF,OFF,9.95,0.417,82.7,Siap Panen,Siap Panen,1302
+31,21,Mendekati Panen,22:08,53.7,23.9,6.12,Optimal,OFF,OFF,10.14,0.395,82.9,Siap Panen,Siap Panen,1303
+31,21,Mendekati Panen,22:43,53.5,23.9,6.13,Optimal,OFF,OFF,10.1,0.401,82.7,Siap Panen,Siap Panen,1304
+31,21,Mendekati Panen,23:17,53.3,23.3,6.14,Optimal,OFF,OFF,10.15,0.421,82.7,Siap Panen,Siap Panen,1305
+31,21,Mendekati Panen,23:51,53.1,22.7,6.15,Optimal,OFF,OFF,9.98,0.424,83.0,Siap Panen,Siap Panen,1306
+32,22,Siap Panen,00:25,52.9,22.8,6.16,Optimal,OFF,OFF,10.07,0.408,83.0,Siap Panen,Siap Panen,1307
+32,22,Siap Panen,00:59,52.7,22.4,6.17,Optimal,OFF,OFF,10.06,0.421,82.8,Siap Panen,Siap Panen,1308
+32,22,Siap Panen,01:34,52.5,22.4,6.18,Optimal,OFF,OFF,10.16,0.408,82.8,Siap Panen,Siap Panen,1309
+32,22,Siap Panen,02:08,52.3,22.5,6.19,Optimal,OFF,OFF,10.17,0.414,82.7,Siap Panen,Siap Panen,1310
+32,22,Siap Panen,02:42,52.1,22.3,6.2,Optimal,OFF,OFF,10.27,0.415,82.9,Siap Panen,Siap Panen,1311
+32,22,Siap Panen,03:16,51.9,22.7,6.21,Optimal,OFF,OFF,10.17,0.423,83.0,Siap Panen,Siap Panen,1312
+32,22,Siap Panen,03:50,51.7,23.2,6.22,Optimal,OFF,OFF,10.3,0.416,82.9,Siap Panen,Siap Panen,1313
+32,22,Siap Panen,04:25,51.5,23.5,6.23,Optimal,OFF,OFF,10.09,0.413,83.2,Siap Panen,Siap Panen,1314
+32,22,Siap Panen,04:59,51.3,23.7,6.24,Optimal,OFF,OFF,10.26,0.412,83.3,Siap Panen,Siap Panen,1315
+32,22,Siap Panen,05:33,51.1,23.7,6.25,Optimal,OFF,OFF,10.14,0.411,83.3,Siap Panen,Siap Panen,1316
+32,22,Siap Panen,06:07,50.9,24.0,6.27,Optimal,OFF,OFF,10.23,0.395,83.2,Siap Panen,Siap Panen,1317
+32,22,Siap Panen,06:41,50.7,24.2,6.28,Optimal,OFF,OFF,10.14,0.405,83.3,Siap Panen,Siap Panen,1318
+32,22,Siap Panen,07:16,50.5,24.6,6.29,Optimal,OFF,OFF,10.28,0.426,83.4,Siap Panen,Siap Panen,1319
+32,22,Siap Panen,07:50,50.3,25.4,6.3,Optimal,OFF,OFF,10.05,0.414,83.6,Siap Panen,Siap Panen,1320
+32,22,Siap Panen,08:24,50.1,25.9,6.31,Optimal,OFF,OFF,10.24,0.422,83.5,Siap Panen,Siap Panen,1321
+32,22,Siap Panen,08:58,55.1,26.2,6.32,Optimal,ON,OFF,10.09,0.405,83.4,Siap Panen,Siap Panen,1322
+32,22,Siap Panen,09:32,60.4,26.7,6.33,Optimal,ON,OFF,10.16,0.417,83.4,Siap Panen,Siap Panen,1323
+32,22,Siap Panen,10:07,60.0,27.2,6.35,Optimal,OFF,OFF,10.26,0.408,83.6,Siap Panen,Siap Panen,1324
+32,22,Siap Panen,10:41,59.6,27.9,6.37,Optimal,OFF,OFF,10.16,0.423,83.7,Siap Panen,Siap Panen,1325
+32,22,Siap Panen,11:15,59.2,27.8,6.39,Optimal,OFF,OFF,10.21,0.415,83.8,Siap Panen,Siap Panen,1326
+32,22,Siap Panen,11:49,58.8,28.3,6.41,Optimal,OFF,OFF,10.29,0.411,83.8,Siap Panen,Siap Panen,1327
+32,22,Siap Panen,12:23,58.4,28.1,6.43,Optimal,OFF,OFF,10.18,0.419,83.7,Siap Panen,Siap Panen,1328
+32,22,Siap Panen,12:58,58.0,28.4,6.45,Optimal,OFF,OFF,10.17,0.416,84.1,Siap Panen,Siap Panen,1329
+32,22,Siap Panen,13:32,57.6,28.9,6.47,Optimal,OFF,OFF,10.23,0.397,83.7,Siap Panen,Siap Panen,1330
+32,22,Siap Panen,14:06,57.2,28.6,6.49,Optimal,OFF,OFF,10.06,0.416,84.0,Siap Panen,Siap Panen,1331
+32,22,Siap Panen,14:40,56.8,28.9,6.26,Optimal,OFF,ON,10.08,0.406,83.8,Siap Panen,Siap Panen,1332
+32,22,Siap Panen,15:14,56.4,28.5,6.0,Optimal,OFF,ON,10.23,0.425,83.8,Siap Panen,Siap Panen,1333
+32,22,Siap Panen,15:49,56.0,28.5,6.02,Optimal,OFF,OFF,10.3,0.423,83.9,Siap Panen,Siap Panen,1334
+32,22,Siap Panen,16:23,55.8,28.1,6.03,Optimal,OFF,OFF,10.29,0.419,84.3,Siap Panen,Siap Panen,1335
+32,22,Siap Panen,16:57,55.6,27.5,6.04,Optimal,OFF,OFF,10.29,0.404,84.1,Siap Panen,Siap Panen,1336
+32,22,Siap Panen,17:31,55.4,27.3,6.05,Optimal,OFF,OFF,10.21,0.425,84.1,Siap Panen,Siap Panen,1337
+32,22,Siap Panen,18:05,55.2,27.2,6.06,Optimal,OFF,OFF,10.21,0.421,84.1,Siap Panen,Siap Panen,1338
+32,22,Siap Panen,18:40,55.0,26.6,6.07,Optimal,OFF,OFF,10.23,0.418,84.1,Siap Panen,Siap Panen,1339
+32,22,Siap Panen,19:14,54.8,26.3,6.08,Optimal,OFF,OFF,10.33,0.423,84.2,Siap Panen,Siap Panen,1340
+32,22,Siap Panen,19:48,54.5,25.4,6.09,Optimal,OFF,OFF,10.33,0.411,84.3,Siap Panen,Siap Panen,1341
+32,22,Siap Panen,20:22,54.3,25.2,6.1,Optimal,OFF,OFF,10.21,0.414,84.5,Siap Panen,Siap Panen,1342
+32,22,Siap Panen,20:56,54.1,25.2,6.11,Optimal,OFF,OFF,10.26,0.392,84.4,Siap Panen,Siap Panen,1343
+32,22,Siap Panen,21:31,53.9,24.4,6.12,Optimal,OFF,OFF,10.18,0.422,84.5,Siap Panen,Siap Panen,1344
+32,22,Siap Panen,22:05,53.7,24.1,6.13,Optimal,OFF,OFF,10.25,0.417,84.5,Siap Panen,Siap Panen,1345
+32,22,Siap Panen,22:39,53.5,23.6,6.14,Optimal,OFF,OFF,10.46,0.436,84.5,Siap Panen,Siap Panen,1346
+32,22,Siap Panen,23:13,53.3,22.4,6.15,Optimal,OFF,OFF,10.23,0.415,84.5,Siap Panen,Siap Panen,1347
+32,22,Siap Panen,23:47,53.1,23.1,6.16,Optimal,OFF,OFF,10.33,0.423,84.7,Siap Panen,Siap Panen,1348
+33,23,Siap Panen,00:22,52.9,22.6,6.17,Optimal,OFF,OFF,10.32,0.43,84.4,Siap Panen,Siap Panen,1349
+33,23,Siap Panen,00:56,52.7,22.6,6.18,Optimal,OFF,OFF,10.39,0.423,84.7,Siap Panen,Siap Panen,1350
+33,23,Siap Panen,01:30,52.5,22.7,6.19,Optimal,OFF,OFF,10.49,0.417,84.8,Siap Panen,Siap Panen,1351
+33,23,Siap Panen,02:04,52.3,22.5,6.2,Optimal,OFF,OFF,10.27,0.427,84.9,Siap Panen,Siap Panen,1352
+33,23,Siap Panen,02:38,52.1,22.7,6.21,Optimal,OFF,OFF,10.25,0.42,84.8,Siap Panen,Siap Panen,1353
+33,23,Siap Panen,03:13,51.9,22.6,6.22,Optimal,OFF,OFF,10.22,0.419,84.8,Siap Panen,Siap Panen,1354
+33,23,Siap Panen,03:47,51.7,23.6,6.23,Optimal,OFF,OFF,10.25,0.404,84.8,Siap Panen,Siap Panen,1355
+33,23,Siap Panen,04:21,51.5,23.1,6.24,Optimal,OFF,OFF,10.36,0.416,85.0,Siap Panen,Siap Panen,1356
+33,23,Siap Panen,04:55,51.3,23.2,6.25,Optimal,OFF,OFF,10.34,0.401,84.9,Siap Panen,Siap Panen,1357
+33,23,Siap Panen,05:29,51.1,23.9,6.26,Optimal,OFF,OFF,10.41,0.407,85.1,Siap Panen,Siap Panen,1358
+33,23,Siap Panen,06:04,50.9,24.0,6.27,Optimal,OFF,OFF,10.38,0.439,85.1,Siap Panen,Siap Panen,1359
+33,23,Siap Panen,06:38,50.7,24.3,6.28,Optimal,OFF,OFF,10.47,0.426,84.7,Siap Panen,Siap Panen,1360
+33,23,Siap Panen,07:12,50.5,24.7,6.29,Optimal,OFF,OFF,10.28,0.415,84.9,Siap Panen,Siap Panen,1361
+33,23,Siap Panen,07:46,50.3,25.4,6.3,Optimal,OFF,OFF,10.54,0.427,85.3,Siap Panen,Siap Panen,1362
+33,23,Siap Panen,08:20,50.1,26.3,6.31,Optimal,OFF,OFF,10.45,0.432,85.2,Siap Panen,Siap Panen,1363
+33,23,Siap Panen,08:55,55.4,26.2,6.32,Optimal,ON,OFF,10.26,0.435,85.2,Siap Panen,Siap Panen,1364
+33,23,Siap Panen,09:29,61.1,26.7,6.33,Optimal,ON,OFF,10.31,0.427,85.4,Siap Panen,Siap Panen,1365
+33,23,Siap Panen,10:03,60.7,27.1,6.35,Optimal,OFF,OFF,10.34,0.404,85.2,Siap Panen,Siap Panen,1366
+33,23,Siap Panen,10:37,60.3,28.0,6.37,Optimal,OFF,OFF,10.52,0.419,85.3,Siap Panen,Siap Panen,1367
+33,23,Siap Panen,11:11,59.9,27.9,6.39,Optimal,OFF,OFF,10.48,0.422,85.5,Siap Panen,Siap Panen,1368
+33,23,Siap Panen,11:46,59.5,28.4,6.41,Optimal,OFF,OFF,10.29,0.422,85.4,Siap Panen,Siap Panen,1369
+33,23,Siap Panen,12:20,59.1,28.4,6.43,Optimal,OFF,OFF,10.3,0.405,85.5,Siap Panen,Siap Panen,1370
+33,23,Siap Panen,12:54,58.7,28.5,6.45,Optimal,OFF,OFF,10.51,0.409,85.5,Siap Panen,Siap Panen,1371
+33,23,Siap Panen,13:28,58.3,28.8,6.47,Optimal,OFF,OFF,10.49,0.42,85.5,Siap Panen,Siap Panen,1372
+33,23,Siap Panen,14:02,57.9,28.6,6.49,Optimal,OFF,OFF,10.44,0.41,85.6,Siap Panen,Siap Panen,1373
+33,23,Siap Panen,14:37,57.5,28.9,6.22,Optimal,OFF,ON,10.55,0.423,85.6,Siap Panen,Siap Panen,1374
+33,23,Siap Panen,15:11,57.1,28.4,5.96,Optimal,OFF,ON,10.41,0.41,85.6,Siap Panen,Siap Panen,1375
+33,23,Siap Panen,15:45,56.7,28.6,5.98,Optimal,OFF,OFF,10.45,0.422,85.9,Siap Panen,Siap Panen,1376
+33,23,Siap Panen,16:19,56.5,28.2,5.99,Optimal,OFF,OFF,10.46,0.417,85.6,Siap Panen,Siap Panen,1377
+33,23,Siap Panen,16:53,56.3,27.9,6.0,Optimal,OFF,OFF,10.41,0.415,85.9,Siap Panen,Siap Panen,1378
+33,23,Siap Panen,17:28,56.1,27.7,6.01,Optimal,OFF,OFF,10.44,0.424,86.0,Siap Panen,Siap Panen,1379
+33,23,Siap Panen,18:02,55.9,27.3,6.02,Optimal,OFF,OFF,10.26,0.438,85.7,Siap Panen,Siap Panen,1380
+33,23,Siap Panen,18:36,55.7,26.6,6.03,Optimal,OFF,OFF,10.53,0.413,86.0,Siap Panen,Siap Panen,1381
+33,23,Siap Panen,19:10,55.5,26.1,6.04,Optimal,OFF,OFF,10.46,0.418,85.9,Siap Panen,Siap Panen,1382
+33,23,Siap Panen,19:44,55.3,25.9,6.05,Optimal,OFF,OFF,10.39,0.427,86.0,Siap Panen,Siap Panen,1383
+33,23,Siap Panen,20:19,55.1,25.5,6.06,Optimal,OFF,OFF,10.42,0.416,86.0,Siap Panen,Siap Panen,1384
+33,23,Siap Panen,20:53,54.9,24.8,6.07,Optimal,OFF,OFF,10.48,0.424,86.1,Siap Panen,Siap Panen,1385
+33,23,Siap Panen,21:27,54.7,24.4,6.08,Optimal,OFF,OFF,10.58,0.421,86.0,Siap Panen,Siap Panen,1386
+33,23,Siap Panen,22:01,54.5,24.1,6.09,Optimal,OFF,OFF,10.65,0.416,86.2,Siap Panen,Siap Panen,1387
+33,23,Siap Panen,22:35,54.3,23.3,6.1,Optimal,OFF,OFF,10.43,0.414,86.3,Siap Panen,Siap Panen,1388
+33,23,Siap Panen,23:10,54.1,23.5,6.11,Optimal,OFF,OFF,10.61,0.417,86.0,Siap Panen,Siap Panen,1389
+33,23,Siap Panen,23:44,53.9,23.1,6.12,Optimal,OFF,OFF,10.46,0.428,86.4,Siap Panen,Siap Panen,1390
+34,24,Siap Panen,00:18,53.7,22.5,6.13,Optimal,OFF,OFF,10.62,0.418,86.2,Siap Panen,Siap Panen,1391
+34,24,Siap Panen,00:52,53.5,22.7,6.14,Optimal,OFF,OFF,10.37,0.441,86.2,Siap Panen,Siap Panen,1392
+34,24,Siap Panen,01:26,53.3,22.5,6.15,Optimal,OFF,OFF,10.4,0.439,86.5,Siap Panen,Siap Panen,1393
+34,24,Siap Panen,02:01,53.1,22.6,6.16,Optimal,OFF,OFF,10.45,0.433,86.3,Siap Panen,Siap Panen,1394
+34,24,Siap Panen,02:35,52.9,22.5,6.17,Optimal,OFF,OFF,10.57,0.428,86.6,Siap Panen,Siap Panen,1395
+34,24,Siap Panen,03:09,52.7,22.2,6.19,Optimal,OFF,OFF,10.48,0.439,86.5,Siap Panen,Siap Panen,1396
+34,24,Siap Panen,03:43,52.5,22.5,6.2,Optimal,OFF,OFF,10.45,0.419,86.6,Siap Panen,Siap Panen,1397
+34,24,Siap Panen,04:17,52.3,23.0,6.21,Optimal,OFF,OFF,10.56,0.42,86.6,Siap Panen,Siap Panen,1398
+34,24,Siap Panen,04:52,52.1,23.1,6.22,Optimal,OFF,OFF,10.62,0.422,86.6,Siap Panen,Siap Panen,1399
+34,24,Siap Panen,05:26,51.9,23.6,6.23,Optimal,OFF,OFF,10.45,0.421,86.7,Siap Panen,Siap Panen,1400
+34,24,Siap Panen,05:59,51.7,24.3,6.24,Optimal,OFF,OFF,10.42,0.428,86.8,Siap Panen,Siap Panen,1401
+34,24,Siap Panen,06:34,51.5,24.7,6.25,Optimal,OFF,OFF,10.67,0.427,86.8,Siap Panen,Siap Panen,1402
+34,24,Siap Panen,07:08,51.3,24.8,6.26,Optimal,OFF,OFF,10.54,0.425,87.0,Siap Panen,Siap Panen,1403
+34,24,Siap Panen,07:43,51.1,25.4,6.27,Optimal,OFF,OFF,10.52,0.414,86.7,Siap Panen,Siap Panen,1404
+34,24,Siap Panen,08:17,50.9,25.9,6.28,Optimal,OFF,OFF,10.56,0.422,87.1,Siap Panen,Siap Panen,1405
+34,24,Siap Panen,08:51,50.7,26.3,6.29,Optimal,OFF,OFF,10.61,0.432,86.9,Siap Panen,Siap Panen,1406
+34,24,Siap Panen,09:25,50.5,26.2,6.3,Optimal,OFF,OFF,10.6,0.428,86.7,Siap Panen,Siap Panen,1407
+34,24,Siap Panen,09:59,50.3,27.0,6.31,Optimal,OFF,OFF,10.66,0.424,87.0,Siap Panen,Siap Panen,1408
+34,24,Siap Panen,10:34,54.9,27.5,6.33,Optimal,ON,OFF,10.58,0.42,86.8,Siap Panen,Siap Panen,1409
+34,24,Siap Panen,11:08,60.0,28.0,6.35,Optimal,ON,OFF,10.4,0.419,87.0,Siap Panen,Siap Panen,1410
+34,24,Siap Panen,11:42,59.6,28.5,6.37,Optimal,OFF,OFF,10.59,0.424,87.0,Siap Panen,Siap Panen,1411
+34,24,Siap Panen,12:16,59.2,28.3,6.39,Optimal,OFF,OFF,10.61,0.422,87.0,Siap Panen,Siap Panen,1412
+34,24,Siap Panen,12:50,58.8,29.1,6.41,Optimal,OFF,OFF,10.67,0.414,87.3,Siap Panen,Siap Panen,1413
+34,24,Siap Panen,13:25,58.4,28.1,6.43,Optimal,OFF,OFF,10.63,0.427,87.1,Siap Panen,Siap Panen,1414
+34,24,Siap Panen,13:59,58.0,28.7,6.45,Optimal,OFF,OFF,10.65,0.431,87.4,Siap Panen,Siap Panen,1415
+34,24,Siap Panen,14:33,57.6,28.5,6.47,Optimal,OFF,OFF,10.69,0.434,87.2,Siap Panen,Siap Panen,1416
+34,24,Siap Panen,15:07,57.2,28.5,6.49,Optimal,OFF,OFF,10.54,0.415,87.2,Siap Panen,Siap Panen,1417
+34,24,Siap Panen,15:41,56.8,28.7,6.25,Optimal,OFF,ON,10.7,0.417,87.3,Siap Panen,Siap Panen,1418
+34,24,Siap Panen,16:16,56.6,28.0,5.97,Optimal,OFF,ON,10.62,0.428,87.1,Siap Panen,Siap Panen,1419
+34,24,Siap Panen,16:50,56.4,27.4,5.98,Optimal,OFF,OFF,10.52,0.417,87.4,Siap Panen,Siap Panen,1420
+34,24,Siap Panen,17:24,56.2,27.7,5.99,Optimal,OFF,OFF,10.52,0.423,87.6,Siap Panen,Siap Panen,1421
+34,24,Siap Panen,17:58,56.0,27.2,6.01,Optimal,OFF,OFF,10.51,0.433,87.6,Siap Panen,Siap Panen,1422
+34,24,Siap Panen,18:32,55.8,26.7,6.02,Optimal,OFF,OFF,10.57,0.429,87.6,Siap Panen,Siap Panen,1423
+34,24,Siap Panen,19:07,55.6,26.6,6.03,Optimal,OFF,OFF,10.72,0.424,87.6,Siap Panen,Siap Panen,1424
+34,24,Siap Panen,19:41,55.4,25.9,6.04,Optimal,OFF,OFF,10.5,0.418,87.5,Siap Panen,Siap Panen,1425
+34,24,Siap Panen,20:15,55.2,25.0,6.05,Optimal,OFF,OFF,10.66,0.418,87.7,Siap Panen,Siap Panen,1426
+34,24,Siap Panen,20:49,55.0,25.4,6.06,Optimal,OFF,OFF,10.65,0.431,87.6,Siap Panen,Siap Panen,1427
+34,24,Siap Panen,21:23,54.8,24.5,6.08,Optimal,OFF,OFF,10.53,0.426,87.5,Siap Panen,Siap Panen,1428
+34,24,Siap Panen,21:58,54.6,24.4,6.09,Optimal,OFF,OFF,10.7,0.441,87.7,Siap Panen,Siap Panen,1429
+34,24,Siap Panen,22:32,54.4,23.7,6.1,Optimal,OFF,OFF,10.58,0.426,87.6,Siap Panen,Siap Panen,1430
+34,24,Siap Panen,23:06,54.2,23.1,6.11,Optimal,OFF,OFF,10.7,0.432,87.8,Siap Panen,Siap Panen,1431
+34,24,Siap Panen,23:40,54.0,23.2,6.12,Optimal,OFF,OFF,10.67,0.429,87.8,Siap Panen,Siap Panen,1432
+35,25,Siap Panen,00:14,53.8,22.8,6.14,Optimal,OFF,OFF,10.73,0.431,87.8,Siap Panen,Siap Panen,1433
+35,25,Siap Panen,00:49,53.6,22.5,6.15,Optimal,OFF,OFF,10.51,0.415,87.8,Siap Panen,Siap Panen,1434
+35,25,Siap Panen,01:23,53.4,22.6,6.16,Optimal,OFF,OFF,10.55,0.421,88.0,Siap Panen,Siap Panen,1435
+35,25,Siap Panen,01:57,53.2,22.5,6.18,Optimal,OFF,OFF,10.62,0.427,87.9,Siap Panen,Siap Panen,1436
+35,25,Siap Panen,02:31,53.0,22.1,6.19,Optimal,OFF,OFF,10.72,0.433,87.9,Siap Panen,Siap Panen,1437
+35,25,Siap Panen,03:05,52.8,22.5,6.2,Optimal,OFF,OFF,10.7,0.429,88.1,Siap Panen,Siap Panen,1438
+35,25,Siap Panen,03:40,52.6,23.0,6.21,Optimal,OFF,OFF,10.73,0.427,87.9,Siap Panen,Siap Panen,1439
+35,25,Siap Panen,04:14,52.4,23.2,6.22,Optimal,OFF,OFF,10.75,0.425,88.2,Siap Panen,Siap Panen,1440
+35,25,Siap Panen,04:48,52.2,23.1,6.23,Optimal,OFF,OFF,10.58,0.425,88.2,Siap Panen,Siap Panen,1441
+35,25,Siap Panen,05:22,52.0,23.9,6.24,Optimal,OFF,OFF,10.77,0.438,88.0,Siap Panen,Siap Panen,1442
+35,25,Siap Panen,05:56,51.8,23.7,6.25,Optimal,OFF,OFF,10.67,0.434,88.0,Siap Panen,Siap Panen,1443
+35,25,Siap Panen,06:31,51.6,24.0,6.26,Optimal,OFF,OFF,10.68,0.419,87.9,Siap Panen,Siap Panen,1444
+35,25,Siap Panen,07:05,51.4,24.7,6.27,Optimal,OFF,OFF,10.8,0.422,88.1,Siap Panen,Siap Panen,1445
+35,25,Siap Panen,07:39,51.2,25.4,6.28,Optimal,OFF,OFF,10.55,0.422,88.2,Siap Panen,Siap Panen,1446
+35,25,Siap Panen,08:13,51.0,25.9,6.29,Optimal,OFF,OFF,10.74,0.429,88.3,Siap Panen,Siap Panen,1447
+35,25,Siap Panen,08:47,50.8,26.3,6.3,Optimal,OFF,OFF,10.72,0.433,88.3,Siap Panen,Siap Panen,1448
+35,25,Siap Panen,09:22,50.6,26.8,6.31,Optimal,OFF,OFF,10.67,0.436,88.2,Siap Panen,Siap Panen,1449
+35,25,Siap Panen,09:56,50.4,26.9,6.32,Optimal,OFF,OFF,10.62,0.426,88.3,Siap Panen,Siap Panen,1450
+35,25,Siap Panen,10:30,55.5,27.4,6.34,Optimal,ON,OFF,10.68,0.418,88.6,Siap Panen,Siap Panen,1451
+35,25,Siap Panen,11:04,60.6,28.0,6.36,Optimal,ON,OFF,10.71,0.433,88.3,Siap Panen,Siap Panen,1452
+35,25,Siap Panen,11:38,60.2,28.1,6.38,Optimal,OFF,OFF,10.79,0.444,88.4,Siap Panen,Siap Panen,1453
+35,25,Siap Panen,12:13,59.8,28.0,6.4,Optimal,OFF,OFF,10.68,0.431,88.5,Siap Panen,Siap Panen,1454
+35,25,Siap Panen,12:47,59.4,28.2,6.42,Optimal,OFF,OFF,10.75,0.426,88.3,Siap Panen,Siap Panen,1455
+35,25,Siap Panen,13:21,59.0,28.8,6.44,Optimal,OFF,OFF,10.67,0.43,88.4,Siap Panen,Siap Panen,1456
+35,25,Siap Panen,13:55,58.6,28.9,6.46,Optimal,OFF,OFF,10.72,0.433,88.5,Siap Panen,Siap Panen,1457
+35,25,Siap Panen,14:29,58.2,28.6,6.48,Optimal,OFF,OFF,10.7,0.412,88.6,Siap Panen,Siap Panen,1458
+35,25,Siap Panen,15:04,57.8,28.8,6.22,Optimal,OFF,ON,10.78,0.429,88.6,Siap Panen,Siap Panen,1459
+35,25,Siap Panen,15:38,57.4,28.4,5.97,Optimal,OFF,ON,10.67,0.421,88.9,Siap Panen,Siap Panen,1460
+35,25,Siap Panen,16:12,57.2,28.3,5.98,Optimal,OFF,OFF,10.81,0.429,88.7,Siap Panen,Siap Panen,1461
+35,25,Siap Panen,16:46,57.0,27.7,5.99,Optimal,OFF,OFF,10.7,0.436,88.5,Siap Panen,Siap Panen,1462
+35,25,Siap Panen,17:20,56.8,27.7,6.0,Optimal,OFF,OFF,10.7,0.428,88.8,Siap Panen,Siap Panen,1463
+35,25,Siap Panen,17:55,56.6,27.2,6.01,Optimal,OFF,OFF,10.73,0.416,88.9,Siap Panen,Siap Panen,1464
+35,25,Siap Panen,18:29,56.4,27.2,6.02,Optimal,OFF,OFF,10.76,0.421,88.9,Siap Panen,Siap Panen,1465
+35,25,Siap Panen,19:03,56.2,26.1,6.03,Optimal,OFF,OFF,10.79,0.427,88.9,Siap Panen,Siap Panen,1466
+35,25,Siap Panen,19:37,56.0,25.9,6.04,Optimal,OFF,OFF,10.78,0.423,89.2,Siap Panen,Siap Panen,1467
+35,25,Siap Panen,20:11,55.8,25.6,6.05,Optimal,OFF,OFF,10.93,0.429,89.0,Siap Panen,Siap Panen,1468
+35,25,Siap Panen,20:46,55.6,24.8,6.06,Optimal,OFF,OFF,10.8,0.433,89.0,Siap Panen,Siap Panen,1469
+35,25,Siap Panen,21:20,55.4,24.6,6.07,Optimal,OFF,OFF,10.75,0.428,89.1,Siap Panen,Siap Panen,1470
+35,25,Siap Panen,21:54,55.2,23.9,6.08,Optimal,OFF,OFF,10.77,0.434,89.0,Siap Panen,Siap Panen,1471
+35,25,Siap Panen,22:28,55.0,23.8,6.09,Optimal,OFF,OFF,10.67,0.428,89.1,Siap Panen,Siap Panen,1472
+35,25,Siap Panen,23:02,54.8,23.5,6.1,Optimal,OFF,OFF,10.92,0.426,89.2,Siap Panen,Siap Panen,1473
+35,25,Siap Panen,23:37,54.6,23.3,6.11,Optimal,OFF,OFF,10.8,0.436,89.1,Siap Panen,Siap Panen,1474
+36,26,Siap Panen,00:11,54.4,22.8,6.12,Optimal,OFF,OFF,10.87,0.429,89.3,Siap Panen,Siap Panen,1475
+36,26,Siap Panen,00:45,54.2,22.5,6.13,Optimal,OFF,OFF,10.77,0.444,89.3,Siap Panen,Siap Panen,1476
+36,26,Siap Panen,01:19,54.0,22.5,6.14,Optimal,OFF,OFF,10.82,0.441,89.4,Siap Panen,Siap Panen,1477
+36,26,Siap Panen,01:53,53.8,22.4,6.15,Optimal,OFF,OFF,10.9,0.435,89.0,Siap Panen,Siap Panen,1478
+36,26,Siap Panen,02:28,53.6,22.5,6.16,Optimal,OFF,OFF,10.9,0.434,89.4,Siap Panen,Siap Panen,1479
+36,26,Siap Panen,03:02,53.4,22.7,6.17,Optimal,OFF,OFF,10.84,0.43,89.2,Siap Panen,Siap Panen,1480
+36,26,Siap Panen,03:36,53.2,22.4,6.18,Optimal,OFF,OFF,10.88,0.433,89.5,Siap Panen,Siap Panen,1481
+36,26,Siap Panen,04:10,53.0,22.8,6.19,Optimal,OFF,OFF,10.89,0.428,89.5,Siap Panen,Siap Panen,1482
+36,26,Siap Panen,04:44,52.8,23.3,6.2,Optimal,OFF,OFF,10.81,0.436,89.2,Siap Panen,Siap Panen,1483
+36,26,Siap Panen,05:19,52.6,23.6,6.21,Optimal,OFF,OFF,10.94,0.438,89.4,Siap Panen,Siap Panen,1484
+36,26,Siap Panen,05:53,52.4,24.0,6.22,Optimal,OFF,OFF,10.69,0.43,89.2,Siap Panen,Siap Panen,1485
+36,26,Siap Panen,06:27,52.2,24.7,6.23,Optimal,OFF,OFF,10.91,0.435,89.3,Siap Panen,Siap Panen,1486
+36,26,Siap Panen,07:01,52.0,24.8,6.24,Optimal,OFF,OFF,10.79,0.431,89.5,Siap Panen,Siap Panen,1487
+36,26,Siap Panen,07:35,51.8,24.9,6.25,Optimal,OFF,OFF,10.85,0.435,89.4,Siap Panen,Siap Panen,1488
+36,26,Siap Panen,08:10,51.6,25.8,6.26,Optimal,OFF,OFF,10.9,0.444,89.6,Siap Panen,Siap Panen,1489
+36,26,Siap Panen,08:44,51.4,26.4,6.27,Optimal,OFF,OFF,10.97,0.449,89.7,Siap Panen,Siap Panen,1490
+36,26,Siap Panen,09:18,51.2,26.6,6.28,Optimal,OFF,OFF,10.72,0.432,89.8,Siap Panen,Siap Panen,1491
+36,26,Siap Panen,09:52,51.0,27.0,6.29,Optimal,OFF,OFF,10.83,0.449,89.9,Siap Panen,Siap Panen,1492
+36,26,Siap Panen,10:26,50.6,27.4,6.31,Optimal,OFF,OFF,10.84,0.423,89.8,Siap Panen,Siap Panen,1493
+36,26,Siap Panen,11:01,50.2,28.1,6.33,Optimal,OFF,OFF,10.77,0.434,89.6,Siap Panen,Siap Panen,1494
+36,26,Siap Panen,11:35,55.3,28.0,6.35,Optimal,ON,OFF,10.79,0.43,89.8,Siap Panen,Siap Panen,1495
+36,26,Siap Panen,12:09,60.4,28.4,6.37,Optimal,ON,OFF,10.92,0.441,89.7,Siap Panen,Siap Panen,1496
+36,26,Siap Panen,12:43,60.0,28.5,6.39,Optimal,OFF,OFF,10.94,0.432,89.9,Siap Panen,Siap Panen,1497
+36,26,Siap Panen,13:17,59.6,28.2,6.41,Optimal,OFF,OFF,10.88,0.438,89.8,Siap Panen,Siap Panen,1498
+36,26,Siap Panen,13:52,59.2,28.8,6.43,Optimal,OFF,OFF,10.96,0.443,90.0,Siap Panen,Siap Panen,1499
+36,26,Siap Panen,14:26,58.8,28.7,6.45,Optimal,OFF,OFF,10.84,0.432,90.0,Siap Panen,Siap Panen,1500
+36,26,Siap Panen,14:59,58.4,28.5,6.47,Optimal,OFF,OFF,10.88,0.435,89.8,Siap Panen,Siap Panen,1501
+36,26,Siap Panen,15:34,58.0,28.3,6.49,Optimal,OFF,OFF,10.85,0.429,89.9,Siap Panen,Siap Panen,1502
+36,26,Siap Panen,16:08,57.8,28.4,6.22,Optimal,OFF,ON,10.87,0.43,90.0,Siap Panen,Siap Panen,1503
+36,26,Siap Panen,16:43,57.6,28.1,5.96,Optimal,OFF,ON,10.89,0.439,90.1,Siap Panen,Siap Panen,1504
+36,26,Siap Panen,17:17,57.4,27.8,5.97,Optimal,OFF,OFF,10.82,0.436,90.0,Siap Panen,Siap Panen,1505
+36,26,Siap Panen,17:51,57.2,27.0,5.98,Optimal,OFF,OFF,10.81,0.443,90.0,Siap Panen,Siap Panen,1506
+36,26,Siap Panen,18:25,57.0,27.1,5.99,Optimal,OFF,OFF,10.87,0.433,90.0,Siap Panen,Siap Panen,1507
+36,26,Siap Panen,18:59,56.8,26.4,6.0,Optimal,OFF,OFF,10.91,0.42,90.1,Siap Panen,Siap Panen,1508
+36,26,Siap Panen,19:34,56.6,25.9,6.01,Optimal,OFF,OFF,10.77,0.439,90.1,Siap Panen,Siap Panen,1509
+36,26,Siap Panen,20:08,56.4,25.3,6.02,Optimal,OFF,OFF,11.03,0.414,90.0,Siap Panen,Siap Panen,1510
+36,26,Siap Panen,20:42,56.2,25.4,6.03,Optimal,OFF,OFF,10.9,0.425,89.9,Siap Panen,Siap Panen,1511
+36,26,Siap Panen,21:16,56.0,24.8,6.04,Optimal,OFF,OFF,10.99,0.423,90.0,Siap Panen,Siap Panen,1512
+36,26,Siap Panen,21:50,55.8,24.4,6.05,Optimal,OFF,OFF,11.02,0.444,90.2,Siap Panen,Siap Panen,1513
+36,26,Siap Panen,22:25,55.6,23.6,6.06,Optimal,OFF,OFF,10.91,0.442,90.0,Siap Panen,Siap Panen,1514
+36,26,Siap Panen,22:59,55.4,23.1,6.07,Optimal,OFF,OFF,10.88,0.42,90.2,Siap Panen,Siap Panen,1515
+36,26,Siap Panen,23:33,55.2,23.1,6.08,Optimal,OFF,OFF,10.92,0.444,90.1,Siap Panen,Siap Panen,1516
+37,27,Siap Panen,00:07,55.0,23.0,6.09,Optimal,OFF,OFF,10.84,0.441,90.3,Siap Panen,Siap Panen,1517
+37,27,Siap Panen,00:41,54.8,22.7,6.1,Optimal,OFF,OFF,10.88,0.438,90.2,Siap Panen,Siap Panen,1518
+37,27,Siap Panen,01:16,54.6,22.9,6.11,Optimal,OFF,OFF,11.08,0.431,90.2,Siap Panen,Siap Panen,1519
+37,27,Siap Panen,01:50,54.4,22.6,6.12,Optimal,OFF,OFF,10.86,0.457,90.3,Siap Panen,Siap Panen,1520
+37,27,Siap Panen,02:24,54.2,22.1,6.13,Optimal,OFF,OFF,10.89,0.427,90.5,Siap Panen,Siap Panen,1521
+37,27,Siap Panen,02:58,54.0,22.5,6.14,Optimal,OFF,OFF,10.92,0.447,90.6,Siap Panen,Siap Panen,1522
+37,27,Siap Panen,03:32,53.8,22.5,6.15,Optimal,OFF,OFF,10.81,0.432,90.5,Siap Panen,Siap Panen,1523
+37,27,Siap Panen,04:07,53.6,22.9,6.16,Optimal,OFF,OFF,10.97,0.428,90.6,Siap Panen,Siap Panen,1524
+37,27,Siap Panen,04:41,53.4,23.3,6.17,Optimal,OFF,OFF,10.99,0.435,90.6,Siap Panen,Siap Panen,1525
+37,27,Siap Panen,05:15,53.2,23.4,6.18,Optimal,OFF,OFF,11.0,0.451,90.4,Siap Panen,Siap Panen,1526
+37,27,Siap Panen,05:49,53.0,23.8,6.19,Optimal,OFF,OFF,10.88,0.439,90.6,Siap Panen,Siap Panen,1527
+37,27,Siap Panen,06:23,52.8,24.4,6.2,Optimal,OFF,OFF,11.04,0.442,90.6,Siap Panen,Siap Panen,1528
+37,27,Siap Panen,06:58,52.6,24.8,6.21,Optimal,OFF,OFF,10.9,0.444,90.6,Siap Panen,Siap Panen,1529
+37,27,Siap Panen,07:32,52.4,25.2,6.22,Optimal,OFF,OFF,10.89,0.432,90.5,Siap Panen,Siap Panen,1530
+37,27,Siap Panen,08:06,52.2,25.6,6.23,Optimal,OFF,OFF,10.85,0.424,90.7,Siap Panen,Siap Panen,1531
+37,27,Siap Panen,08:40,52.0,26.0,6.24,Optimal,OFF,OFF,11.03,0.447,90.6,Siap Panen,Siap Panen,1532
+37,27,Siap Panen,09:14,51.8,26.5,6.25,Optimal,OFF,OFF,10.97,0.447,90.7,Siap Panen,Siap Panen,1533
+37,27,Siap Panen,09:49,51.6,27.0,6.26,Optimal,OFF,OFF,10.99,0.447,90.8,Siap Panen,Siap Panen,1534
+37,27,Siap Panen,10:23,51.2,27.4,6.28,Optimal,OFF,OFF,11.05,0.441,90.7,Siap Panen,Siap Panen,1535
+37,27,Siap Panen,10:57,50.8,27.8,6.3,Optimal,OFF,OFF,11.0,0.419,90.8,Siap Panen,Siap Panen,1536
+37,27,Siap Panen,11:31,50.4,28.2,6.32,Optimal,OFF,OFF,11.02,0.447,91.0,Siap Panen,Siap Panen,1537
+37,27,Siap Panen,12:05,55.6,28.3,6.34,Optimal,ON,OFF,10.97,0.447,90.9,Siap Panen,Siap Panen,1538
+37,27,Siap Panen,12:40,60.6,28.6,6.36,Optimal,ON,OFF,11.03,0.43,90.7,Siap Panen,Siap Panen,1539
+37,27,Siap Panen,13:14,60.2,28.2,6.38,Optimal,OFF,OFF,11.01,0.436,90.7,Siap Panen,Siap Panen,1540
+37,27,Siap Panen,13:48,59.8,28.4,6.4,Optimal,OFF,OFF,11.03,0.43,91.1,Siap Panen,Siap Panen,1541
+37,27,Siap Panen,14:22,59.4,28.9,6.42,Optimal,OFF,OFF,11.13,0.435,90.9,Siap Panen,Siap Panen,1542
+37,27,Siap Panen,14:56,59.0,28.6,6.44,Optimal,OFF,OFF,10.97,0.432,91.0,Siap Panen,Siap Panen,1543
+37,27,Siap Panen,15:31,58.6,28.6,6.46,Optimal,OFF,OFF,11.0,0.442,91.2,Siap Panen,Siap Panen,1544
+37,27,Siap Panen,16:05,58.4,28.0,6.47,Optimal,OFF,OFF,11.12,0.436,90.9,Siap Panen,Siap Panen,1545
+37,27,Siap Panen,16:39,58.2,28.1,6.48,Optimal,OFF,OFF,10.95,0.451,91.1,Siap Panen,Siap Panen,1546
+37,27,Siap Panen,17:13,58.0,27.7,6.49,Optimal,OFF,OFF,11.04,0.439,91.0,Siap Panen,Siap Panen,1547
+37,27,Siap Panen,17:47,57.8,27.5,6.23,Optimal,OFF,ON,10.87,0.453,91.2,Siap Panen,Siap Panen,1548
+37,27,Siap Panen,18:22,57.6,26.7,5.94,Optimal,OFF,ON,10.91,0.438,91.1,Siap Panen,Siap Panen,1549
+37,27,Siap Panen,18:56,57.4,26.6,5.95,Optimal,OFF,OFF,11.01,0.429,91.1,Siap Panen,Siap Panen,1550
+37,27,Siap Panen,19:30,57.2,26.3,5.96,Optimal,OFF,OFF,10.99,0.434,91.2,Siap Panen,Siap Panen,1551
+37,27,Siap Panen,20:04,57.0,25.5,5.97,Optimal,OFF,OFF,11.05,0.443,91.1,Siap Panen,Siap Panen,1552
+37,27,Siap Panen,20:38,56.8,25.3,5.98,Optimal,OFF,OFF,11.02,0.44,91.2,Siap Panen,Siap Panen,1553
+37,27,Siap Panen,21:13,56.6,24.6,5.99,Optimal,OFF,OFF,10.94,0.449,91.0,Siap Panen,Siap Panen,1554
+37,27,Siap Panen,21:47,56.4,24.1,6.0,Optimal,OFF,OFF,11.17,0.423,91.2,Siap Panen,Siap Panen,1555
+37,27,Siap Panen,22:21,56.2,23.3,6.01,Optimal,OFF,OFF,11.17,0.438,91.4,Siap Panen,Siap Panen,1556
+37,27,Siap Panen,22:55,56.0,23.6,6.02,Optimal,OFF,OFF,11.07,0.426,91.4,Siap Panen,Siap Panen,1557
+37,27,Siap Panen,23:29,55.8,23.1,6.03,Optimal,OFF,OFF,11.07,0.439,91.3,Siap Panen,Siap Panen,1558
+38,28,Siap Panen,00:04,55.6,22.8,6.04,Optimal,OFF,OFF,10.96,0.448,91.4,Siap Panen,Siap Panen,1559
+38,28,Siap Panen,00:38,55.4,22.7,6.05,Optimal,OFF,OFF,11.16,0.439,91.2,Siap Panen,Siap Panen,1560
+38,28,Siap Panen,01:12,55.2,23.0,6.06,Optimal,OFF,OFF,11.12,0.435,91.5,Siap Panen,Siap Panen,1561
+38,28,Siap Panen,01:46,55.0,22.0,6.07,Optimal,OFF,OFF,11.04,0.44,91.2,Siap Panen,Siap Panen,1562
+38,28,Siap Panen,02:20,54.8,22.9,6.08,Optimal,OFF,OFF,11.03,0.446,91.6,Siap Panen,Siap Panen,1563
+38,28,Siap Panen,02:55,54.6,22.8,6.09,Optimal,OFF,OFF,11.0,0.428,91.5,Siap Panen,Siap Panen,1564
+38,28,Siap Panen,03:29,54.4,22.8,6.1,Optimal,OFF,OFF,11.17,0.426,91.4,Siap Panen,Siap Panen,1565
+38,28,Siap Panen,04:03,54.2,23.1,6.11,Optimal,OFF,OFF,11.15,0.428,91.4,Siap Panen,Siap Panen,1566
+38,28,Siap Panen,04:37,54.0,23.3,6.12,Optimal,OFF,OFF,11.03,0.449,91.5,Siap Panen,Siap Panen,1567
+38,28,Siap Panen,05:11,53.8,23.7,6.13,Optimal,OFF,OFF,10.91,0.441,91.5,Siap Panen,Siap Panen,1568
+38,28,Siap Panen,05:46,53.6,24.0,6.14,Optimal,OFF,OFF,11.24,0.427,91.6,Siap Panen,Siap Panen,1569
+38,28,Siap Panen,06:20,53.4,24.2,6.15,Optimal,OFF,OFF,11.02,0.443,91.7,Siap Panen,Siap Panen,1570
+38,28,Siap Panen,06:54,53.2,24.8,6.16,Optimal,OFF,OFF,11.12,0.456,91.5,Siap Panen,Siap Panen,1571
+38,28,Siap Panen,07:28,53.0,25.1,6.17,Optimal,OFF,OFF,10.87,0.442,91.5,Siap Panen,Siap Panen,1572
+38,28,Siap Panen,08:02,52.8,25.3,6.18,Optimal,OFF,OFF,11.06,0.45,91.5,Siap Panen,Siap Panen,1573
+38,28,Siap Panen,08:37,52.6,25.8,6.19,Optimal,OFF,OFF,10.96,0.442,91.7,Siap Panen,Siap Panen,1574
+38,28,Siap Panen,09:11,52.4,26.1,6.2,Optimal,OFF,OFF,11.07,0.449,91.8,Siap Panen,Siap Panen,1575
+38,28,Siap Panen,09:45,52.2,27.0,6.21,Optimal,OFF,OFF,11.09,0.443,91.7,Siap Panen,Siap Panen,1576
+38,28,Siap Panen,10:19,51.8,26.9,6.23,Optimal,OFF,OFF,11.07,0.446,91.9,Siap Panen,Siap Panen,1577
+38,28,Siap Panen,10:53,51.4,27.1,6.25,Optimal,OFF,OFF,11.14,0.44,91.8,Siap Panen,Siap Panen,1578
+38,28,Siap Panen,11:28,51.0,27.9,6.27,Optimal,OFF,OFF,11.13,0.447,91.6,Siap Panen,Siap Panen,1579
+38,28,Siap Panen,12:02,50.6,28.5,6.29,Optimal,OFF,OFF,11.06,0.441,91.9,Siap Panen,Siap Panen,1580
+38,28,Siap Panen,12:36,50.2,28.2,6.31,Optimal,OFF,OFF,11.3,0.432,92.0,Siap Panen,Siap Panen,1581
+38,28,Siap Panen,13:10,55.1,29.1,6.33,Optimal,ON,OFF,11.1,0.428,91.8,Siap Panen,Siap Panen,1582
+38,28,Siap Panen,13:44,60.1,29.0,6.35,Optimal,ON,OFF,11.14,0.441,91.8,Siap Panen,Siap Panen,1583
+38,28,Siap Panen,14:19,59.7,28.6,6.37,Optimal,OFF,OFF,11.11,0.442,91.9,Siap Panen,Siap Panen,1584
+38,28,Siap Panen,14:53,59.3,28.9,6.39,Optimal,OFF,OFF,11.24,0.443,92.0,Siap Panen,Siap Panen,1585
+38,28,Siap Panen,15:27,58.9,28.6,6.41,Optimal,OFF,OFF,11.13,0.439,91.9,Siap Panen,Siap Panen,1586
+38,28,Siap Panen,16:01,58.7,28.2,6.42,Optimal,OFF,OFF,11.22,0.439,91.9,Siap Panen,Siap Panen,1587
+38,28,Siap Panen,16:35,58.5,27.8,6.43,Optimal,OFF,OFF,11.15,0.431,91.8,Siap Panen,Siap Panen,1588
+38,28,Siap Panen,17:10,58.3,27.8,6.44,Optimal,OFF,OFF,11.25,0.442,92.0,Siap Panen,Siap Panen,1589
+38,28,Siap Panen,17:44,58.1,27.2,6.45,Optimal,OFF,OFF,11.07,0.433,92.1,Siap Panen,Siap Panen,1590
+38,28,Siap Panen,18:18,57.9,26.5,6.46,Optimal,OFF,OFF,11.15,0.444,92.0,Siap Panen,Siap Panen,1591
+38,28,Siap Panen,18:52,57.7,27.1,6.47,Optimal,OFF,OFF,11.07,0.441,92.1,Siap Panen,Siap Panen,1592
+38,28,Siap Panen,19:26,57.5,26.3,6.48,Optimal,OFF,OFF,11.17,0.445,92.1,Siap Panen,Siap Panen,1593
+38,28,Siap Panen,20:01,57.3,25.7,6.49,Optimal,OFF,OFF,11.22,0.429,91.9,Siap Panen,Siap Panen,1594
+38,28,Siap Panen,20:35,57.1,24.9,6.23,Optimal,OFF,ON,11.18,0.439,92.1,Siap Panen,Siap Panen,1595
+38,28,Siap Panen,21:09,56.9,24.4,5.97,Optimal,OFF,ON,11.16,0.441,92.1,Siap Panen,Siap Panen,1596
+38,28,Siap Panen,21:43,56.7,24.1,5.98,Optimal,OFF,OFF,11.03,0.436,92.2,Siap Panen,Siap Panen,1597
+38,28,Siap Panen,22:17,56.5,23.6,5.99,Optimal,OFF,OFF,11.05,0.451,92.1,Siap Panen,Siap Panen,1598
+38,28,Siap Panen,22:52,56.3,23.6,6.0,Optimal,OFF,OFF,11.18,0.434,92.0,Siap Panen,Siap Panen,1599
+38,28,Siap Panen,23:26,56.1,22.9,6.01,Optimal,OFF,OFF,11.2,0.439,92.1,Siap Panen,Siap Panen,1600
