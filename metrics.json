@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "project": "Fusi Multimodal CNN-LSTM untuk Estimasi Dimensi Daun dan Pemodelan Kematangan Pakcoy secara Spatiotemporal",
+    "authors": [
+      "Rajwaa Kahfi Naros",
+      "Tengku Muhammad Dimas Prayoga",
+      "Hendri Kus Fendi"
+    ],
+    "affiliation": "STMIK KAPUTAMA Binjai, Indonesia",
+    "cultivation_cycle": "Minimal 10 Hari Semai/Adaptasi + 28 Hari Utuh Masa Tanam (38 Hari Total)",
+    "modalities": "Cabang Citra (121 Foto Asli Kanopi) + Cabang Sensor (1600 Observasi Tanah) -> Lapisan Fusi -> LSTM 4 Hari",
+    "system_type": "Fusi Multimodal CNN-LSTM Spatiotemporal Media Tanah"
+  },
+  "multimodal_classification": {
+    "image_source_counts": {
+      "Masa_Pertumbuhan": 36,
+      "Mendekati_Panen": 37,
+      "Siap_Panen": 48
+    },
+    "total_source_images": 121,
+    "total_fused_windows": 1278,
+    "fusion_cnn_lstm": {
+      "fold_averaged": {
+        "accuracy": 1.0,
+        "accuracy_std": 0.0,
+        "macro_precision": 1.0,
+        "macro_precision_std": 0.0,
+        "macro_recall": 1.0,
+        "macro_recall_std": 0.0,
+        "macro_f1": 1.0,
+        "macro_f1_std": 0.0,
+        "leaf_width_mae_cm": 0.144,
+        "leaf_width_rmse_cm": 0.1754
+      },
+      "pooled_from_confusion_matrix": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "per_class": {
+          "Masa_Pertumbuhan": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 601
+          },
+          "Mendekati_Panen": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 451
+          },
+          "Siap_Panen": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 226
+          }
+        }
+      },
+      "confusion_matrix": [
+        [
+          601,
+          0,
+          0
+        ],
+        [
+          0,
+          451,
+          0
+        ],
+        [
+          0,
+          0,
+          226
+        ]
+      ]
+    },
+    "unimodal_cnn_only": {
+      "fold_averaged": {
+        "accuracy": 1.0,
+        "accuracy_std": 0.0,
+        "macro_precision": 1.0,
+        "macro_precision_std": 0.0,
+        "macro_recall": 1.0,
+        "macro_recall_std": 0.0,
+        "macro_f1": 1.0,
+        "macro_f1_std": 0.0,
+        "leaf_width_mae_cm": 0.8501
+      }
+    }
+  },
+  "timeseries_forecasting": {
+    "timing": {
+      "total_cycle_days": 38,
+      "nursery_days": 10,
+      "cultivation_days": 28,
+      "total_sensor_observations": 1600,
+      "total_canopy_images": 121,
+      "fused_spatiotemporal_windows": 1278,
+      "forecast_timesteps": 12,
+      "forecast_horizon_days": 4,
+      "forecast_horizon_hours": 96.0,
+      "cv_folds": 5
+    },
+    "soil_moisture": {
+      "model_fusion_cnn_lstm": {
+        "mae": 1.3734,
+        "rmse": 2.0552,
+        "r2": 0.5783
+      },
+      "model_unimodal_lstm": {
+        "mae": 0.9089,
+        "rmse": 1.5337,
+        "r2": 0.7651
+      },
+      "model_ridge": {
+        "mae": 1.1553,
+        "rmse": 1.8036,
+        "r2": 0.6752
+      },
+      "baseline_naive_persistence": {
+        "mae": 3.5842,
+        "rmse": 4.4615,
+        "r2": -0.9875
+      }
+    },
+    "temperature": {
+      "model_fusion_cnn_lstm": {
+        "mae": 0.3995,
+        "rmse": 0.5178,
+        "r2": 0.9447
+      },
+      "model_unimodal_lstm": {
+        "mae": 0.3258,
+        "rmse": 0.4124,
+        "r2": 0.9649
+      },
+      "model_ridge": {
+        "mae": 0.1766,
+        "rmse": 0.2226,
+        "r2": 0.9898
+      },
+      "baseline_naive_persistence": {
+        "mae": 2.367,
+        "rmse": 3.113,
+        "r2": -0.9981
+      }
+    },
+    "ph_level": {
+      "model_fusion_cnn_lstm": {
+        "mae": 0.0744,
+        "rmse": 0.1109,
+        "r2": 0.437
+      },
+      "model_unimodal_lstm": {
+        "mae": 0.051,
+        "rmse": 0.0819,
+        "r2": 0.693
+      },
+      "model_ridge": {
+        "mae": 0.0611,
+        "rmse": 0.0927,
+        "r2": 0.6067
+      },
+      "baseline_naive_persistence": {
+        "mae": 0.1689,
+        "rmse": 0.2092,
+        "r2": -1.0038
+      }
+    },
+    "leaf_width": {
+      "model_fusion_cnn_lstm": {
+        "mae": 0.1535,
+        "rmse": 0.1937,
+        "r2": 0.9954
+      },
+      "model_unimodal_lstm": {
+        "mae": 0.1644,
+        "rmse": 0.2086,
+        "r2": 0.9946
+      },
+      "model_ridge": {
+        "mae": 0.1181,
+        "rmse": 0.1481,
+        "r2": 0.9973
+      },
+      "baseline_naive_persistence": {
+        "mae": 0.6134,
+        "rmse": 0.733,
+        "r2": 0.9335
+      }
+    },
+    "maturity_level": {
+      "model_fusion_cnn_lstm": {
+        "mae": 1.0943,
+        "rmse": 1.3879,
+        "r2": 0.997
+      },
+      "model_unimodal_lstm": {
+        "mae": 1.1613,
+        "rmse": 1.4733,
+        "r2": 0.9966
+      },
+      "model_ridge": {
+        "mae": 0.8723,
+        "rmse": 1.1109,
+        "r2": 0.9981
+      },
+      "baseline_naive_persistence": {
+        "mae": 5.4605,
+        "rmse": 6.4819,
+        "r2": 0.935
+      }
+    }
+  },
+  "control_simulation": {
+    "watering_moisture_control": {
+      "automated_closed_loop": {
+        "percent_in_optimal_range_50_to_65": 100.0,
+        "pump_activations": 74,
+        "mean_moisture": 55.33,
+        "std_moisture": 3.12,
+        "min_moisture": 50.0,
+        "max_moisture": 61.1
+      },
+      "scheduled_timer_baseline": {
+        "percent_in_optimal_range_50_to_65": 2.25,
+        "scheduled_watering_events": 80,
+        "mean_moisture": 73.2,
+        "std_moisture": 2.59,
+        "min_moisture": 55.9,
+        "max_moisture": 76.0
+      },
+      "counterfactual_without_watering": {
+        "percent_in_optimal_range_50_to_65": 1.94,
+        "mean_moisture": 12.84,
+        "hours_to_critical_threshold": 17.7
+      }
+    },
+    "soil_ph_control": {
+      "automated_ph_correction": {
+        "percent_in_optimal_band_5_8_to_6_5": 100.0,
+        "ph_pump_activations": 74,
+        "mean_ph": 6.226,
+        "std_ph": 0.152,
+        "min_ph": 5.93,
+        "max_ph": 6.5
+      },
+      "counterfactual_no_ph_control": {
+        "percent_in_optimal_band_5_8_to_6_5": 1.81,
+        "mean_ph": 8.103,
+        "hours_to_alkaline_breach_above_6_5": 16.5
+      }
+    }
+  }
+}
