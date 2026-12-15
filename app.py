@@ -23,11 +23,13 @@ import web.views.settings
 import ai.gemini_service
 import services.lstm_service
 import services.cnn_service
+import services.fusion_service
 
 importlib.reload(populate_db)
 importlib.reload(ai.gemini_service)
 importlib.reload(services.lstm_service)
 importlib.reload(services.cnn_service)
+importlib.reload(services.fusion_service)
 importlib.reload(web.sensor_panels)
 importlib.reload(web.views.dashboard)
 importlib.reload(web.views.image_analysis)
@@ -44,7 +46,7 @@ from web.views.ai_assistant import render_ai_assistant
 from web.views.settings import render_settings
 
 st.set_page_config(
-    page_title="Smart Pakcoy AI - Budidaya Media Tanah Berbasis CNN, LSTM & Penyiraman Otomatis",
+    page_title="Fusi Multimodal CNN-LSTM - Estimasi Dimensi Daun & Kematangan Pakcoy Spatiotemporal",
     page_icon="🌱",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -61,9 +63,9 @@ with st.sidebar:
     st.html("""
     <div class="sidebar-brand-card">
         <div style="font-size: 1.8rem; line-height: 1; margin-bottom: 4px;">🥬</div>
-        <h2 style="color: #ffffff; margin: 0; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.5px;">SMART PAKCOY AI</h2>
-        <div style="font-size: 0.74rem; color: #a7f3d0; margin-top: 6px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">
-            <span class="pulse-dot"></span> Media Tanah • CNN &amp; LSTM
+        <h2 style="color: #ffffff; margin: 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.4px;">FUSI CNN-LSTM PAKCOY</h2>
+        <div style="font-size: 0.72rem; color: #a7f3d0; margin-top: 6px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;">
+            <span class="pulse-dot"></span> Media Tanah • Spatiotemporal
         </div>
     </div>
     """)
@@ -80,7 +82,7 @@ with st.sidebar:
         plant_options,
         index=current_idx,
         label_visibility="collapsed",
-        help="Memilih batch budidaya pakcoy media tanah (10 hari semai + 28 hari tanam)."
+        help="Memilih batch budidaya pakcoy media tanah (minimal 10 hari semai/adaptasi + 28 hari tanam)."
     )
     st.session_state["selected_plant_id"] = selected_plant
 
@@ -153,9 +155,9 @@ with st.sidebar:
     st.markdown("<p style='font-size: 0.8rem; font-weight: 700; color: #047857; margin: 12px 0 6px 2px; text-transform: uppercase;'>🧭 Menu Navigasi:</p>", unsafe_allow_html=True)
 
     menu_options = [
-        "📊 Dashboard Utama",
-        "📈 Prediksi 4 Hari (LSTM)",
-        "📷 Analisis Daun (CNN Lebar & Warna)",
+        "📊 Dashboard Utama (Fusi CNN-LSTM)",
+        "📈 Prediksi 4 Hari (Spatiotemporal)",
+        "📷 Analisis Daun & Fusi (CNN 4-Lapis)",
         "📜 Histori",
         "🤖 AI Pakcoy Assistant",
         "⚙️ Pengaturan"
@@ -174,18 +176,18 @@ with st.sidebar:
 
     st.markdown("<br/>", unsafe_allow_html=True)
     st.html("""
-    <div style="background: rgba(255, 255, 255, 0.7); border: 1px solid #d1fae5; border-radius: 12px; padding: 12px; font-size: 0.73rem; color: #065f46; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
-        <strong style="color: #047857;">🌱 Smart Pakcoy AI v3.0</strong><br/>
-        Media Tanah • CNN + LSTM (4 Hari) + Penyiraman Otomatis<br/>
-        <span style="color: #10b981;">●</span> 1.600 Citra &amp; 1.600 Observasi (10+28 Hari)
+    <div style="background: rgba(255, 255, 255, 0.7); border: 1px solid #d1fae5; border-radius: 12px; padding: 12px; font-size: 0.72rem; color: #065f46; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+        <strong style="color: #047857;">🌱 Fusi Multimodal CNN-LSTM</strong><br/>
+        Cabang Visual (CNN 4-Lapis) ⊕ Cabang Sensor → LSTM 4 Hari<br/>
+        <span style="color: #10b981;">●</span> Media Tanah (10 Semai + 28 Tanam)
     </div>
     """)
 
-if menu == "📊 Dashboard Utama":
+if menu == "📊 Dashboard Utama (Fusi CNN-LSTM)":
     render_dashboard(st.session_state["selected_plant_id"])
-elif menu == "📈 Prediksi 4 Hari (LSTM)":
+elif menu == "📈 Prediksi 4 Hari (Spatiotemporal)":
     render_prediction(st.session_state["selected_plant_id"])
-elif menu == "📷 Analisis Daun (CNN Lebar & Warna)":
+elif menu == "📷 Analisis Daun & Fusi (CNN 4-Lapis)":
     render_image_analysis(st.session_state.get("selected_plant_id", "PCK-FULL38"))
 elif menu == "📜 Histori":
     render_history()
